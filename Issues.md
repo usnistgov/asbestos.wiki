@@ -1,2 +1,3 @@
 Not ready to start with the Issue Tracker yet so here are things I'm concerned about...
 
+**Client testing** - TestScript is aimed at testing where the SUT is a server.  We need to also test clients. In this focus the test/action/operation is not helpful since we want to wait for an incoming message. Instead we need a new operation/type with the semantics of trigger.  Trigger needs to be annotated with: HTTP verb, resource type, and profile. An input message matching so far is interrogated via FHIRPath extractions. On all input messages that match the associated action/assert would be run. This is a search of the input logs. To limit the scope a epoch boundary needs to be establish where/when to start searching.
