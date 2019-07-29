@@ -23,3 +23,9 @@ Modules maintained as part of the asbestos project:
 **Asbestos Proxy War** - for now just a holder of Integration Tests.
 
 **Asbestos View** - future UI.
+
+## Relationship to XDS Toolkit
+
+Asbestos depends on XDS Toolkit for XDS services and for structure. The External Cache is shared between the two tools. Each directory in the External Cache is owned by only one project and only that project writes to that directory.  The other project may read.  
+
+For now the only Asbestos-centric directory is psimdb.  This is where _channel_ definitions and logs are held. It is similar to _simdb_ in XDS Toolkit but is focused on FHIR.
