@@ -16,10 +16,10 @@
 
 ## Key Topics
 
-HTTP - overview of how FHIR uses HTTP
+[HTTP](http://hl7.org/fhir/http.html) - overview of how FHIR uses HTTP
 
-Search - overview of searching
+[Search](http://hl7.org/fhir/search.html) - overview of searching
 
-Testing
+[Testing](http://hl7.org/fhir/testing.html)
 
-Safety
+[Safety](http://hl7.org/fhir/safety.html)
