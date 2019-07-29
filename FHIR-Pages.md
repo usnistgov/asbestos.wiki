@@ -1,4 +1,4 @@
-## Resources
+## Relevant Resources
 
 [DocumentReference](http://hl7.org/fhir/DocumentReference.html) - XDS DocumentEntry
 
