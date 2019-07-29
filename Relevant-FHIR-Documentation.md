@@ -2,7 +2,7 @@
 
 [DocumentReference](http://hl7.org/fhir/DocumentReference.html) - XDS DocumentEntry
 
-[DocumenentManifest](http://hl7.org/fhir/DocumenentManifest.html) - XDS SubmissionSet
+[DocumentManifest](http://hl7.org/fhir/DocumentManifest.html) - XDS SubmissionSet
 
 [List](http://hl7.org/fhir/List.html) - XDS Folder
 
