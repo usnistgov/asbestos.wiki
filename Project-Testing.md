@@ -1,3 +1,5 @@
+## Environment Control
+
 For now there are two environments, one for building from command line Maven and the other for developing in IntelliJ. Managing these two environments is not yet fully automated.  A single class gov.nist.asbestos.proxyWar.ITConfig must be edited to align with one of these two environments.  The critical line is 
 
     private static final boolean forMavenBuild = true;
