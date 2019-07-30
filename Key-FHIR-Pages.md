@@ -20,6 +20,8 @@
 
 [FHIRPath](http://hl7.org/fhir/fhirpath.html) - documentation on FHIRPath
 
+[Operations](http://hl7.org/fhir/operations.html) - extended operations
+
 [Search](http://hl7.org/fhir/search.html) - overview of searching
 
 [Testing](http://hl7.org/fhir/testing.html)
