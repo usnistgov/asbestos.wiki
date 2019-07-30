@@ -18,6 +18,8 @@
 
 [HTTP](http://hl7.org/fhir/http.html) - overview of how FHIR uses HTTP
 
+[FHIRPath](http://hl7.org/fhir/fhirpath.html) - documentation on FHIRPath
+
 [Search](http://hl7.org/fhir/search.html) - overview of searching
 
 [Testing](http://hl7.org/fhir/testing.html)
