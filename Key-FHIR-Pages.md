@@ -14,6 +14,8 @@
 
 [Bundle](http://hl7.org/fhir/Bundle.html) - used as wrapper in transactions
 
+[Patient](http://hl7.org/fhir/Patient.html)
+
 ## Key Topics
 
 [MHD Profile](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_Suppl_MHD.pdf) - (PDF)
