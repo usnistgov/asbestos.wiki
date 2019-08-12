@@ -8,7 +8,7 @@ which is true for building from Maven and false for developing/testing from with
 
 ## Maven
 
-In the Maven build, specifically the asbestos-proxy-war module, the entire environment is constructed and loaded into an instance of Tomcat. XDS Toolkit and HAPI FHIR JPAServer Starter are expected to be in sibling directories to asbestos and are loaded into Tomcat in the integration-test phase. The above ITConfig hack controls the port numbers of these services.
+In the Maven build, specifically the asbestos-proxy-war module, the entire environment is constructed and loaded into an instance of Tomcat. XDS Toolkit and HAPI FHIR JPAServer Starter are expected to be in sibling directories to asbestos and are loaded into Tomcat in the integration-test phase. The above ITConfig hack controls the port numbers of these services. The asbestos-proxy-war module, which holds the Integration Tests,  should establish its own EC.
 
 ## IntelliJ
 
