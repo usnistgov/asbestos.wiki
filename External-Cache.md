@@ -35,7 +35,7 @@ is the channel configuration. An example looks like:
       "xdsSiteName" : "default__rr"
     }
 
-<channelID>/ contains:
+&lt;channelID>/ contains:
 
     fhir/<resourceType>/
 
