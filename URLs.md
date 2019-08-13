@@ -5,7 +5,7 @@ The proxy has a base URL of http://host:port/proxy.  The URLs below are relative
     /channel
 
 GET - list of channel IDs<br />
-POST - create a channel. Posted JSON is described here.
+POST - create a channel. Posted JSON is described [here](External-Cache#channel-configuration).
 
     /channel/<id>
 
