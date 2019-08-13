@@ -21,6 +21,8 @@ within that base location:
 
 inside <channelID> is everything about that channel.
 
+## Channel configuration
+
     config.json
 
 is the channel configuration. An example looks like:
