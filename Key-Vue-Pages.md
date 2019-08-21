@@ -11,3 +11,5 @@ These are key documentation pages for Vue.
 [Bootstrap](https://bootstrap-vue.js.org/) - set of common widgets
 
 [Unit Testing](https://vuejs.org/v2/guide/unit-testing.html)
+
+[Tomcat CORS filter configuration](http://software.dzhuvinov.com/cors-filter-configuration.html)
