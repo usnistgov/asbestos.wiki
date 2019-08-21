@@ -9,3 +9,5 @@ These are key documentation pages for Vue.
 [Vuex](https://vuex.vuejs.org/) - state management (the $store)
 
 [Bootstrap](https://bootstrap-vue.js.org/) - set of common widgets
+
+[Unit Testing](https://vuejs.org/v2/guide/unit-testing.html)
