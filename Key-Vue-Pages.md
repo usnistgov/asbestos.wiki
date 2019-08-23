@@ -6,6 +6,8 @@ These are key documentation pages for Vue.
 
 [Vue Router](https://router.vuejs.org/) - map views to routes
 
+[Vue Router API](https://router.vuejs.org/api)
+
 [Vuex](https://vuex.vuejs.org/) - state management (the $store)
 
 [Bootstrap](https://bootstrap-vue.js.org/) - set of common widgets
