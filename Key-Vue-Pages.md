@@ -22,5 +22,7 @@
 
 [Migrating to Typescript](https://medium.com/@chris_72272/migrating-to-typescript-write-a-declaration-file-for-a-third-party-npm-module-b1f75808ed2)
 
+[Learning Typescript/Vue](https://medium.com/coding-blocks/the-joy-of-building-vue-apps-in-typescript-part-1-vue-class-components-8291bb6213d8)
+
 ## CORS
 [Tomcat CORS filter configuration](http://software.dzhuvinov.com/cors-filter-configuration.html)
