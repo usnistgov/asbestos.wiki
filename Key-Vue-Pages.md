@@ -1,4 +1,4 @@
-These are key documentation pages for Vue.
+## Vue Documentation
 
 [Vue](https://vuejs.org/) - umbrella
 
@@ -14,6 +14,11 @@ These are key documentation pages for Vue.
 
 [Unit Testing](https://vuejs.org/v2/guide/unit-testing.html)
 
+## Vue with Typescript
+
 [Vue with Typescript](https://ordina-jworks.github.io/frontend/2019/03/04/vue-with-typescript.html)
 
+[Component Properties](https://vuejs.org/v2/guide/components-props.html)
+
+## CORS
 [Tomcat CORS filter configuration](http://software.dzhuvinov.com/cors-filter-configuration.html)
