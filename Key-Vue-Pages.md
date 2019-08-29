@@ -14,6 +14,8 @@
 
 [Unit Testing](https://vuejs.org/v2/guide/unit-testing.html)
 
+[Mixins](https://blog.bitsrc.io/understanding-mixins-in-vue-js-bdcf9e02a7c1)
+
 ## Vue with Typescript
 
 [Vue with Typescript](https://ordina-jworks.github.io/frontend/2019/03/04/vue-with-typescript.html)
