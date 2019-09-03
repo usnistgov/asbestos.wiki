@@ -18,6 +18,8 @@
 
 [Multi module store](https://markus.oberlehner.net/blog/how-to-structure-a-complex-vuex-store/)
 
+[Events](https://vuejs.org/v2/guide/events.html)
+
 ## Vue with Typescript
 
 [Vue with Typescript](https://ordina-jworks.github.io/frontend/2019/03/04/vue-with-typescript.html)
