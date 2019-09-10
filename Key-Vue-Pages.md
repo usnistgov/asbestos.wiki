@@ -8,6 +8,8 @@
 
 [Vue Router API](https://router.vuejs.org/api)
 
+[Router - missing manual](https://blog.webf.zone/vue-router-the-missing-manual-ce51c21430b0)
+
 [Vuex](https://vuex.vuejs.org/) - state management (the $store)
 
 [Bootstrap](https://bootstrap-vue.js.org/) - set of common widgets
