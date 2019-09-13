@@ -31,3 +31,5 @@
 [Testing](http://hl7.org/fhir/testing.html)
 
 [Safety](http://hl7.org/fhir/safety.html)
+
+[Profiling](https://www.hl7.org/fhir/profiling.html)
