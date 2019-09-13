@@ -16,6 +16,8 @@
 
 [Patient](http://hl7.org/fhir/Patient.html)
 
+[StructureDefinition](https://www.hl7.org/fhir/structuredefinition.html)
+
 ## Key Topics
 
 [MHD Profile](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_Suppl_MHD.pdf) - (PDF)
