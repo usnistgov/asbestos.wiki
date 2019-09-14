@@ -1,0 +1,32 @@
+Right now there are many to many things that have to be configured.  This page documents them. Most of these should go away before we deliver the code to users. It also documents the current development environment.  These two topics overlap heavily.
+
+## Tomcat on port 8080
+
+This houses the HAPI FHIR server and XDS Toolkit.  These need to be referenced and keeping them out of the Tomcat holding code under development speeds up development.
+
+The External Cache is at /home/bill/ec for me on Linux and at /Users/bill/ec for me on Mac. This path is stored in the toolkit.properties file at xdstools/WEB-INF/classes/toolkit.properties.
+
+## Servlet under development
+
+This is the Proxy and the Test Engine at the moment.  These are packaged in the asbestos-war module.  I run this on port 8081 from the Tomcat runner inside IntelliJ.  When creating this configuration the URL is http://localhost:8081/asbestos/ under the server tab and application context is /asbestos under the deployment tab.  I target the asbestos-war:war exploded deployment item since it is faster to build.
+
+In the web.xml (asbestos-war/src/main/webapp/WEB-INF/web.xml) there are several parameters coded under ProxyService: ExternalCache (see above) and port (8080) which align with the static Tomcat described above. 
+
+This servlet creates session variables from these initialization parameters and the other servlets in this WAR get these parameters through the session.  Note, this is why the load-on-startup order is set the way it is.  ProxyService is loaded first (to offer these parameters) and the rest load later.
+
+## View (asbestos-view)
+
+This is the javascript module. It has library code in http-common.js (asbestos-view/src/common) that has
+
+    const port = '8081'
+
+which references asbestos-war.
+
+## View (part 2)
+
+I start asbestos-view by hand in a terminal window by:
+
+    cd asbestos-view
+    npm start serve
+
+Doing this in a separate window makes it real obvious when some Javascript did not load correctly. This command grabs the first port available at or above 8080.  I start this last so that it uses port 8082.  When launching the UI in the browser I use http://localhost:8082. 
