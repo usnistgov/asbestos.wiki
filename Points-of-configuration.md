@@ -30,3 +30,15 @@ I start asbestos-view by hand in a terminal window by:
     npm start serve
 
 Doing this in a separate window makes it real obvious when some Javascript did not load correctly. This command grabs the first port available at or above 8080.  I start this last so that it uses port 8082.  When launching the UI in the browser I use http://localhost:8082. 
+
+## As we move towards release
+
+A lot has to improve. HAPI, Toolkit, and asbestos-war will all be packaged in the same Tomcat so only one port to worry about there.  I think the Javascript will be served out of its own port but I'm not sure.  I haven't looked at the production environment for Vue yet.
+
+Since most things will be on the same port, communicating that will be less of an issue.  
+
+We still have to configure Toolkit so I'm hoping we can have it publish its port and the location of the External Cache in session variables the way ProxyServlet does in development.  That could mean configuring Toolkit and the rest rides along.
+
+## Other notes about the state of development right now
+
+I recently renamed the appcontext for a few servlets.  The big one is proxy.  In the code now the proxy is addressed at /asbestos/proxy.  There are IT tests that have an older location.  I have not yet updated these.
