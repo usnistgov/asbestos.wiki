@@ -41,6 +41,14 @@ The maven build depends on Toolkit and HAPI also.  The IT environment launches J
 
 Toolkit is a standard download from GitHub built with Maven.  Hapi-Fhir is downloaded and preconfigured.  At the moment I copy this directory from machine to machine that I work on. I have posted a ZIP of my hapi-fhir directory on the releases page of this project.  Also, the codes.xml file needs updating since some of the FHIR translations have been updated since the list release of toolkit.  This file is also available in the releases page.
 
+## More on Maven build
+
+The IT tests depend on the Java class ITConfig to pass on the the FHIR server port and the Proxy port. These are different for day-to-day development and IT tests because for the IT tests they are launched automatically from the pom.xml file.  The key variable is
+
+    private static final boolean forMavenBuild = false;
+
+I tend to not change this even for Maven builds.  Instead, I launch the Proxy in IntelliJ and let the IT tests reference that.  For day-to-day use it seems simpler than changing this file constantly.  I live with the Proxy running in IntelliJ for my other work normally.
+
 ## As we move towards release
 
 A lot has to improve. HAPI, Toolkit, and asbestos-war will all be packaged in the same Tomcat so only one port to worry about there.  I think the Javascript will be served out of its own port but I'm not sure.  I haven't looked at the production environment for Vue yet.
