@@ -39,7 +39,7 @@ The maven build depends on Toolkit and HAPI also.  The IT environment launches J
     hapi-fhir/
     toolkit2/
 
-Toolkit is a standard download from GitHub built with Maven.  Hapi-Fhir is downloaded and preconfigured.  At the moment I copy this directory from machine to machine that I work on.
+Toolkit is a standard download from GitHub built with Maven.  Hapi-Fhir is downloaded and preconfigured.  At the moment I copy this directory from machine to machine that I work on. I have posted a ZIP of my hapi-fhir directory on the releases page of this project.
 
 ## As we move towards release
 
