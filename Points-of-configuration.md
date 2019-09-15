@@ -1,4 +1,4 @@
-Right now there are many to many things that have to be configured.  This page documents them. Most of these should go away before we deliver the code to users. It also documents the current development environment.  These two topics overlap heavily.
+Right now there are many things that have to be configured.  This page documents them. Most of these should go away before we deliver the code to users. It also documents the current development environment.  These two topics overlap heavily.
 
 ## Tomcat on port 8080
 
