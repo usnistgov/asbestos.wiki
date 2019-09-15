@@ -39,7 +39,7 @@ The maven build depends on Toolkit and HAPI also.  The IT environment launches J
     hapi-fhir/
     toolkit2/
 
-Toolkit is a standard download from GitHub built with Maven.  Hapi-Fhir is downloaded and preconfigured.  At the moment I copy this directory from machine to machine that I work on. I have posted a ZIP of my hapi-fhir directory on the releases page of this project.
+Toolkit is a standard download from GitHub built with Maven.  Hapi-Fhir is downloaded and preconfigured.  At the moment I copy this directory from machine to machine that I work on. I have posted a ZIP of my hapi-fhir directory on the releases page of this project.  Also, the codes.xml file needs updating since some of the FHIR translations have been updated since the list release of toolkit.  This file is also available in the releases page.
 
 ## As we move towards release
 
@@ -54,3 +54,12 @@ We still have to configure Toolkit so I'm hoping we can have it publish its port
 I recently renamed the appcontext for a few servlets.  The big one is proxy.  In the code now the proxy is addressed at /asbestos/proxy.  There are IT tests that have an older location.  I have not yet updated these.
 
 Some users will have Toolkit and/or HAPI already installed.  It would be good to link up to these existing elements instead of requiring  new installations if possible.
+
+## Current state of the build
+
+With all the above caveats, the maven build
+
+    cd asbestos
+    mvn clean install
+
+succeeds.
