@@ -31,6 +31,16 @@ I start asbestos-view by hand in a terminal window by:
 
 Doing this in a separate window makes it real obvious when some Javascript did not load correctly. This command grabs the first port available at or above 8080.  I start this last so that it uses port 8082.  When launching the UI in the browser I use http://localhost:8082. 
 
+## Maven build
+
+The maven build depends on Toolkit and HAPI also.  The IT environment launches Jetty with these two servlets inside. It expects Toolkit and HAPI to be file system peers to Asbestos. On my machine I have a directory names develop which contains:
+
+    asbestos/
+    hapi-fhir/
+    toolkit2/
+
+Toolkit is a standard download from GitHub built with Maven.  Hapi-Fhir is downloaded and preconfigured.  At the moment I copy this directory from machine to machine that I work on.
+
 ## As we move towards release
 
 A lot has to improve. HAPI, Toolkit, and asbestos-war will all be packaged in the same Tomcat so only one port to worry about there.  I think the Javascript will be served out of its own port but I'm not sure.  I haven't looked at the production environment for Vue yet.
@@ -42,3 +52,5 @@ We still have to configure Toolkit so I'm hoping we can have it publish its port
 ## Other notes about the state of development right now
 
 I recently renamed the appcontext for a few servlets.  The big one is proxy.  In the code now the proxy is addressed at /asbestos/proxy.  There are IT tests that have an older location.  I have not yet updated these.
+
+Some users will have Toolkit and/or HAPI already installed.  It would be good to link up to these existing elements instead of requiring  new installations if possible.
