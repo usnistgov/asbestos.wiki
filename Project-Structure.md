@@ -29,3 +29,11 @@ Modules maintained as part of the asbestos project:
 Asbestos depends on XDS Toolkit for XDS services and for structure. The External Cache is shared between the two tools. Each directory in the External Cache is owned by only one project and only that project writes to that directory.  The other project may read.  
 
 For now the only Asbestos-centric directory is psimdb.  This is where _channel_ definitions and logs are held. It is similar to _simdb_ in XDS Toolkit but is focused on FHIR.
+
+## New areas in the External Cache
+
+Asbestos adds two directories to the External Cache.
+
+psimdb - similar to simdb (simulators) but instead for proxy channels.
+
+TestCollections - holder of tests
