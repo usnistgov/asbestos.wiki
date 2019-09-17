@@ -35,3 +35,7 @@
 [Safety](http://hl7.org/fhir/safety.html)
 
 [Profiling](https://www.hl7.org/fhir/profiling.html)
+
+## HAPI
+
+[StructureDefinition](http://hapifhir.io/doc_validation.html)
