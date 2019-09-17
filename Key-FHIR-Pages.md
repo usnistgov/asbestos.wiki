@@ -45,3 +45,5 @@
 ## Other
 
 [Argonaut](https://argonautwiki.hl7.org/Main_Page)
+
+[RPA](https://en.wikipedia.org/wiki/Robotic_process_automation)
