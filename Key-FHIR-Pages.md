@@ -36,7 +36,7 @@
 
 [Profiling](https://www.hl7.org/fhir/profiling.html)
 
-[Conformance](http://hl7.org/fhir/conformance-module.html)
+[Conformance Module](http://hl7.org/fhir/conformance-module.html)
 
 ## HAPI
 
