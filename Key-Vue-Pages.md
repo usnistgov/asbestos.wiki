@@ -16,7 +16,7 @@
 
 [Managing Actions (using single Action)](https://medium.com/js-dojo/why-all-my-vuex-stores-have-just-one-action-and-mutation-and-why-yours-should-too-80898e8c0646)
 
-[Server generated events](https://medium.com/js-dojo/integrating-server-sent-events-with-vuex-9de7c0dfb3f3)
+[Server generated events (server -> client)](https://medium.com/js-dojo/integrating-server-sent-events-with-vuex-9de7c0dfb3f3)
 
 [Bootstrap](https://bootstrap-vue.js.org/) - set of common widgets
 
