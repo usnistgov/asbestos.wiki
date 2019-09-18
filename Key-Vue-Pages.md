@@ -26,6 +26,8 @@
 
 [Events](https://vuejs.org/v2/guide/events.html)
 
+[Charts in Vue](https://codeburst.io/mastering-charts-in-vuejs-700581642152)
+
 ## Vue with Typescript
 
 [Vue with Typescript](https://ordina-jworks.github.io/frontend/2019/03/04/vue-with-typescript.html)
