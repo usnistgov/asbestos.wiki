@@ -14,6 +14,8 @@
 
 [Reactivity](https://vuejs.org/v2/guide/reactivity.html#Change-Detection-Caveats)
 
+(Managing Actions)[https://medium.com/js-dojo/why-all-my-vuex-stores-have-just-one-action-and-mutation-and-why-yours-should-too-80898e8c0646]
+
 [Bootstrap](https://bootstrap-vue.js.org/) - set of common widgets
 
 [Unit Testing](https://vuejs.org/v2/guide/unit-testing.html)
