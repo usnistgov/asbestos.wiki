@@ -16,8 +16,6 @@
 
 [Managing Actions (using single Action)](https://medium.com/js-dojo/why-all-my-vuex-stores-have-just-one-action-and-mutation-and-why-yours-should-too-80898e8c0646)
 
-[Server generated events (server -> client)](https://medium.com/js-dojo/integrating-server-sent-events-with-vuex-9de7c0dfb3f3)
-
 [Bootstrap](https://bootstrap-vue.js.org/) - set of common widgets
 
 [Unit Testing](https://vuejs.org/v2/guide/unit-testing.html)
@@ -29,6 +27,17 @@
 [Events](https://vuejs.org/v2/guide/events.html)
 
 [Charts in Vue](https://codeburst.io/mastering-charts-in-vuejs-700581642152)
+
+### Server generated events
+Not actually WebSockets (bi-directional) but Server Side Events (SSE) which are restricted to Server => Client
+
+[Server generated events (server -> client)](https://medium.com/js-dojo/integrating-server-sent-events-with-vuex-9de7c0dfb3f3)
+
+[Jersey server support](https://docs.huihoo.com/jersey/2.13/sse.html)
+
+[Some common errors (Jersey)](https://stackoverflow.com/questions/20702884/server-sent-event-does-not-work-with-jersey-sse)
+
+[VueSSE](https://www.npmjs.com/package/vue-sse)
 
 ## Vue with Typescript
 
