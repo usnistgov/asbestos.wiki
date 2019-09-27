@@ -24,7 +24,8 @@
 
 [HTTP](http://hl7.org/fhir/http.html) - overview of how FHIR uses HTTP
 
-[FHIRPath](http://hl7.org/fhir/fhirpath.html) - documentation on FHIRPath
+[FHIRPath](http://hl7.org/fhir/fhirpath.html) - documentation on FHIRPath<br />
+[More FHIRPath](https://github.com/jamesagnew/fhirpath/blob/master/fhirpath.md)
 
 [Operations](http://hl7.org/fhir/operations.html) - extended operations
 
