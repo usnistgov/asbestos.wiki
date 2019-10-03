@@ -28,6 +28,8 @@
 
 [Charts in Vue](https://codeburst.io/mastering-charts-in-vuejs-700581642152)
 
+[Deploying Vue in Tomcat](https://medium.com/@alvarez.michael.joseph/how-to-deploy-a-vue-js-webpack-application-to-apache-tomcat-7770ad609f1f)
+
 ### Server generated events
 Not actually WebSockets (bi-directional) but Server Side Events (SSE) which are restricted to Server => Client
 
