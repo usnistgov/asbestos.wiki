@@ -30,6 +30,8 @@
 
 [Deploying Vue in Tomcat](https://medium.com/@alvarez.michael.joseph/how-to-deploy-a-vue-js-webpack-application-to-apache-tomcat-7770ad609f1f)
 
+[Optimize production build](https://webpack.js.org/guides/code-splitting/)
+
 ### Server generated events
 Not actually WebSockets (bi-directional) but Server Side Events (SSE) which are restricted to Server => Client
 
