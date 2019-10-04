@@ -30,6 +30,8 @@
 
 [Deploying Vue in Tomcat](https://medium.com/@alvarez.michael.joseph/how-to-deploy-a-vue-js-webpack-application-to-apache-tomcat-7770ad609f1f)
 
+[JSON editor](https://jsoneditoronline.org/)
+
 [Optimize production build](https://webpack.js.org/guides/code-splitting/)
 
 ### Server generated events
