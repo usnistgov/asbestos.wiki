@@ -62,6 +62,9 @@ Not actually WebSockets (bi-directional) but Server Side Events (SSE) which are 
 ## CORS
 [Tomcat CORS filter configuration](http://software.dzhuvinov.com/cors-filter-configuration.html)
 
+## Javascript
+[Handling errors](https://levelup.gitconnected.com/the-definite-guide-to-handling-errors-gracefully-in-javascript-58424d9c60e6)
+
 ## Icons
 
 [Flaticon](https://www.flaticon.com/)
