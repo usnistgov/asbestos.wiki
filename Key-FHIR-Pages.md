@@ -39,6 +39,8 @@
 
 [Conformance Module](http://hl7.org/fhir/conformance-module.html)
 
+[Capability Statement](http://hl7.org/fhir/capabilitystatement.html)
+
 ## HAPI
 
 [StructureDefinition](http://hapifhir.io/doc_validation.html)
