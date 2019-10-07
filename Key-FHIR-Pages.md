@@ -22,6 +22,8 @@
 
 [MHD Profile](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_Suppl_MHD.pdf) - (PDF)
 
+[MHD Implementation Detail (ITI)](ftp://ftp.ihe.net/TF_Implementation_Material/fhir/)
+
 [HTTP](http://hl7.org/fhir/http.html) - overview of how FHIR uses HTTP
 
 [FHIRPath](http://hl7.org/fhir/fhirpath.html) - documentation on FHIRPath<br />
