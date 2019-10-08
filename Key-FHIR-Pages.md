@@ -26,6 +26,8 @@
 
 [HTTP](http://hl7.org/fhir/http.html) - overview of how FHIR uses HTTP
 
+[Transactions](http://hl7.org/fhir/http.html#transaction)
+
 [FHIRPath](http://hl7.org/fhir/fhirpath.html) - documentation on FHIRPath<br />
 [More FHIRPath](https://github.com/jamesagnew/fhirpath/blob/master/fhirpath.md)
 
