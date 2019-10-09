@@ -49,6 +49,8 @@ Not actually WebSockets (bi-directional) but Server Side Events (SSE) which are 
 
 [VueSSE](https://www.npmjs.com/package/vue-sse)
 
+[Production Configuration](https://stackoverflow.com/questions/51406770/how-to-set-api-path-in-vue-config-js-for-production)
+
 ## Vue with Typescript
 
 [Vue with Typescript](https://ordina-jworks.github.io/frontend/2019/03/04/vue-with-typescript.html)
