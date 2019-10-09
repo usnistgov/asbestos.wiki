@@ -38,6 +38,8 @@
 
 [Optimize production build](https://webpack.js.org/guides/code-splitting/)
 
+[Production Configuration](https://stackoverflow.com/questions/51406770/how-to-set-api-path-in-vue-config-js-for-production)
+
 ### Server generated events
 Not actually WebSockets (bi-directional) but Server Side Events (SSE) which are restricted to Server => Client
 
@@ -49,7 +51,7 @@ Not actually WebSockets (bi-directional) but Server Side Events (SSE) which are 
 
 [VueSSE](https://www.npmjs.com/package/vue-sse)
 
-[Production Configuration](https://stackoverflow.com/questions/51406770/how-to-set-api-path-in-vue-config-js-for-production)
+
 
 ## Vue with Typescript
 
