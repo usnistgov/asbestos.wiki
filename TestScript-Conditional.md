@@ -4,7 +4,7 @@ A Test section of a TestScript can be conditional with the following coding.  Th
 
     <test>
         <modifierExtension url="https://github.com/usnistgov/asbestos/wiki/TestScript-Conditional">
-            <valueString value="condition"/>
+            <valueString value="#condition"/>
         </modifierExtension>
     </test>
 
