@@ -29,3 +29,34 @@ The condition is a Contained element (at the top of the TestScript) holding its 
 The condition is true when all action.assert element pass. The first action.assert that fails short cuts the execution of the overall condition (action.operations and action.asserts).
 
 ## Example
+
+    <TestScript>
+        <contained>
+		<TestScript>
+			<id value="patientNeedsLoading"/>
+			<test>
+				<description value="patient needs loading"/>
+				<action>
+					<operation>
+					   <!-- omitted -->
+					</operation>
+				</action>
+				<action>
+					<assert>
+					   <!-- omitted -->						
+					</assert>
+				</action>
+			</test>
+		</TestScript>
+	</contained>
+        <test>
+		<modifierExtension url="https://github.com/usnistgov/asbestos/wiki/TestScript-Conditional">     
+			<valueString value="#patientNeedsLoading"/>  
+		</modifierExtension>
+		<action>
+			<operation>
+                            <!-- omitted -->
+			</operation>
+		</action>
+	</test>
+    </TestScript>
