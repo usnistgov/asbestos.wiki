@@ -29,7 +29,8 @@
 [Transactions](http://hl7.org/fhir/http.html#transaction)
 
 [FHIRPath](http://hl7.org/fhir/fhirpath.html) - documentation on FHIRPath<br />
-[More FHIRPath](https://github.com/jamesagnew/fhirpath/blob/master/fhirpath.md)
+[More FHIRPath](https://github.com/jamesagnew/fhirpath/blob/master/fhirpath.md)<br />
+[spec](http://hl7.org/fhirpath/2018Sep/index.html)
 
 [Operations](http://hl7.org/fhir/operations.html) - extended operations
 
