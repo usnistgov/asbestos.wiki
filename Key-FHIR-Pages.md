@@ -20,6 +20,8 @@
 
 ## Key Topics
 
+[Resource References](https://www.hl7.org/fhir/references.html)
+
 [MHD Profile](https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_Suppl_MHD.pdf) - (PDF)
 
 [MHD Implementation Detail (ITI)](ftp://ftp.ihe.net/TF_Implementation_Material/fhir/)
