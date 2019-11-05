@@ -48,6 +48,8 @@
 
 [Capability Statement](http://hl7.org/fhir/capabilitystatement.html)
 
+[Validation](http://hl7.org/fhir/R4/validation.html)
+
 ## HAPI
 
 [StructureDefinition](http://hapifhir.io/doc_validation.html)
