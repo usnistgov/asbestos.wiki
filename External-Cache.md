@@ -62,11 +62,22 @@ _Test_Patients_ - set of submissions to be done to the default channel to load a
     FhirTestLogs/
         default__default/   -- default TestSession, default channel
             cache/          -- Patient cache (explained separately below)
-            MHD_DocumentRecipient/   
+            MHD_DocumentRecipient/   -- Test Collection name
+                ComprehensiveSubmission.json    -- test name (contains TestReport resource)
 
 **FhirTestCollections.lock** - 
 Much of the content of the above sections has a master copy in the WAR file.  When the WAR is started they are copied to the External Cache and it is the External Cache copy that is referenced at run time.
 
 This copy work is not performed on every time the WAR is launched. The External Cache file **FhirTestCollections.lock** is checked at WAR start up.  If this file exists then the copying is not done.  To refresh the External Cache copies of this material just delete **FhirTestCollections.lock** and restart FHIR Toolkit.  This is usually done by stopping and then starting Tomcat.
 
+## Patient cache
+Collection of TestReport resources resulting from submitting Patient resources to default server (HAPI). The reference Patient resources are always submitted to the internal HAPI server (default channel) and the TestReport instances
+get stored in this cache directory.
+
+FhirTestLogs/
+        default__default/   -- default TestSession, default channel
+            cache/        
+                Patient/
+                      Alex_Alder.json
+                      ...
 
