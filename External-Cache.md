@@ -35,6 +35,19 @@ Then assertions are coded in runable code, they refer to assertionIDs for part o
 links the assertionID to profile or standard reference.
 
 **FhirTestCollections** - test collections - tests are listed on screen by Test Collection.  These are the definitions
+of the individual tests organized by what they test (the Test Collection).
+
+_MHD_DocumentRecipient_minimal_ - Document Recipient (server) tests for minimal metadata (the base requirement)
+
+_MHD_DocumentRecipient_comprehensive_ - Document Recipient (server) tests for the comprehensive option
+
+_MHD_DocumentSource_minimal_ - Document Source (client) tests for minimal metadata (the base requirement)
+
+_MHD_DocumentSource_comprehensive_ - Document Source (client) tests for the comprehensive option
+
+_MHD_Proxy_selftest_ - self tests for the Proxy
+
+_Test_Patients_ - set of submissions to be done to the default channel to load a collection of Patient resources that the tests depend on.
 
 **FhirTestLogs**
 
