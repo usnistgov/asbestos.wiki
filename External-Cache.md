@@ -23,13 +23,24 @@ While it is shared with XDS Toolkit, there are no sections (sub directories) of 
                      DocumentReference/
                      Patient/
 
-**FhirTestAssertions**
+**FhirTestAssertions** - Test Assertion documentation
+Contains single file - assertions.json with content like
 
-**FhirTestCollections**
+    {
+        "Profile": "MHD Rev 3.1",  -- MHD version supported
+        "MHDPDBRequestIsBundle" : "ITI-65 - 3.65.4.1.2 Message Semantics Para 1"  -- assertionID and message
+    }
+
+Then assertions are coded in runable code, they refer to assertionIDs for part of their documentation.  This file
+links the assertionID to profile or standard reference.
+
+**FhirTestCollections** - test collections - tests are listed on screen by Test Collection.  These are the definitions
 
 **FhirTestLogs**
 
-**FhirTestCollections.lock**
+**FhirTestCollections.lock** - 
+Much of the content of the above sections has a master copy in the WAR file.  When the WAR is started they are copied to the External Cache and it is the External Cache copy that is referenced at run time.
 
+This copy work is not performed on every time the WAR is launched. The External Cache file **FhirTestCollections.lock** is checked at WAR start up.  If this file exists then the copying is not done.  To refresh the External Cache copies of this material just delete **FhirTestCollections.lock** and restart FHIR Toolkit.  This is usually done by stopping and then starting Tomcat.
 
 
