@@ -35,7 +35,15 @@ Then assertions are coded in runable code, they refer to assertionIDs for part o
 links the assertionID to profile or standard reference.
 
 **FhirTestCollections** - test collections - tests are listed on screen by Test Collection.  These are the definitions
-of the individual tests organized by what they test (the Test Collection).
+of the individual tests organized by what they test (the Test Collection). 
+
+    FhirTestCollections/
+        ComprehensiveSubmission/  -- test name
+            TestScript.xml   -- TestScript resource describing the test (test engine executes)
+            Patient/     -- Patient resources referenced by the TestScript
+                patient.xml
+            Bundle/
+                pdb.xml    -- Bundle resource (usually transaction) referenced by TestScript
 
 _MHD_DocumentRecipient_minimal_ - Document Recipient (server) tests for minimal metadata (the base requirement)
 
@@ -49,7 +57,12 @@ _MHD_Proxy_selftest_ - self tests for the Proxy
 
 _Test_Patients_ - set of submissions to be done to the default channel to load a collection of Patient resources that the tests depend on.
 
-**FhirTestLogs**
+**FhirTestLogs** - TestReport resources created by executing TestScript resources
+
+    FhirTestLogs/
+        default__default/   -- default TestSession, default channel
+            cache/          -- Patient cache (explained separately below)
+            MHD_DocumentRecipient/   
 
 **FhirTestCollections.lock** - 
 Much of the content of the above sections has a master copy in the WAR file.  When the WAR is started they are copied to the External Cache and it is the External Cache copy that is referenced at run time.
