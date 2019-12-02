@@ -12,7 +12,7 @@ These instructions assume your system is capable of running Apache Tomcat Server
 are all available and free to be used by the FHIR Toolkit's Tomcat CATALINA_BASE. The CATALINA_BASE environment variable specifies location of the root directory of the "active configuration" of Tomcat. See <installation-directory>/tomcat/RUNNING.txt for more details on CATALINA_BASE. Each type of Toolkit (FHIR, XDS) makes use of a dedicated CATALINA_BASE.
 
 ## Background on Tomcat/Catalina_Base
-Most users of Tomcat are familiar with the sub-directories within Tomcat: bin, conf, logs, temp, webapps etc. The scripts in bin are used to start/stop Tomcat. When Tomcat starts, all the WAR files in webapps are launched.  FHIR Toolkit uses a more advanced configuration of Tomcat where there are multiple Catalina_Bases - independent areas of Tomcat that can be started/stopped independently.  They share common bin logs, temp directories and have their own bin/, conf/, and webapps/. These common parent directories are referred to as Catalina_Home. As a result different port numbers and security configurations are used in each Catalina_Base. FHIR Toolkit is organized around this multi-Catalina_Base structure. FHIR Toolkit comes with two bases located in the Toolkits/ directory: FhirToolkit and XdsToolkit. FhirToolkit/ comes loaded with the components needed to run the FHIR Toolkit.  XdsToolkit/ can optionally be used to house XDS Toolkit and HAPI FHIR (user installs these). The Toolkits/ directory also comes with an ExternalCache/ directory which is a shared External Cache for XDS Toolkit and FHIR Toolkit.
+Most users of Tomcat are familiar with the sub-directories within Tomcat: bin, conf, logs, temp, webapps etc. The scripts in bin are used to start/stop Tomcat. When Tomcat starts, all the WAR files in webapps/ are launched.  FHIR Toolkit uses a more advanced configuration of Tomcat where there are multiple Catalina_Bases - independent areas of Tomcat that can be started/stopped independently.  They share common bin/, logs/, temp/ directories and have their own bin/, conf/, and webapps/. These common parent directories are referred to as Catalina_Home. Because each Catalina_Base has its own conf/server.xml, different port numbers and security configurations are used in each Catalina_Base. FHIR Toolkit is organized around this multi-Catalina_Base structure. FHIR Toolkit comes with two bases located in the Toolkits/ directory: FhirToolkit and XdsToolkit. FhirToolkit/ comes loaded with the components needed to run the FHIR Toolkit.  XdsToolkit/ can optionally be used to house XDS Toolkit and HAPI FHIR (user installs these). The Toolkits/ directory also comes with an ExternalCache/ directory which is a shared External Cache for XDS Toolkit and FHIR Toolkit.
 
 ## Contents of asbestos.zip
 The zip file contains a Tomcat Application Server bundled with the FHIR Toolkit web application. It is configured to run on HTTP port 9760.
@@ -40,7 +40,7 @@ Download from https://github.com/usnistgov/iheos-toolkit2/releases (version 7.3.
 
 ### Installing HAPI FHIR
 
-1. Download from https://github.com/usnistgov/asbestos/releases/download/0.1/hapi-fhir.zip and expand the zip.  IF you are installing inside the asbestos package, unzip into the directory tomcat/Toolkits/XdsToolkit/webapps/fhir.
+1. Download from https://github.com/usnistgov/asbestos/releases/download/0.1/hapi-fhir.zip and expand the zip.  If you are installing inside the asbestos package, unzip into the directory tomcat/Toolkits/XdsToolkit/webapps/fhir.
 2. Edit the file WEB-INF/classes/hapi.properties. The properties server_address and server.base (both at the top of the file) must be updated to match your installation. We recommend not using localhost in server_address since this will limit access to the local machine.  Once running in tomcat test the installation by opening server_address value in a browser and the HAPI home page should appear. If you follow our recommendation of installing HAPI as fhir.war then the only updates to this file are the hostname and port specified in server_address.
 
 You can use a different installation of HAPI FHIR.  But it must be R4 compliant.  We include in the above download the version we used in developing FHIR Toolkit.
@@ -57,14 +57,14 @@ At the top of the home page is a section labeled Self Test. It will report on th
 
 ## Starting/Stopping
 
-We include two sets of instructions for starting and stopping FHIR Toolkit: a fully automated script and a fairly manual approach.  First, what has to be accomplished? HAPI FHIR and XDS Toolkit must be started before FHIR Toolkit.
+We include two sets of instructions for starting and stopping FHIR Toolkit: a fully automated script and a fairly manual approach.  First, what has to be accomplished? 
 HAPI FHIR and XDS Toolkit must be started before FHIR Toolkit. Our scripts handle this **IF** you have installed HAPI FHIR and XDS Toolkit in this CATALINA_HOME.  If you run them on a separate Tomcat then this sequencing is up to you. 
 
 ### Automated approach
 
 Our fully automated script handles this procedure:
 
-* If an WAR files are present in Toolkits/XdsToolkit/webapps then start XdsToolkit CATALINA_BASE on port 9770 (default).
+* If Toolkits/XdsToolkit/webapps is not empty then start XdsToolkit CATALINA_BASE on port 9770 (default).
 * Start FhirToolkit CATALINA_BASE on port 9760 (default).
 
 **Start script** - tomcat/bin/start.sh (or start.bat)  (this is different than the usual tomcat startup.sh)<br />
