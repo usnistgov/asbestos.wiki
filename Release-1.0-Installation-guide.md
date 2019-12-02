@@ -32,7 +32,7 @@ For information on installing them if you do not already have them on your syste
 Unzip the contents to a folder of your choice. The full path of this folder will be referred to as "&lt;installation-directory>". In the examples below, you will have to replace the <installation-directory> token with the directory location of the folder where the zip file was extracted.
 
 ## Installation
-Most of the installation was done when you unpacked the asbestos.zip file. XDS Toolkit and HAPI FHIR are necessary. You either have them already on your system so you just need to update the configuration or you need to install them and update the configuration.
+Most of the installation of FHIR Toolkit was done when you unpacked the asbestos.zip file. FHIR Toolkit depends on XDS Toolkit and HAPI FHIR. You either have them already on your system so you just need to update the configuration or you need to install them and update the configuration.
 
 ### Installing XDS Toolkit
 
@@ -43,9 +43,17 @@ Download from https://github.com/usnistgov/iheos-toolkit2/releases (version 7.3.
 1. Download from https://github.com/usnistgov/asbestos/releases/download/0.1/hapi-fhir.zip and expand the zip.  IF you are installing inside the asbestos package, unzip into the directory tomcat/Toolkits/XdsToolkit/webapps/fhir.
 2. Edit the file WEB-INF/classes/hapi.properties. The properties server_address and server.base (both at the top of the file) must be updated to match your installation. We recommend not using localhost in server_address since this will limit access to the local machine.  Once running in tomcat test the installation by opening server_address value in a browser and the HAPI home page should appear. If you follow our recommendation of installing HAPI as fhir.war then the only updates to this file are the hostname and port specified in server_address.
 
+You can use a different installation of HAPI FHIR.  But it must be R4 compliant.  We include in the above download the version we used in developing FHIR Toolkit.
+
 ### Configuring FHIR Toolkit - edit service.properties
 
 In Toolkits/FhirToolkit/conf there is a file service.properties which must be edited. This is the master configuration file for the tool.  The overall toolkit is made up of 4 components: XDS Toolkit server, HAPI FHIR server, Proxy server, and Test Engine server.  Each must know the base address of the others.  This file contains those base addresses.
+
+**Testing this configuration** - once the tomcat(s) are running, launch the user interface from a browser 
+   
+    http://localhost:9760
+
+At the top of the home page is a section labeled Self Test. It will report on the reach-ability of each component. It can be repeated at any time using the _Run_ link.
 
 ## Starting/Stopping
 
