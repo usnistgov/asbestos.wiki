@@ -40,10 +40,12 @@ Download from https://github.com/usnistgov/iheos-toolkit2/releases (version 7.3.
 
 ### Installing HAPI FHIR
 
-### Configuring FHIR Toolkit - edit service.properties
-
 1. Download from https://github.com/usnistgov/asbestos/releases/download/0.1/hapi-fhir.zip and expand the zip.  IF you are installing inside the asbestos package, unzip into the directory tomcat/Toolkits/XdsToolkit/webapps/fhir.
 2. Edit the file WEB-INF/classes/hapi.properties. The properties server_address and server.base (both at the top of the file) must be updated to match your installation. We recommend not using localhost in server_address since this will limit access to the local machine.  Once running in tomcat test the installation by opening server_address value in a browser and the HAPI home page should appear. If you follow our recommendation of installing HAPI as fhir.war then the only updates to this file are the hostname and port specified in server_address.
+
+### Configuring FHIR Toolkit - edit service.properties
+
+In Toolkits/FhirToolkit/conf there is a file service.properties which must be edited. This is the master configuration file for the tool.  The overall toolkit is made up of 4 components: XDS Toolkit server, HAPI FHIR server, Proxy server, and Test Engine server.  Each must know the base address of the others.  This file contains those base addresses.
 
 ## Starting/Stopping
 
