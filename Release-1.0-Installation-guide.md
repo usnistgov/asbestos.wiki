@@ -2,7 +2,7 @@ NIST FHIR(R) Toolkit
 December 2019 Release (version 1.0)
 
 ## Requirements
-The instructions assume your system is capable of running Apache Tomcat Server Version 9.0.26. This means Java 8 should already be installed and accessible through your system environment. It also assumes the following system ports:
+These instructions assume your system is capable of running Apache Tomcat Server Version 9.0.26. This means Java 8 should already be installed and accessible through your system environment. It also assumes the following system ports:
 
     9705 Tomcat Shutdown port
     9709 AJP
@@ -31,7 +31,26 @@ For information on installing them if you do not already have them on your syste
      Place the downloaded xdstools.war into the <installation-directory>/tomcat/Toolkits/XdsToolkit/webapps folder
      Start Tomcat for XdsToolkit
 
-### On Windows
+## Installation
+
+## Starting/Stopping
+
+We include two sets of instructions for starting and stopping FHIR Toolkit: a fully automated script and a fairly manual approach.  First, what has to be accomplished? HAPI FHIR and XDS Toolkit must be started before FHIR Toolkit.
+HAPI FHIR and XDS Toolkit must be started before FHIR Toolkit. Our scripts handle this **IF** you have installed HAPI FHIR and XDS Toolkit in this CATALINA_HOME.  If you run them on a separate Tomcat then this sequencing is up to you. 
+
+### Automated approach
+
+Our fully automated script handles this procedure:
+
+* If an WAR files are present in Toolkits/XdsToolkit/webapps then start XdsToolkit CATALINA_BASE on port 9770 (default).
+* Start FhirToolkit CATALINA_BASE on port 9760 (default).
+
+**Start script** - tomcat/bin/start.sh (or start.bat)  (this is different than the usual tomcat startup.sh)<br />
+**Stop script** - tomcat/bin/stop.sh (or stop.bat) (this is different than the usual tomcat shutdown.sh)
+
+### Manual approach
+
+#### On Windows
 Set CATALINA_HOME to the Tomcat directory
 
      SET CATALINA_HOME=<installation-directory>\tomcat
@@ -48,7 +67,7 @@ Shutdown Tomcat
 
      %CATALINA_HOME%\bin\shutdown.bat
 
-### On *nix (MAC and Linux)
+#### On *nix (MAC and Linux)
 Set CATALINA_HOME to the Tomcat directory
 
      export CATALINA_HOME=<installation-directory>/tomcat
