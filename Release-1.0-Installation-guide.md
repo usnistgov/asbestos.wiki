@@ -7,6 +7,9 @@ There are two components not included, XDS Toolkit and HAPI FHIR server. These c
 
 Once asbestos.zip is downloaded and unzipped, there are two versions of the installation documentation you can use: this wiki page and the top level README.txt file in the ZIP. They cover the same material but from slightly different perspectives.
 
+## Asking questions
+The preferred approach is to use the ihe-mhd-implementors@googlegroups.com mailing list.
+
 ## Requirements
 These instructions assume your system is capable of running Apache Tomcat Server Version 9.0.26. This means Java 8 should already be installed and accessible through your system environment. It also assumes the following system ports:
 
