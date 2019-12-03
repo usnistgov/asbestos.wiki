@@ -1,6 +1,6 @@
 ## Service Properties file
 
-This file is located in the Asbestos War webapp.  This webapp can be found at **tomcat/Toolkits/FhirToolkit/webapps/asbestos**. Within the expanded webapp: **WEB-INF/classes/service.properties**. This file must be edited to reflect your local installation.
+This file is located at **tomcat/Toolkits/FhirToolkit/conf/service.properties**. This file must be edited to reflect your local installation.
 
     # TLS XdsToolkit base path should not end with a slash
     tlsXdsToolkitBase=https://localhost:8443/xdstools
