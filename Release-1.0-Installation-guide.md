@@ -1,6 +1,12 @@
 NIST FHIR(R) Toolkit
 December 2019 Release (version 1.0)
 
+## This release
+This release is packaged as a ZIP (asbestos.zip) of a full Tomcat installation with the components of FHIR Toolkit already installed.
+There are two components not included, XDS Toolkit and HAPI FHIR server. These components are required but many users will already have them running on their system. If you do not have them already we provide directions for getting and installing them. 
+
+Once asbestos.zip is downloaded and unzipped, there are two versions of the installation documentation you can use: this wiki page and the top level README.txt file in the ZIP. They cover the same material but from slightly different perspectives.
+
 ## Requirements
 These instructions assume your system is capable of running Apache Tomcat Server Version 9.0.26. This means Java 8 should already be installed and accessible through your system environment. It also assumes the following system ports:
 
