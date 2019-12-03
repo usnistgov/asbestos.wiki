@@ -5,7 +5,7 @@ December 2019 Release (version 1.0)
 This release is packaged as a ZIP (asbestos.zip) of a full Tomcat installation with the components of FHIR Toolkit already installed.
 There are two components not included, XDS Toolkit and HAPI FHIR server. These components are required but many users will already have them running on their system. If you do not have them already we provide directions for getting and installing them. 
 
-Once asbestos.zip is downloaded and unzipped, there are two versions of the installation documentation you can use: this wiki page and the top level README.txt file in the ZIP. They cover the same material but from slightly different perspectives.
+Once asbestos.zip is downloaded and unzipped, there are two versions of the installation documentation you can use: this wiki page and the top level README.txt file in the ZIP. They cover mostly the same material but from slightly different perspectives.
 
 ## Asking questions
 The preferred approach is to use the ihe-mhd-implementors@googlegroups.com mailing list.
