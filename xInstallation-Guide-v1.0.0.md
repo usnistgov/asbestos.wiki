@@ -76,9 +76,9 @@ https://hapifhir.io/
 * You may need to update the FHIR Toolkit service.properties file to reflect the FHIR Base URL that is in use.
 
 ## HOW-TO
-### [[Replace FHIR Toolkit with another version]]
 ### [[Replace XDS Toolkit with another version]]
-### [[Replace HAPI FHIR with another version]]
+### TBD: [[Replace FHIR Toolkit with another version]]
+### TBD: [[Replace HAPI FHIR with another version]]
 ### Changing the `ExternalCache` directory
 The External Cache directory is specified by the -DEXTERNAL_CACHE Java System Property in the <installation-directory>\tomcat\Toolkits\FhirToolkit\bin\setenv.bat (or setenv.sh). If an alternate External Cache location is desired, please update the -DEXTERNAL_CACHE Java System Property in the "setenv" batch file/script.
 ### Changing FHIR Toolkit host name
