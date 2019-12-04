@@ -45,7 +45,7 @@ The `asbestos_complete1.0.0.zip` file contains a Tomcat Application Server bundl
 The default ExternalCache location for all Toolkits is `<installation-directory>/tomcat/Toolkits/ExternalCache`
 
 ## FHIR Toolkit Service Properties
-All of the FHIR Toollkit backend process API related URLs (XDS Toolkit, HAPI FHIR) are configured in the following file: `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
+All of the FHIR Toolkit backend process API related URLs (XDS Toolkit, HAPI FHIR) are configured in the following file: `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
 
 ## Running FHIR Toolkit
 ### Running FHIR Toolkit the easy way
