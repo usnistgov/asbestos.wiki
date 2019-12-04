@@ -1,5 +1,3 @@
-<!-- toc -->
-
 # Installation Guide v1.0.0
 
 ## System Requirements
@@ -66,49 +64,8 @@ We have installed two custom scripts in `tomcat/bin`. The scripts will start HAP
 
 To access FHIR Toolkit, open a Web browser to [http://localhost:9760/](http://localhost:9760/)
 
-### Optional: Running Only the FHIR Toolkit (without HAPI FHIR or XDS Toolkit)
-If you are using XDS Toolkit for MHD Document Source Testing, XDS Toolkit must be started **BEFORE** FHIR Toolkit. The FHIR Toolkit initialization will setup the required simulators on the backend using the XDS Toolkit Simulator API.
+### Optional: [[Running Only the FHIR Toolkit (without HAPI FHIR or XDS Toolkit)]]
 
-If you are NOT using XDS Toolkit, you should comment off the `xdsToolkitBase` property in your service.properties file so that the FHIR Toolkit will not attempt to create the required XDS simulators.
-
-Set the `CATALINA_HOME` and the `CATALINA_BASE` system environment variables and run the Tomcat startup batch file/script.
-
-#### On Windows
-##### Starting FHIR Toolkit
-```
-REM Set CATALINA_HOME to the Tomcat directory
-SET CATALINA_HOME=<installation-directory>\tomcat
-REM Set the FHIR Toolkit Catalina Base
-SET CATALINA_BASE=%CATALINA_HOME%\Toolkits\FhirToolkit
-
-REM Start Tomcat
-%CATALINA_HOME%\bin\startup.bat
-```
-To access FHIR Toolkit, open browser to [http://localhost:9760/](http://localhost:9760/)
-
-##### Stopping FHIR Toolkit
-```
-REM To shutdown Tomcat 
-%CATALINA_HOME%\bin\shutdown.bat
-```
-
-#### On *nix
-##### Starting FHIR Toolkit
-```
-# Set CATALINA_HOME to the Tomcat directory
-export CATALINA_HOME=<installation-directory>/tomcat
-# Set the FHIR Toolkit Catalina Base
-export CATALINA_BASE=$CATALINA_HOME/Toolkits/FhirToolkit
-# Start Tomcat
-$CATALINA_HOME/bin/startup.sh
-```
-To access FHIR Toolkit, open browser to [http://localhost:9760/](http://localhost:9760/)
-
-##### Stopping FHIR Toolkit
-```
-# To shutdown Tomcat
-$CATALINA_HOME/bin/shutdown.sh
-```
 ## HL7 HAPI FHIR 
 ### HAPI FHIR Website
 https://hapifhir.io/
@@ -122,9 +79,20 @@ https://hapifhir.io/
 ### [[Replace FHIR Toolkit with another version]]
 ### [[Replace XDS Toolkit with another version]]
 ### [[Replace HAPI FHIR with another version]]
-### Other HOW-TOs
-HOW-TOs can be found in the `<installation-directory>/HOW-TO`
+### Changing the `ExternalCache` directory
+The External Cache directory is specified by the -DEXTERNAL_CACHE Java System Property in the <installation-directory>\tomcat\Toolkits\FhirToolkit\bin\setenv.bat (or setenv.sh). If an alternate External Cache location is desired, please update the -DEXTERNAL_CACHE Java System Property in the "setenv" batch file/script.
+### Changing FHIR Toolkit host name
+The default host name used by the FhirToolkit is "localhost". This value is reflected in the FhirToolkit Capability Statement and also used by the backend API calls. If you wish to change the host name, please update the following:
+* Update the relevant part of the `fhirToolkitBase` property in `<installation-directory>\tomcat\Toolkits\FhirToolkit\webapps\ROOT\serviceProperties.json`
+* Update the relevant part of the `fhirToolkitBase` property in `<installation-directory>\tomcat\Toolkits\FhirToolkit\webapps\asbestos\WEB-INF\classes\service.properties`
+### Changing FHIR Toolkit port
+The default port used by the FhirToolkit web application is 9760. This value is reflected in the FhirToolkit Capability Statement and also used by the backend API calls. If you wish to change the port, stop the Tomcat instance and please update the following:
+* Update the relevant part of the fhirToolkitBase property in `<installation-directory>\tomcat\Toolkits\FhirToolkit\webapps\ROOT\serviceProperties.json`
+* Update the relevant part of the fhirToolkitBase property in `<installation-directory>\tomcat\Toolkits\FhirToolkit\webapps\asbestos\WEB-INF\classes\service.properties`
+* Update the relevant part of the `<installation-directory>\tomcat\Toolkits\FhirToolkit\conf\server.xml`
+(Other Tomcat related ports such as 9705, 9709, 9743 are also configured in the same `server.xml` file.)
 
+Restart Tomcat.
 ## Configuration Files
 
 |File| |
