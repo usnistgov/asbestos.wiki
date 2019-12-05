@@ -1,7 +1,7 @@
 # Installation Guide v1.0.0
 
 ## System Requirements
-Java 8 should be installed and accessible through your system shell environment or command prompt. The system should also meet requirements to run Apache Tomcat Server Version 9.0.26. The following system ports should be available and free to use:
+Java 8 should be installed and accessible through your system shell environment or command prompt. The system should also meet requirements to run Apache Tomcat Server Version 9.0.26. At least one of these environment variable is needed to run this program: `JAVA_HOME` or `JRE_HOME`. The following system ports should be available and free to use:
 
 ### FHIR Toolkit Ports
 | Port | Used by|
@@ -21,17 +21,11 @@ Java 8 should be installed and accessible through your system shell environment 
 |9775 | Tomcat Shutdown port|
 |9779 | AJP|
 
-## Installation
-Unzip the contents to a directory of your choice. The full path of the directory to which the ZIP file was extracted will be referred to as `<installation-directory>`. 
-
-### `<installation-directory>`
-In the references below, you will have to replace <installation-directory> with the directory location of the folder where the ZIP file was extracted.
-
 ## Terms
 |Term | Description |
 |-----|-------------|
 |CATALINA_HOME | The Tomcat installation directory.|
-|CATALINA_BASE | The CATALINA_BASE environment variable specifies location of the root directory of the "active configuration" of Tomcat. See `<installation-directory>/tomcat/RUNNING.txt` for more details on CATALINA_BASE. Each type of Toolkit (FHIR, XDS) makes use of a dedicated CATALINA_BASE.|
+|CATALINA_BASE | The CATALINA_BASE environment variable specifies location of the root directory of the "active configuration" of Tomcat. See `tomcat/RUNNING.txt` for more details on CATALINA_BASE. Each type of Toolkit (FHIR, XDS) makes use of a dedicated CATALINA_BASE.|
 |FHIR Toolkit| NIST FHIR Toolkit is used for the IHE MHD profiles and FHIR testing.|
 |XDS Toolkit| NIST XDS Toolkit is used for the IHE XDS profiles. |
 
@@ -41,11 +35,11 @@ The `asbestos_complete1.0.0.zip` file contains a Tomcat Application Server bundl
 * XDS Toolkit v7.3.0
 * HL7 HAPI v3.7
 
-## The Default External Cache Location
-The default ExternalCache location for all Toolkits is `<installation-directory>/tomcat/Toolkits/ExternalCache`
+## Installation
+Unzip the contents to a directory of your choice. The full path of the directory to which the ZIP file was extracted will be referred to as `<installation-directory>`. 
 
-## FHIR Toolkit Service Properties
-All of the FHIR Toolkit backend process API related URLs (XDS Toolkit, HAPI FHIR) are configured in the following file: `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
+### `<installation-directory>`
+In the references below, you will have to replace <installation-directory> with the directory location of the folder where the ZIP file was extracted.
 
 ## Running FHIR Toolkit
 ### Running FHIR Toolkit the easy way
@@ -75,30 +69,33 @@ https://hapifhir.io/
 * The `fhir.zip` file can be extracted to `<installation-directory>/tomcat/Toolkits/XdsToolkit/webapps`
 * You may need to update the FHIR Toolkit service.properties file to reflect the FHIR Base URL that is in use.
 
+## The Default External Cache Location
+The default ExternalCache location for all Toolkits is `<installation-directory>/tomcat/Toolkits/ExternalCache`
+
 ## HOW-TO
 ### [[Replace XDS Toolkit with another version]]
 ### TBD: [[Replace FHIR Toolkit with another version]]
 ### TBD: [[Replace HAPI FHIR with another version]]
 ### Changing the `ExternalCache` directory
-The External Cache directory is specified by the -DEXTERNAL_CACHE Java System Property in the <installation-directory>\tomcat\Toolkits\FhirToolkit\bin\setenv.bat (or setenv.sh). If an alternate External Cache location is desired, please update the -DEXTERNAL_CACHE Java System Property in the "setenv" batch file/script.
+The External Cache directory is specified by the -DEXTERNAL_CACHE Java System Property in the `<installation-directory>/tomcat/Toolkits/FhirToolkit/bin/setenv.sh` (or `setenv.bat`). If an alternate External Cache location is desired, please update the `-DEXTERNAL_CACHE` Java System Property in the "setenv" batch file/script.
 ### Changing FHIR Toolkit host name
 The default host name used by the FhirToolkit is "localhost". This value is reflected in the FhirToolkit Capability Statement and also used by the backend API calls. If you wish to change the host name, please update the following:
-* Update the relevant part of the `fhirToolkitBase` property in `<installation-directory>\tomcat\Toolkits\FhirToolkit\webapps\ROOT\serviceProperties.json`
-* Update the relevant part of the `fhirToolkitBase` property in `<installation-directory>\tomcat\Toolkits\FhirToolkit\webapps\asbestos\WEB-INF\classes\service.properties`
+* Update the relevant part of the `fhirToolkitBase` property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/webapps/ROOT/serviceProperties.json`
+* Update the relevant part of the `fhirToolkitBase` property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
 ### Changing FHIR Toolkit port
 The default port used by the FhirToolkit web application is 9760. This value is reflected in the FhirToolkit Capability Statement and also used by the backend API calls. If you wish to change the port, stop the Tomcat instance and please update the following:
-* Update the relevant part of the fhirToolkitBase property in `<installation-directory>\tomcat\Toolkits\FhirToolkit\webapps\ROOT\serviceProperties.json`
-* Update the relevant part of the fhirToolkitBase property in `<installation-directory>\tomcat\Toolkits\FhirToolkit\webapps\asbestos\WEB-INF\classes\service.properties`
-* Update the relevant part of the `<installation-directory>\tomcat\Toolkits\FhirToolkit\conf\server.xml`
+* Update the relevant part of the fhirToolkitBase property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/webapps/ROOT/serviceProperties.json`
+* Update the relevant part of the fhirToolkitBase property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
+* Update the relevant part of the `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/server.xml`
 (Other Tomcat related ports such as 9705, 9709, 9743 are also configured in the same `server.xml` file.)
 
 Restart Tomcat.
 ## Configuration Files
 
-|File| |
+|File| Description|
 |----|-|
 |serviceProperties.json| Mainly used by the FHIR Toolkit Web Interface to communicate with the FHIR Toolkit backend API |
-|service.properties| FHIR Toolkit service properties|
+|service.properties| FHIR Toolkit service properties. All of the FHIR Toolkit backend process API related URLs (XDS Toolkit, HAPI FHIR) are configured in the following file: `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`|
 |toolkit.properties| XDS Toolkit properties|
 |hapi.properties | HAPI FHIR configuration properties|
 
