@@ -16,6 +16,8 @@
 
 [Patient](http://hl7.org/fhir/Patient.html)
 
+[CapabilityStatement](http://hl7.org/fhir/capabilitystatement.html)
+
 [StructureDefinition](https://www.hl7.org/fhir/structuredefinition.html)
 
 ## Key Topics
