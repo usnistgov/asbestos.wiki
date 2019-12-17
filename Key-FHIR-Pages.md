@@ -22,6 +22,8 @@
 
 [StructureDefinition](https://www.hl7.org/fhir/structuredefinition.html)
 
+[Profiling](http://www.hl7.org/fhiR/profiling.html)
+
 ## Key Topics
 
 [Resource References](https://www.hl7.org/fhir/references.html)
