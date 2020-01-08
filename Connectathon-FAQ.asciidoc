@@ -1,0 +1,92 @@
+:toc:
+:toc-placement!:
+toc:[]
+
+Connectathon testing of the *MHD Provide Document Bundle transaction* uses the Proxy in FHIR Toolkit to record the transaction
+and allow it to be graded. Before the event a proxy channel is created for each MHD Document Recipient.
+
+== Where do I find the proxy channel URL to send to?
+Open the Channel configuration editor
+
+image::channel_config_link.png[]
+
+Select the target system from the list on the left.  The URL to send to is displayed with the title *Channel
+Base Address*.
+
+image::channel_config.png[]
+
+== As a MHD Document Source, how do I find my messages in the proxy?
+They are are registered under the recipient system you sent to. Open the event listing for the recipient system
+
+First select the channel for the recipient
+
+image::channel_selection.png[]
+
+then open the selected channel with the *view* link
+
+image::channel_open.png[]
+
+This will show all messages to that channel
+
+image::message_selection.png[]
+All messages to the recipient system will be shown.  Each includes a timestamp, IP address of the sender, HTTP verb,
+FHIR resource type, and status. Since you are trying to find a Provide Document Bundle message, you should pick a
+*Bundle* message since that is the FHIR format used for the transaction. If there are a lot of message, you can filter
+with the *Source IP addr filter*.
+
+image::copy_to_clipboard.png[]
+Once the message details are displayed, click the *Copy Event Link* button. Go to the Gazelle Chat and paste.  This will
+save a link back to this display so a Monitor can find your work.
+
+When a Monitor clicks on this link in the Gazelle Chat, it will bring them back to this diaplay where they can
+investigate the message.  More on this below.
+
+== As a Monitor, how do I grade a MHD Provide Document Bundle message?
+The MHD Document Source vendor will provide a link to the message in the FHIR Toolkit message viewer.  See last post for
+an example of this screen.
+
+The display should show *POST Bundle* since that is the form of the Provide Document Bundle transaction. From
+this display you can grade the message.
+
+*From Client/To Server* - this allow focus to be changed from looking at the message from the client system or the
+message to the recipient system.  They are slightly different in the addressing headers.
+
+*Request/Response* - you can view the raw request and response message with these selections.
+
+*Inspect/PDB Validations* - here is the most useful section for grading transactions.
+
+=== Inspector
+The Inspector displays the resource(s) as the rest in the server. It finds the URL  of the Document Manifest
+Resource in the response message and loads this FHIR resource
+from the server.  It then follows references found in the resource to identify related resources.  This content is
+retrieved and displayed.
+
+image:inspector.png[]]
+
+The Focus object (DocumentManifest when the Inspector is opened) and Related objects are displayed. If clicked on the
+details of their contents will be displayed below.
+
+The buttons representing Related objects do several things.  First the resource type is show as well as its relationship
+to the Focus object (in parenthesis). The graphic inside the button, when clicked, will make this object the Focus
+object, thus opening a new layer in the resource relationship tree. This way you can navigate through all related
+resources starting with the Focus object.
+
+Details about the currently selected object will be displayed below, resource type and its URL in the server are first.
+Next is the results of grading the resource against the requirements for Comprehensive and Minimal Metadata. If
+either of these is opened (Details link) then the required attributes are listed and marked if any are missing.
+
+The Coding section grades the resource against the Connectathon Document Sharing coding configuration (codes.xml).
+
+At the botton is a display of the attributes contained in the resource.
+
+=== PDB Validations
+This tool grades the Provide Document Bundle request message against FHIR and MHD rules.
+
+image::pdb_validation.png[]
+
+Each horizontal bar labeled with Assert: is the result of an assertion run against the message. Green means the assertion passed, red
+means it failed, and blue indicates an internal error.  Internal errors should be reported to Bill.
+
+Each assertion is categorized by what part of the specification produced the rule that the assertions tests.
+
+For a test to pass, all assertions must show green.
