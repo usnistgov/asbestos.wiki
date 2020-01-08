@@ -3,7 +3,7 @@
 Connectathon testing of the *MHD Provide Document Bundle transaction* uses the Proxy in FHIR Toolkit to record the transaction
 and allow it to be graded. Before the event a proxy channel is created for each MHD Document Recipient.
 
-== Where do I find the proxy channel URL to send to?
+== As a MHD Document Source, where do I find the proxy channel URL to send to?
 Open the Channel configuration editor
 
 image::channel_config_link.png[]
@@ -13,7 +13,7 @@ Base Address*.
 
 image::channel_config.png[]
 
-== As a MHD Document Source, how do I find my messages in the proxy?
+== As a MHD Document Source, how do I find my messages in the proxy (so I can get credit)?
 They are are registered under the recipient system you sent to. Open the event listing for the recipient system
 
 First select the channel for the recipient
