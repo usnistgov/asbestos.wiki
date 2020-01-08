@@ -1,6 +1,4 @@
 :toc:
-:toc-placement!:
-toc:[]
 
 Connectathon testing of the *MHD Provide Document Bundle transaction* uses the Proxy in FHIR Toolkit to record the transaction
 and allow it to be graded. Before the event a proxy channel is created for each MHD Document Recipient.
