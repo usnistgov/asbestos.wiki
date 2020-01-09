@@ -112,18 +112,18 @@ For a test to pass, all assertions must show green.
 
 == No-PEER MHD Document Recipient test
 This test is an automated collection of negative tests which evaluate how the MHD Document Recipient reacts to errors in
-the MHD Provide Document Bundle transaction. This test operates by sending a series of PDB transactions to your
+the MHD Provide Document Bundle transaction. These tests operate by sending a PDB transaction to your
 MHD Document Recipient.  Each transaction
 contains a different flaw that violates the MHD or FHIR Transaction specification. An individual test passes when the flawed
 transaction is rejected with an HTTP 400 status as specified by the
 http://hl7.org/fhir/http.html#transaction[FHIR specification on transactions].
 
-Instructions for running the test
+*Instructions for running the test*
 
 Using the NIST FHIR Toolkit
 
 1. https://github.com/usnistgov/asbestos/wiki/Connectathon-FAQ#select-a-channel-for-the-tool-to-send-to[Select] the channel for your MHD Document Recipient
-2. [Select] the MHD_negative_tests test collection. The test panel will display.
+2. https://github.com/usnistgov/asbestos/wiki/Connectathon-FAQ#choose-test-collection[Select] the MHD_negative_tests test collection. The test panel will display.
 3. https://github.com/usnistgov/asbestos/wiki/Connectathon-FAQ#run-a-test-collection-or-part-of-it[Run] the test(s).
 
 The collection of test transactions will be sent to your system and the return status will be evaluated.  Results are
