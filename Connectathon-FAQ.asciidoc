@@ -134,7 +134,7 @@ image::select_channel.png[]
 
 Select a channel (see above)
 
-Choose test collection
+=== Choose test collection
 
 image::select_test_collection.png[]
 
