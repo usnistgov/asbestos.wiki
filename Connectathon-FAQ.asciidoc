@@ -130,15 +130,15 @@ not support Comprehensive metadata.
 
 image::select_channel.png[]
 
-=== Run a test collection (or part of it)
-
-Select a channel (see above)
-
 === Choose test collection
 
 image::select_test_collection.png[]
 
-Run test(s)
+=== Run a test collection (or part of it)
+
+Select a channel (see above)
+
+Choose a test collection (see above)
 
 image::run_tests.png[]
 
