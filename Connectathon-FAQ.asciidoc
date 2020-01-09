@@ -113,7 +113,7 @@ Using the NIST FHIR Toolkit
 
 1. https://github.com/usnistgov/asbestos/wiki/Connectathon-FAQ#select-a-channel-for-the-tool-to-send-to[Select] the channel for your MHD Document Recipient
 2. [Select] the MHD_negative_tests test collection. The test panel will display.
-3. [Run] the test(s).
+3. https://github.com/usnistgov/asbestos/wiki/Connectathon-FAQ#run-a-test-collection-or-part-of-it[Run] the test(s).
 
 The collection of test transactions will be sent to your system and the return status will be evaluated.  Results are
 displayed. Tests colored green passed and those colored red failed.  A test labeled blue indicates an internal error in
