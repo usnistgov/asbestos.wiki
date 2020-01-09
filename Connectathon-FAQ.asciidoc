@@ -53,6 +53,16 @@ message to the recipient system.  They are slightly different in the addressing 
 
 *Inspect/PDB Validations* - here is the most useful section for grading transactions.
 
+The Inspector and the PDB Validations section perform slightly overlapping validations of a Provide Document Bundle
+transaction as captured in the Proxy.
+
+The Inspector evaluates the transmitted resources as they reside in the MHD
+Document Recipient. This content is evaluated against Comprehensive/Minimal metadata requirements and Connectathon
+requirements for Document Sharing coding (validation against codes.xml).
+
+PDB Validations directly evaluates the Provide Document Bundle transaction against the MHD specification and general
+FHIR Transaction requirements.
+
 === Inspector
 The Inspector displays the resource(s) as the rest in the server. It finds the URL  of the Document Manifest
 Resource in the response message and loads this FHIR resource
@@ -88,3 +98,54 @@ means it failed, and blue indicates an internal error.  Internal errors should b
 Each assertion is categorized by what part of the specification produced the rule that the assertions tests.
 
 For a test to pass, all assertions must show green.
+
+== No-PEER MHD Document Recipient test
+This test is an automated collection of negative tests which evaluate how the MHD Document Recipient reacts to errors in
+the MHD Provide Document Bundle transaction. This test operates by sending a series of PDB  transactions to your
+MHD Document Recipient.  Each transaction
+contains a different flaw that violates the MHD or FHIR Transaction specification. The test passes when the flawed
+transactions are rejected with an HTTP 400 status as specified by the
+http://hl7.org/fhir/http.html#transaction[FHIR specification on transactions].
+
+Instructions for running the test
+
+Using the NIST FHIR Toolkit
+
+1. [Select] the channel for your MHD Document Recipient
+2. [Select] the MHD_negative_tests test collection. The test panel will display.
+3. [Run] the test(s).
+
+The collection of test transactions will be sent to your system and the return status will be evaluated.  Results are
+displayed. Tests colored green passed and those colored red failed.  A test labeled blue indicates an internal error in
+the tool and should be reported to Bill. Gray tests have not been run yet.
+
+Note that tests can be run individually using the run button on each test (right facing arrow in a circle).
+
+Note that some tests are annotated (Comprehensive metadata).  These tests should not be expected to pass if you do
+not support Comprehensive metadata.
+
+== How to
+
+=== Select a channel (for the tool to send to)
+
+image::select_channel.png[]
+
+=== Run a test collection (or part of it)
+
+Select a channel (see above)
+
+Choose test collection
+
+image::select_test_collection.png[]
+
+Run test(s)
+
+image::run_tests.png[]
+
+The collection of test transactions will be sent to your system and the return status will be evaluated.  Results are
+displayed. Tests colored green passed and those colored red failed.  A test labeled blue indicates an internal error in
+the tool and should be reported to Bill. Gray tests have not been run yet.
+
+Tests can be run individually using the run button on each test (right facing arrow in a circle).
+
+JSON or XML can be used for the message format (default is JSON).
