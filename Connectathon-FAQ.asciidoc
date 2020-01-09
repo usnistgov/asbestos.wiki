@@ -3,7 +3,7 @@
 Connectathon testing of the *MHD Provide Document Bundle transaction* uses the Proxy in FHIR Toolkit to record the transaction
 and allow it to be graded. Before the event a proxy channel is created for each MHD Document Recipient.
 
-== Quirk in the tool
+= Quirk in the tool
 One thing to be careful of when using this tool is making selections in the Control Panel (right side of screen).
 Repeated selections do not do what you expect.  An example...
 
