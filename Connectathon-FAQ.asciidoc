@@ -111,7 +111,7 @@ Instructions for running the test
 
 Using the NIST FHIR Toolkit
 
-1. [Select] the channel for your MHD Document Recipient
+1. https://github.com/usnistgov/asbestos/wiki/Connectathon-FAQ#select-a-channel-for-the-tool-to-send-to[Select] the channel for your MHD Document Recipient
 2. [Select] the MHD_negative_tests test collection. The test panel will display.
 3. [Run] the test(s).
 
