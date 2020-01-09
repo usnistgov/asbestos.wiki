@@ -14,7 +14,7 @@ Repeated selections do not do what you expect.  An example...
 
 One would expect the test collection to re-appear but nothing happens.  The tool knows, internally, that the test collection is already selected.  But it is not displayed.  To get it to re-display select the _View_ link show at the top of the Test Collections.
 
-== As a MHD Document Source, where do I find the proxy channel URL to send to?
+= As a MHD Document Source, where do I find the proxy channel URL to send to?
 Open the Channel configuration editor
 
 image::channel_config_link.png[]
@@ -24,7 +24,7 @@ Base Address*.
 
 image::channel_config.png[]
 
-== As a MHD Document Source, how do I find my messages in the proxy (so I can get credit)?
+= As a MHD Document Source, how do I find my messages in the proxy (so I can get credit)?
 They are are registered under the recipient system you sent to. Open the event listing for the recipient system
 
 First select the channel for the recipient
@@ -50,7 +50,7 @@ save a link back to this display so a Monitor can find your work.
 When a Monitor clicks on this link in the Gazelle Chat, it will bring them back to this diaplay where they can
 investigate the message.  More on this below.
 
-== As a Monitor, how do I grade a MHD Provide Document Bundle message?
+= As a Monitor, how do I grade a MHD Provide Document Bundle message?
 The MHD Document Source vendor will provide a link to the message in the FHIR Toolkit message viewer.  See last post for
 an example of this screen.
 
@@ -74,7 +74,7 @@ requirements for Document Sharing coding (validation against codes.xml).
 PDB Validations directly evaluates the Provide Document Bundle transaction against the MHD specification and general
 FHIR Transaction requirements.
 
-=== Inspector
+== Inspector
 The Inspector displays the resource(s) as the rest in the server. It finds the URL  of the Document Manifest
 Resource in the response message and loads this FHIR resource
 from the server.  It then follows references found in the resource to identify related resources.  This content is
@@ -98,7 +98,7 @@ The Coding section grades the resource against the Connectathon Document Sharing
 
 At the botton is a display of the attributes contained in the resource.
 
-=== PDB Validations
+== PDB Validations
 This tool grades the Provide Document Bundle request message against FHIR and MHD rules.
 
 image::pdb_validation.png[]
@@ -110,7 +110,7 @@ Each assertion is categorized by what part of the specification produced the rul
 
 For a test to pass, all assertions must show green.
 
-== No-PEER MHD Document Recipient test
+= No-PEER MHD Document Recipient test
 This test is an automated collection of negative tests which evaluate how the MHD Document Recipient reacts to errors in
 the MHD Provide Document Bundle transaction. These tests operate by sending a PDB transaction to your
 MHD Document Recipient.  Each transaction
@@ -135,17 +135,17 @@ Note that tests can be run individually using the run button on each test (right
 Note that some tests are annotated (Comprehensive metadata).  These tests should not be expected to pass if you do
 not support Comprehensive metadata.
 
-== How to
+= How to
 
-=== Select a channel (for the tool to send to)
+== Select a channel (for the tool to send to)
 
 image::select_channel.png[]
 
-=== Choose test collection
+== Choose test collection
 
 image::select_test_collection.png[]
 
-=== Run a test collection (or part of it)
+== Run a test collection (or part of it)
 
 Select a channel (see above)
 
