@@ -131,3 +131,15 @@ File size: 57,424,643 bytes
 #### Example based on a Capability Statement XML resource file
 `java -jar org.hl7.fhir.validator.jar xdsChannelCapabilityStatement.xml -version 4.0.0 -profile http://hl7.org/fhir/StructureDefinition/CapabilityStatement`
 
+#### Sample output
+
+```FHIR Validation tool Version 4.1.42-SNAPSHOT (Git# aabe8b43eba2). Built 2020-01-11T06:40:02.285+11:00 (4 days old)
+Detected Java version: 1.8.0_221 from C:\Users\_\jre on amd64 (64bit). 3596MB available
+Arguments: xdsChannelCapabilityStatement.xml -version 4.0.0 -profile http://hl7.org/fhir/StructureDefinition/CapabilityStatement
+Directories: Current = C:\Users\_, Package Cache = C:\Users\_\.fhir\packages
+  .. FHIR Version 4.0, definitions from hl7.fhir.r4.core#4.0.1
+  .. connect to tx server @ http://tx.fhir.org
+    (v4.0.1)
+  .. validate [C:\Users\_\xdsChannelCapabilityStatement.xml] against [http://hl7.org/fhir/StructureDefinition/CapabilityStatement]
+Success...validating C:\Users\_\xdsChannelCapabilityStatement.xml:  error:0 warn:0 info:0
+```
