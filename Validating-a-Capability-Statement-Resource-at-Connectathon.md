@@ -102,7 +102,7 @@ Use the tables to see if the Capability Statement resource in question has the f
 |normative|	As above, but only the normative portions of the Capability Statement|
 |terminology|	A TerminologyCapabilities resource that provides further information about terminologies which are supported by the server|
 
-### Format paramter
+### Format parameter
 
 In order to support various implementation limitations, servers SHOULD support the optional _format parameter to specify alternative response formats by their MIME-types.
 Reference: https://www.hl7.org/fhir/http.html#parameters
