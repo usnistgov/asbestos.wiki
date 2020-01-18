@@ -18,3 +18,5 @@ or
 
 http://10.242.128.45:9760
 
+Documentation for some tests:  [[Connectathon-FAQ]]
+
