@@ -7,12 +7,12 @@ The way we deliver the tool is not the only possible layout of the services. Thi
 
 This configures the server components. We discuss here only the elements you are likely to need to change. We ignore the linkage to and configuration of XDS Toolkit which is only necessary for the XDSonFHIR option.
 
-This informs the proxy of its own location and should only be updated to reflect a different hostname.
+To inform the server of its own location. This should only be updated to reflect a different hostname.
 
     # Base path should not end with a slash
     fhirToolkitBase=http://localhost:9760/asbestos
 
-This is the network location of the HAPI server which is required to run the toolkit.
+To inform the server of the location of the required HAPI server.
 
     # Base path should not end with a slash
     hapiFhirBase=http://localhost:7080/fhir/fhir
