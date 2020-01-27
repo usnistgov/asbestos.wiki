@@ -29,7 +29,7 @@ The entire contents is
       "projectVersion": "1.1.0"
     }
 
-The entire UI is loaded from ROOT. After it is loaded, **fhirToolkitBase** is how it knows the location of the asbestos server - where to send future JSON requests.
+The entire UI is loaded from ROOT. After it is loaded, **fhirToolkitBase** is how it knows the location of the server - where to send future JSON requests.
 
 **httpsFhirToolkitUIBase** is used to get an authenticated channel to the server for SAVE and DELETE Channel Configuration requests. Asbestos uses a self-signed certificate for authentication (HTTP BASIC). For that to work, the client machine (machine running the FHIR Toolkit UI) must have fhirtoolkit.test as a alias for localhost in /etc/hosts (Unix). This looks like 
 
