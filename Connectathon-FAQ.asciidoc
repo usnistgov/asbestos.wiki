@@ -17,7 +17,7 @@ One would expect the test collection to re-appear but nothing happens.  The tool
 == As a MHD Document Source, where do I find the proxy channel URL to send to?
 Open the Channel configuration editor
 
-image::channel_config_link.png[]
+image::channel_config_open.png[]
 
 Select the target system from the list on the left.  The URL to send to is displayed with the title *Channel
 Base Address*.
@@ -43,64 +43,76 @@ FHIR resource type, and status. Since you are trying to find a Provide Document 
 *Bundle* message since that is the FHIR format used for the transaction. If there are a lot of message, you can filter
 with the *Source IP addr filter*.
 
+When you select a message the display changes to the Inspector:
+
 image::copy_to_clipboard.png[]
 Once the message details are displayed, click the *Copy Event Link* button. Go to the Gazelle Chat and paste.  This will
 save a link back to this display so a Monitor can find your work.
 
-When a Monitor clicks on this link in the Gazelle Chat, it will bring them back to this diaplay where they can
+When a Monitor clicks on this link in the Gazelle Chat, it will bring them back to this display where they can
 investigate the message.  More on this below.
 
+For more information on the Inspector see the section below.
+
 == As a Monitor, how do I grade a MHD Provide Document Bundle message?
-The MHD Document Source vendor will provide a link to the message in the FHIR Toolkit message viewer.  See last post for
-an example of this screen.
+The MHD Document Source vendor will provide a link to the message in the FHIR Toolkit message viewer.
+Clicking on the link will bring up the Inspector in FHIR Toolkit.
 
 The display should show *POST Bundle* since that is the form of the Provide Document Bundle transaction. From
 this display you can grade the message.
 
-*From Client/To Server* - this allow focus to be changed from looking at the message from the client system or the
-message to the recipient system.  They are slightly different in the addressing headers.
-
-*Request/Response* - you can view the raw request and response message with these selections.
-
-*Inspect/PDB Validations* - here is the most useful section for grading transactions.
-
-The Inspector and the PDB Validations section perform slightly overlapping validations of a Provide Document Bundle
-transaction as captured in the Proxy.
-
-The Inspector evaluates the transmitted resources as they reside in the MHD
-Document Recipient. This content is evaluated against Comprehensive/Minimal metadata requirements and Connectathon
-requirements for Document Sharing coding (validation against codes.xml).
-
-PDB Validations directly evaluates the Provide Document Bundle transaction against the MHD specification and general
-FHIR Transaction requirements.
+To grade a message you have to understand the capabilities of the Inspector (next section). The key element of the Inspector
+is the *PDB Validations* link which will grade an MHD Provide Document Bundle transaction and display the results.
+Any errors (red) are a problem. You can use other elements of the Inspector to look at details.
 
 === Inspector
-The Inspector displays the resource(s) as they rest in the server. It starts with the URL of the DocumentManifest
-Resource in the response message and loads this FHIR resource
-from the server.  It then follows references found in the resource to identify related resources.  This content is
-retrieved and displayed.
+The Inspector is to view transaction details from one of three sources:  proxy log accessed through the Channel
+Event viewer, proxy log accessed from Test Runner or from the custom GET Tool. In all these cases the Inspector view
+looks like:
 
-image:inspector.png[]]
+image:inspector.png[]
 
-The Focus object (DocumentManifest when the Inspector is opened) and Related objects are displayed. When clicked on the
-details of their contents will be displayed below.
+To review the raw messages captured by the proxy use the header section:
 
-The buttons representing Related objects do several things.  First, in the button itself,
-the resource type is show as well as its relationship
-to the Focus object (in parenthesis). The graphic inside the button, when clicked, will make this object the Focus
-object, thus opening a new layer in the resource relationship tree. You can navigate through all related
-resources starting with the Focus object.
+image:proxy_content.png[]]
 
-Details about the currently selected object will be displayed below, resource type and its URL in the server are first.
-Next is the results of grading the resource against the requirements for Comprehensive and Minimal Metadata. If
-either of these sections are opened (Details link) the required attributes are listed and missingn ones are marked.
+which allows you to select the request or response message as viewed
+from the client system or from the server system. Remember, the Proxy is in the middle and it does some necessary
+header rewriting.
 
-The Coding section grades the resource against the Connectathon Document Sharing coding configuration (codes.xml).
+More advanced views are available below that
 
-At the bottom is a display of the attributes contained in the resource.
+image:inspector_advanced.png[]
 
-=== PDB Validations
-This tool grades the Provide Document Bundle request message against FHIR and MHD rules.
+as Inspect Request, Inspect Server, and PDB Validations.
+
+==== Inspect Request
+This takes the selected proxy event and uses the content sent from the client and displays it graphically:
+
+image:inspect_request.png[]
+
+In this display there is always a *Focus Object* (a Resource) which is an anchor for the display. Any Resources
+that the Focus Object links to are listed under *Related*. Any of these objects can be selected to display details below.
+The details include validations against the requirements for Comprehensive and Minimal metadata as well as validation
+against the required event Coding.
+
+In each Resource graphic, selecting the star shape to the right of the Resource type makes that Resource the Focus
+Object, showing its detail content as well as showing its related content (referenced Resources). This is a way to explore
+the linked Resources. This will follow links to other Resources in the Bundle as well as absolute links to Resources
+on a server.
+
+If the transaction request contents is a Bundle and that Bundle represents an MDH Provide Document Bundle then the
+initial Focus Object is the Manifest by default. Search requests also result in a Bundle but in this case there is
+no Focus Object.
+
+==== Inspect Server
+This works the same way as *Inspect Request* except the source of the Resources displayed is the server and not
+the message.  The Focus Object is extracted from the response message (location link of the response).
+The Resource is retrieved using the link and that Resource becomes the Focus Object. Related Objects are taken
+from links in the Focus Object, which are expected to point to the server.
+
+==== PDB Validations
+This tool grades the Provide Document Bundle request and response messages against FHIR and MHD rules.
 
 image::pdb_validation.png[]
 
