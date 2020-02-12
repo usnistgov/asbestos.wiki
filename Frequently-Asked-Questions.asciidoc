@@ -1,3 +1,38 @@
 :toc:
 
-== Coming soon!
+== Configuring a non-standard service layout
+The way we deliver the tool is not the only possible layout of the services. This section describes how to configure more interesting layouts. In short there are two configuration files. First is
+
+    asbestos/tomcat/Toolkits/FhirToolkit/conf/service.properties
+
+This configures the server components. We discuss here only the elements you are likely to need to change. We ignore the linkage to and configuration of XDS Toolkit which is only necessary for the XDSonFHIR option.
+
+To inform the server of its own location. This should only be updated to reflect a different hostname.
+
+    # Base path should not end with a slash
+    fhirToolkitBase=http://localhost:9760/asbestos
+
+To inform the server of the location of the required HAPI server.
+
+    # Base path should not end with a slash
+    hapiFhirBase=http://localhost:7080/fhir/fhir
+
+The second configuration file is for the UI and is found at
+
+    asbestos/tomcat/Toolkits/FhirToolkit/webapps/ROOT/serviceProperties.json
+
+The entire contents is
+
+    {
+      "fhirToolkitBase": "http://localhost:9760/asbestos",
+      "httpsFhirToolkitUIBase": "https://fhirtoolkit.test:9743/asbestos",
+      "projectVersion": "1.1.0"
+    }
+
+The entire UI is loaded from ROOT. After it is loaded, **fhirToolkitBase** is how it knows the location of the server - where to send future JSON requests.
+
+**httpsFhirToolkitUIBase** is used to get an authenticated channel to the server for SAVE and DELETE Channel Configuration requests. Asbestos uses a self-signed certificate for authentication (HTTP BASIC). For that to work, the client machine (machine running the FHIR Toolkit UI) must have fhirtoolkit.test as a alias for localhost in /etc/hosts (Unix). This looks like 
+
+    127.0.0.1    localhost fhirtoolkit.test
+
+Please note that this authentication is not required for operating the toolkit.  If you never lock any of the channel configurations then you don't need to unlock them or authenticate to update them. It is only in a public/Connectathon setting where this can be important.
