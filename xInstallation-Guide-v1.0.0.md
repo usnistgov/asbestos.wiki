@@ -31,9 +31,12 @@ Java 8 should be installed and accessible through your system shell environment 
 
 ## Contents
 The `asbestos_complete1.0.0.zip` file contains a Tomcat Application Server bundled with the following Java Web Applications:
-* FHIR Toolkit v1.0.0
-* XDS Toolkit v7.3.0
+* FHIR Toolkit v1.x.y
+* XDS Toolkit v7.3.+
 * HL7 HAPI v3.7
+
+Of these elements, XDS Toolkit is optional.  It is only used to support the XDSonFHIR environment. In the future its 
+installation will be optional.
 
 ## Installation
 Unzip the contents to a directory of your choice. The full path of the directory to which the ZIP file was extracted will be referred to as `<installation-directory>`. 
@@ -41,8 +44,8 @@ Unzip the contents to a directory of your choice. The full path of the directory
 ### `<installation-directory>`
 In the references below, you will have to replace <installation-directory> with the directory location of the folder where the ZIP file was extracted.
 
-## Running FHIR Toolkit
-### Running FHIR Toolkit the easy way
+## Starting FHIR Toolkit
+### Starting FHIR Toolkit the easy way
 We have installed two custom scripts in `tomcat/bin`. The scripts will start HAPI FHIR, XDS Toolkit, and FHIR Toolkit (in that order).
 #### On *nix
 |Script  |  |
@@ -56,7 +59,17 @@ We have installed two custom scripts in `tomcat/bin`. The scripts will start HAP
 |`start.bat` | To start both the XDSToolkit base and the FhirToolkit base (in that order). **Note:** `start.bat` must be typed along with the `.bat` file extension.|
 |`stop.bat`  | To stop both|
 
-To access FHIR Toolkit, open a Web browser to [http://localhost:9760/](http://localhost:9760/)
+### Launching FHIR Toolkit UI
+To launch the UI for FHIR Toolkit, open a Web browser to [http://localhost:9760/](http://localhost:9760/)
+
+## Advanced installation options
+
+In the above default configuration, FHIR Toolkit, HAPI, XDS Toolkit and the user's browser are all running on one machine 
+and all references between system components are through localhost. FHIR Toolkit can be installed and configured with 
+all the Tomcat services in different instances of Tomcat on different machines and the UI running through a real hostname.
+
+There are currently two sources for configuration information: the HOW-TO section below and 
+https://github.com/usnistgov/asbestos/wiki/Configuration.  These will be combined in the future.
 
 ### Optional: [[Running Only the FHIR Toolkit (without HAPI FHIR or XDS Toolkit)]]
 
