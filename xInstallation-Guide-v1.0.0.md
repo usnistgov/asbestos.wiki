@@ -1,7 +1,7 @@
 # Installation Guide v1.0.0
 
 ## System Requirements
-Java 8 should be installed and accessible through your system shell environment or command prompt. The system should also meet requirements to run Apache Tomcat Server Version 9.0.26. At least one of these environment variable is needed to run this program: `JAVA_HOME` or `JRE_HOME`. The following system ports should be available and free to use:
+Java 8 should be installed and accessible through your system shell environment or command prompt. The system should also meet requirements to run Apache Tomcat Server Version 9.0.26. At least one of these environment variables is needed to run this program: `JAVA_HOME` or `JRE_HOME`. The following system ports should be available and free to use:
 
 ### FHIR Toolkit Ports
 | Port | Used by|
