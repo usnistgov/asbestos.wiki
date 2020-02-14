@@ -1,0 +1,57 @@
+:toc: left
+:toclevels: 4
+
+= API
+
+== Major Concepts
+
+=== [[system]]System
+
+A FHIR client or server. Usually a vendor supplied system is being referred to but it can also be the HAPI FHIR
+server enbedded in this tool.
+
+=== [[event]]Event
+
+Any interaction with an SUT generates an Event logging the request and response messages. The SUT can be a client
+of the tool (initiates the transaction) or a server (tool initiates the transaction);
+
+=== TestCollection
+
+A named collection of tests. A single TestCollection must contain all
+link:#server-test[Server Tests] or all
+link:#client-test[Client Tests].
+
+=== [[test]]Test
+
+A Test is a named
+link:http://hl7.org/fhir/TestScript.html[TestScript].
+When run it generates a
+link:http://hl7.org/fhir/TestReport.html[TestReport].
+
+==== [[client-test]]Client Test
+
+A link:#test[Test] where the client is a link:#system[System] and the server is a link:#channel[Channel]
+in this tool.
+
+==== [[server-test]]Server Test
+
+A link:#test[Test] where the client is this test tool and the server is a link:#system[System].
+
+=== [[testlog]]Testlog
+
+A Testlog has two components, a link:http://hl7.org/fhir/TestReport.html[TestReport] and an
+link:#event[Event].
+
+=== [[channel]]Channel
+
+A Channel is a path through the proxy. A Channel has a name, a type, and a server path. The simplest channel type
+is _passthrough_ - messages sent to this channel type are recorded  in the link:#testlog[Testlog] and passed on to the
+server after making the necessary
+minor HTTP Header addressing updates. The server path is usually a URL representing the target server.  In the case
+of a FHIR server, the server Path is the FHIRPATH of the server.
+
+=== [[testsession]]TestSession
+
+An organizing concept within the tool. All test executions and therefore event logs are assigned to a TestSession.
+A TestSession is similar to a user account but it is more general. It is usually used to keep the work of one user or
+vendor separate from another user or vendor.
