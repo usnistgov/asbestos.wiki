@@ -1,4 +1,4 @@
-:toc: left
+:toc:
 :toclevels: 4
 
 = API
