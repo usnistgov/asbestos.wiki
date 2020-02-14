@@ -1,5 +1,39 @@
 # Installation Guide v1.0.0
 
+## Overview
+
+The toolkit download is a zip file named asbestos.version.zip.  It contains a full installation of Tomcat 
+pre-loaded with the toolkit components.  The components are
+
+* FHIR Toolkit (proxy, test engine, and UI)
+* XDS Toolkit (needed for testing MHD XDSonFHIR option)
+* HAPI FHIR server
+
+While there is one Tomcat Home there are several Tomcat Bases (independent instances of Tomcat). The overall contents look like:
+
+    asbestos/
+       tomcat/
+          bin/
+              start.sh            Starts entire tool
+              start.bat
+              stop.sh             Shuts down entire tool
+              stop.bat
+          Toolkits/ 
+              ExternalCache/      External Cache shared between XDS Toolkit and FHIR Toolkit
+                                  All internal tools auto-configure to use it
+              FhirToolkit/
+                  conf/
+                      service.properties   Controlling properties file for server
+                  webapps/
+                      asbestos    FHIR Toolkit WAR
+                      ROOT/
+                          serviceProperties.json   Secondary properties file for UI
+              XdsToolkit/
+                  webapps/
+                       fhir/      HAPI server
+                       xdstools/  XDS Toolkit
+
+
 ## System Requirements
 Java 8 should be installed and accessible through your system shell environment or command prompt. The system should also meet requirements to run Apache Tomcat Server Version 9.0.26. At least one of these environment variables is needed to run this program: `JAVA_HOME` or `JRE_HOME`. The following system ports should be available and free to use:
 

@@ -3,17 +3,6 @@
 Connectathon testing of the *MHD Provide Document Bundle transaction* uses the Proxy in FHIR Toolkit to record the transaction
 and allow it to be graded. Before the event a proxy channel is created for each MHD Document Recipient.
 
-== Quirk in the tool
-One thing to be careful of when using this tool is making selections in the Control Panel (right side of screen).
-Repeated selections do not do what you expect.  An example...
-
-1. Select a channel
-2. Select a test collection (tests are displayed)
-3. Select a different channel (test display goes away)
-4. Re-select the original test collection
-
-One would expect the test collection to re-appear but nothing happens.  The tool knows, internally, that the test collection is already selected.  But it is not displayed.  To get it to re-display select the _View_ link show at the top of the Test Collections.
-
 == As a MHD Document Source, where do I find the proxy channel URL to send to?
 Open the Channel configuration editor
 
