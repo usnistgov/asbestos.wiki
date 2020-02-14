@@ -20,6 +20,7 @@ While there is one Tomcat Home there are several Tomcat Bases (independent insta
               stop.bat
           Toolkits/ 
               ExternalCache/      External Cache shared between XDS Toolkit and FHIR Toolkit
+                                  All internal tools auto-configure to use it
               FhirToolkit/
                   conf/
                       service.properties   Controlling properties file for server
