@@ -22,8 +22,6 @@
 
 [Bootstrap](https://bootstrap-vue.js.org/) - set of common widgets
 
-[Unit Testing](https://vuejs.org/v2/guide/unit-testing.html)
-
 [Mixins](https://blog.bitsrc.io/understanding-mixins-in-vue-js-bdcf9e02a7c1)
 
 [Multi module store](https://markus.oberlehner.net/blog/how-to-structure-a-complex-vuex-store/)
@@ -51,7 +49,11 @@ Not actually WebSockets (bi-directional) but Server Side Events (SSE) which are 
 
 [VueSSE](https://www.npmjs.com/package/vue-sse)
 
+## Testing
 
+[Unit Testing](https://vuejs.org/v2/guide/unit-testing.html)
+
+[Vue Test Utils](https://vue-test-utils.vuejs.org/)
 
 ## Vue with Typescript
 
