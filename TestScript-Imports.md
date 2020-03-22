@@ -17,3 +17,26 @@ The following TestScript features are relevant.
 **Fixture** - a container for a resource. Fixtures can be static or dynamic.  Static Fixtures are defined with the test and are used to initialize the SUT.  Dynamic Fixtures hold the result (response) of an Operation. Dynamic Fixtures include a header and body (resource) - the entire message returned from the SUT.  Static Fixtures contain only the resource (body). Operations that include a body (POST) point to a Fixture to define the body contents.
 
 **Variable** - reference to part of a Fixture. Variables are used to extract content out of a Fixture header or body for inclusion in an operation or assert.
+
+## Targets of reuse
+
+In this structure defined in TestScript there are three elements targeted for reuse: Fixtures, Variables, and Tests.
+
+Fixtures and Variables both identify data.  They are similar in concept to GETTERS in Java. They define data access and they have a built in assumption that some operation has occurred to create that data. In Java those operations would be object creation and method invocation. In TestScript the operations are Operations.
+
+Tests are reusable because they are hard to create and maintain (DRY principle).
+
+## Scripts and Libraries
+
+TestScripts are organized into two groups: scripts and libraries. Scripts are the documented tests a test harness can run against an SUT. They might be visible in a testing user interface. Libraries are collections of components used to build scripts - the elements of reuse.
+
+## Focus of reuse - use cases
+
+* Setup - common SUT setup
+* Test - entire Test 
+* Operation - single interaction with SUT
+* Assert - one or more if-then's
+
+This list is collapsed into a single element - the Test. Setup is coded as a list of one or more Actions - a Test is a list of one or more actions. A Test can contain a single Operation or Assert. The focus on Test includes all the capabilities of TestScript.
+
+By focusing on Test, Fixture, and Variable, all the key capabilities of TestScript are available for reuse.
