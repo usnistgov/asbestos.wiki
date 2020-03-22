@@ -45,4 +45,4 @@ By focusing on Test, Fixture, and Variable, all the key capabilities of TestScri
 
 ## Towards syntax
 
-Scripts, TestScripts coded with visible, user understandable functionality, rely on Libraries of test functionality. Libraries are collections of TestScripts intended for reuse. This must be refined.  The TestScripts contained in Libraries are containers of functionality to be reused. A Library TestScript published one or more elements of reuse for consumption by Scripts.
+Looking back at the definitions: Scripts are TestScripts coded with user visible and understandable functionality. Scripts rely on Libraries of background test functionality. Libraries are collections of TestScripts intended for reuse. This must be refined.  The TestScripts contained in Libraries are containers of functionality to be reused. A Library TestScript published one or more elements of reuse for consumption by Scripts.
