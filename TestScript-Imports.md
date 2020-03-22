@@ -6,7 +6,7 @@ There is a second approach to reuse possible with TestScript.  Tests could be co
 ## TestScript features
 The following TestScript features are relevant.
 
-**Action** - operation and assert - the primary building block of TestScript is the action. There are two types of actions: operation and assert.  Operation is an interaction with a System Under Test (SUT) like POST or GET.  Assert is an evaluation - the if part of an if-then statement.  The then part of the statement is to register an error or warning.
+**Action** - operation and assert - the primary building block of TestScript is the action. There are two types of actions: operation and assert.  Operation is an interaction with a System Under Test (SUT) like POST or GET.  Assert is an evaluation - the if part of an if-then statement.  The then part of the statement is to emit an error or warning.
 
 **Test** - a collection of actions executed in the order coded. A script (instance of TestScript) contains one or more tests.
 
@@ -40,3 +40,7 @@ TestScripts are organized into two groups: scripts and libraries. Scripts are th
 This list is collapsed into a single element - the Test. Setup is coded as a list of one or more Actions - a Test is a list of one or more actions. A Test can contain a single Operation or Assert. The focus on Test includes all the capabilities of TestScript.
 
 By focusing on Test, Fixture, and Variable, all the key capabilities of TestScript are available for reuse.
+
+## Towards syntax
+
+Scripts, TestScripts coded with visible, user understandable functionality, rely on Libraries of test functionality. Libraries are collections of TestScripts intended for reuse. This must be refined.  The TestScripts contained in Libraries are containers of functionality to be reused.  
