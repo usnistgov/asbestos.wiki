@@ -30,17 +30,19 @@ Tests are reusable because they are hard to create and maintain (DRY principle).
 
 TestScripts are organized into two groups: scripts and libraries. Scripts are the documented tests a test harness can run against an SUT. They might be visible in a testing user interface. Libraries are collections of components used to build scripts - the elements of reuse.
 
-## Focus of reuse - use cases
+## Elements of Reuse
+
+Looking at the features of TestScript:
 
 * Setup - common SUT setup
 * Test - entire Test 
 * Operation - single interaction with SUT
 * Assert - one or more if-then's
 
-This list is collapsed into a single element - the Test. Setup is coded as a list of one or more Actions - a Test is a list of one or more actions. A Test can contain a single Operation or Assert. The focus on Test includes all the capabilities of TestScript.
+For reuse this list is collapsed into a single element - the Test. Setup is coded as a list of one or more Actions - a Test is a list of one or more actions. A Test can contain a single Operation or Assert. The focus on Test includes all the capabilities of TestScript.
 
-By focusing on Test, Fixture, and Variable, all the key capabilities of TestScript are available for reuse.
+By focusing on Test, Fixture, and Variable, all the key capabilities of TestScript are available for reuse. These are refered to as Elements of Reuse.
 
 ## Towards syntax
 
-Scripts, TestScripts coded with visible, user understandable functionality, rely on Libraries of test functionality. Libraries are collections of TestScripts intended for reuse. This must be refined.  The TestScripts contained in Libraries are containers of functionality to be reused.  
+Scripts, TestScripts coded with visible, user understandable functionality, rely on Libraries of test functionality. Libraries are collections of TestScripts intended for reuse. This must be refined.  The TestScripts contained in Libraries are containers of functionality to be reused. A Library TestScript published one or more elements of reuse for consumption by Scripts.
