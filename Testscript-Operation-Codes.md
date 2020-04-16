@@ -5,3 +5,5 @@ The uses of these codes should reference this wiki page as action.operation.type
 
 **mhd-pdb-transaction** - extends the base transaction type.  It creates and inserts unique values for MasterIdentifier 
 in DocumentManifest and DocumentReference resources. 
+
+The reference should be to a StructureDefinition and not a wiki page.  This will be corrected in the future.
