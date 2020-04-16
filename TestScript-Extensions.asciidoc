@@ -1,9 +1,10 @@
 :toc:
 
 This is a catalog of extensions added by the project to standard TestScript. These extensions
-use Extension and Contained facets of the FHIR Standard. This is organized by feature even though some features
+use Extension and Contained facets of the FHIR Standard. This is organized by feature as some features
 rely on multiple extensions used in concert.
 
+Many of the extensions affect error handling.
 Before reading this it is important to understand error handling in standard TestScript.  An overview is available
 https://github.com/usnistgov/asbestos/wiki/TestScript-error-handling[here].
 
@@ -12,7 +13,7 @@ https://github.com/usnistgov/asbestos/wiki/TestScript-error-handling[here].
 Standard TestScript offers a form of conditional logic. A failed action in setup terminates the script with
 fail status and does not execute the actions following the failed action. All test sections are skipped as well.
 A failed assertion in a test terminates only the test, not executing the following actions in the test.
-Following tests still execute. These terminations still allow
+Following tests are still run. These terminations still allow
 teardown and auto-delete to occur. In each case the script returns failure in the report.
 
 The conditional extension offers similar if-then semantics but without indicating a script failure.
@@ -28,7 +29,7 @@ or test section without resulting in script failure. If used in setup, the test 
 So instead of terminate on assertion
 failure it offers skip rest of section on assertion failure.
 
-A section (setup or test) can have multiple conditional extensions.  Each one is interprets the rest of the section
+A section (setup or test) can have multiple conditional extensions.  Each one interprets the rest of the section
 as its then clause.
 
 === Example
@@ -50,9 +51,12 @@ as its then clause.
                 <warningOnly value="false"/>
             </assert>
         </action>
+        <!--
+            This action does not execute if the above assert fails but such a failure does not trigger
+            the script to fail.
+        -->
         <action>
             <operation>
-                <!-- references patient from resourceCache in EC -->
                 <description value="submit patient."/>
                 <type>
                     <code value="create"/>
@@ -65,7 +69,7 @@ as its then clause.
         -->
     </test>
 
-== Import extension
+== Modules
 
 Standard TestScript offers no facility for modularity and reuse of components. This extension, actually a collection
 of extensions and a guide for their collective use, offers a way to define reusable components and to reference
@@ -74,17 +78,16 @@ https://github.com/usnistgov/asbestos/wiki/TestScript-Imports[here].
 
 == Reporting TestScript failure
 
-TestReport.result can be coded with pass or fail to indicate the overall status of the execution.  A fail result
+TestReport.result can be returned as pass or fail to indicate the overall status of the execution.  A fail result
 indicates that somewhere in the details is an operation or assertion with fail or error status. This leaves
 out two use case.
 
 When an error happens executing an auto-create, auto-delete, or loading a static fixture there is no place to indicate
-a failure.  TestReport.result indicating fail without underlying details is difficult to diagnose. Handling this
-failure out-of-band, not coded in the TestReport, does not allow the TestReport to be the total result of running
-the test. A failure extension has been added to allow this reporting in a TestReport.
-
-The failure extension is always the direct child of the top level TestReport. A TestReport can contain multiple failure
-extensions.
+a failure in the TestReport.  TestReport.result indicating fail without underlying details is difficult to diagnose.
+Handling this
+failure out-of-band, not coded in the TestReport, does not allow the TestReport to be used as the total result of running
+the test. A failure extension has been added to allow this reporting in a TestReport. A TestReport can contain
+multiple failure extensions.
 
 === Example
 
@@ -99,9 +102,11 @@ TestScript/TestReport have been adapted to code client tests where the SUT sends
 test engine evaluates the message by executing a TestScript resulting in a TestReport. A client test TestScript
 contains only assertions (no operations).
 
-It is desirable to evaluate an input message against all assertions returning to the user a consolidated result. The
-TestScript interpreation of assertions, terminate the test when the first assertion fails, is contrary to this goal.
-Assertions could each be coded in a separate test but this is inconvenient when the test writer wants to use tests
+It is frequently desirable to evaluate an input message against all assertions returning to the user a
+consolidated result. The standard
+TestScript interpretation of handling assertions, terminate the test when the
+first assertion fails, is contrary to this goal.
+Assertions could be coded each in a separate test to get this outcome but this is inconvenient when the test writer wants to use tests
 to organize collections of related assertions in a script.
 
 The multiple errors extension changes the interpretation of assertions.  A test labeled with this extension is not
@@ -201,7 +206,7 @@ if any prior test reported a failure.
 
 Fixtures are a useful tool for identifying the result resource from one operation and feeding it to another operation
 or assertion. When the result is a Bundle, assertions can still be run because FHIRPath can navigate the structure
-of a Bundle. Operations rely on fixtures for write operations.  In TestScript/FHIRPath there is no way to assign
+of a Bundle. Operations rely on fixtures for their inputs.  In TestScript/FHIRPath there is no way to assign
 one resource  out of a bundle to a fixture so that it can be used in a subsequent write operation. This occurs
 frequently when testing transactions which rely on the Bundle resource.
 
@@ -230,7 +235,7 @@ since they have no meaning in this context.  They are included because of their 
 extension consists of two required sub-extensions, urn:fhirPath and urn:sourceId.
 
 The urn:sourceId extension must identify an existing fixture, static or not. This fixture must contain a Bundle.
-The urn:fhirPath extension specified a FHIRPath to be executed against the Bundle. It must  result in a single
+The urn:fhirPath extension specifies a FHIRPath to be executed against the Bundle. It must  result in a single
 resource. This resource is the value of the fixture.
 
 == Operation Codes
@@ -239,5 +244,6 @@ Valueset extensions needed to support MHD are found https://github.com/usnistgov
 
 == Extension URLs
 
-The current extension URLs shown above do not adhere to the FHIR Standard.  This will be corrected in the future.
+The current extension URLs shown above do not adhere to the FHIR Standard nor do they have StructureDefinitions
+behind them.  This will be corrected in the future.
 
