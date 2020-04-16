@@ -13,6 +13,7 @@ fixtures - these can be specified as auto-create and/or auto-delete.
 setup - pre-test interactions with the SUT. Consists of one or more actions.
 
 tests - multiple sections for specifying tests. Each test consists of one or more actions.
+
 teardown - operations to clean up the SUT after testing
 
 An action is either an operation or an assertion. An operation is a HTTP interaction with the SUT.  An
