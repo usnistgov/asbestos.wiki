@@ -8,7 +8,8 @@ script as a test. The term "script  failure" indicates a TestReport with result=
 
 TestScript is divided into a collection of phases.  Each phase is optional:
 
-fixtures - these can be specified as auto-create and/or auto-delete.
+fixtures - messages/resources being managed. Can be static (defined with the test) or dynamic (created during
+the execution of the test). These can be specified as auto-create and/or auto-delete.
 
 setup - pre-test interactions with the SUT. Consists of one or more actions.
 
