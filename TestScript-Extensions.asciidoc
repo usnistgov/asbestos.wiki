@@ -5,7 +5,7 @@ use Extension and Contained facets of the FHIR Standard. This is organized by fe
 rely on multiple extensions used in concert.
 
 Before reading this it is important to understand error handling in standard TestScript.  An overview is available
-https://github.com/usnistgov/asbestos/wiki/TestScript_error_handling[here].
+https://github.com/usnistgov/asbestos/wiki/TestScript-error-handling[here].
 
 == Conditional
 
