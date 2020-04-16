@@ -11,21 +11,21 @@ TestScript is divided into a collection of phases.  Each phase is optional:
 fixtures - messages/resources being managed. Can be static (defined with the test) or dynamic (created during
 the execution of the test). These can be specified as auto-create and/or auto-delete.
 
-setup - pre-test interactions with the SUT. Consists of one or more actions.
+setup - pre-test interactions with the SUT. Consists of one or more actions. There is at most one setup section.
 
-tests - multiple sections for specifying tests. Each test consists of one or more actions.
+tests - specification of tests. Each test consists of one or more actions. There can be any number of tests in a script.
 
 teardown - operations to clean up the SUT after testing
 
 An action is either an operation or an assertion. An operation is a HTTP interaction with the SUT.  An
-assertion is a pass/fail test based on current state.
-
+assertion is a pass/fail evaluation of the current state.
 
 Overall, a report returns pass or fail as a top level result. Fail is indicated when one or more actions
 (operation or assertion) generates a fail or error result. Actions generate fail when an assertion is not
 satisfied. There is a special case where an operation is not followed immediately by an assertion. If the operation
 returns a 4XX or 5XX HTTP response code this is treated as a fail. An operation immediately followed
-by an assertion allows for negative testing. Assertions can be coded with warningOnly=true so that
+by an assertion allows for negative testing. The assertion can determine whether the HTTP response
+is acceptable. Assertions can be coded with warningOnly=true so that
 the assertion failure does not result in a script failure but still allows for reporting to a user.
 Errors are generated for internal test engine problems.
 
@@ -40,7 +40,8 @@ actions in setup are not run.  Tests are not run. Teardown is run and fixture au
 
 == Failure in a test
 
-When an action in a test fails, the actions following the failed action are not run.  But, tests following the failed
+When an action in a test fails, the actions following the failed action, in the same test, are not run.
+But, tests following the failed
 test are run. Teardown is run and fixture auto-deletes are run.
 
 == Failure in teardown
