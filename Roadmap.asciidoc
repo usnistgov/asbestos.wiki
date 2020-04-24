@@ -48,6 +48,9 @@ New section below current self test on home page. These are all elements of tool
 * [ ] All assertions reference profile/standard with on-screen documentation
 
 === TestScript extensions
+* [x] Module call (TestScript calling TestScript) - test logic reuse
+* [x] Conditional logic
+* [x] Expanded error handling/reporting
 * [ ] Add new extensions as necessary
 * [ ] Upgrade extension URLs to point to proper StructureDefinitions
 
@@ -59,6 +62,9 @@ New section below current self test on home page. These are all elements of tool
 * [ ] OAuth
 
 === MHDS
+
+=== Related IHE *m profiles
+* [ ] Evaluate IHE profile listed in MHDS for inclusion in toolkit
 
 === API
 * [ ] Define functionality
