@@ -1,19 +1,81 @@
-:toc:
+
 
 == Roadmap
+
+This Roadmap is incomplete and always will be.  It lists features we have given thought to and realize are needed.
+New features will be added over time.
 
 === Inspector
 * [*] Base::
 Basic functionality
 * [ ] Applied to static fixtures
 * [*] Fixture and variable display in each action
+* [ ] Label references valid/broken on screen
 
 === Structure definition
-* [*] Standard applied checked in Inspector
+* [*] Standard StructureDefinitions runnable in Inspector
 * [ ] Installed definitions
-* [ ] Run as part of test script
+* [ ] Run as part of test script (profile hook)
 
-=== Selftest - new section
+=== Selftest
+New section below current self test on home page. These are all elements of tool installation.
+
 * [ ] Patient installation
-* [ ] Reference document installation
-* [ ] Self test client vs server
+* [ ] Reference Binary (documents) installation
+* [ ] Self test - client vs server
+
+=== Editor/debugger
+* [x] Breakpoints
+* [x] Continue from break point
+* [ ] Edit / eval assertion coding (including FHIRPath)
+* [ ] Edit full tests (add tests/operations/assertions)
+* [ ] Author new tests
+* [ ] Run/eval during edit session
+* [ ] Save edit session
+* [ ] LINT for TestScript
+* [ ] Write test authoring guide which includes our TestScript extensions
+
+=== Test writing
+* [ ] Adapt current tests to new modular structure
+* [ ] Finish round 1 server tests for Comprehensive
+* [ ] Finish round 1 client tests for Comprehensive
+* [ ] Finish round 1 server tests for Minimal
+* [ ] Finish round 1 client tests for Minimal
+* [ ] Search tests (consumer/responder) - server tests
+* [ ] Search tests (consumer/responder) - client tests
+* [ ] Retrieve tests (consumer/responder) - server tests
+* [ ] Retrieve tests (consumer/responder) - client tests
+* [ ] All assertions reference profile/standard with on-screen documentation
+
+=== TestScript extensions
+* [ ] Add new extensions as necessary
+* [ ] Upgrade extension URLs to point to proper StructureDefinitions
+
+=== Comprehensive channel
+* [ ] Fill in missing translations
+
+=== Security environment
+* [ ] TLS
+* [ ] OAuth
+
+=== MHDS
+
+=== API
+* [ ] Define functionality
+
+=== Test Engine
+* [ ] Extend minimalId to compare values
+* [ ] Add validation against profile/StructureDefinition
+
+=== Beyond MHD
+* [ ] Open for discussion
+
+=== FHIR Standard
+* [ ] Track new versions
+* [ ] Should a version of tool be FHIR version specific or selectable?
+
+=== Tech
+* [ ] Upgrade Java version from 8
+* [ ] Vue 3
+* [ ] Typescript
+* [ ] Automated UI testing

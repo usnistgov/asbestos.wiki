@@ -1,0 +1,18 @@
+== Release Schedule
+
+=== Summer 2020
+
+==== Alpha 1
+
+* TestScript extensions - modular test definitions, new conditional logic (used in Patient installation),
+error reporting
+* Adapt test engine and test display to new TestScript extensions
+* Update round 1 tests to use new TestScript extensions (PDB/server tests)
+* Static fixture/variable display in inspector
+* New test UI
+
+==== Alpha 2
+
+* Update round 1 tests to modular test structure (PDB/client tests)
+* Client vs server self test (PDB)
+* Debugger / assertion editor?
