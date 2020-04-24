@@ -1,0 +1,19 @@
+:toc:
+
+== Roadmap
+
+=== Inspector
+* [*] Base::
+Basic functionality
+* [ ] Applied to static fixtures
+* [*] Fixture and variable display in each action
+
+=== Structure definition
+* [*] Standard applied checked in Inspector
+* [ ] Installed definitions
+* [ ] Run as part of test script
+
+=== Selftest - new section
+* [ ] Patient installation
+* [ ] Reference document installation
+* [ ] Self test client vs server
