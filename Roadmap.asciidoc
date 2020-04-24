@@ -20,7 +20,7 @@ Basic functionality
 === Selftest
 New section below current self test on home page. These are all elements of tool installation.
 
-* [ ] Patient installation
+* [ ] Patient installation (currently on Test Collection list only)
 * [ ] Reference Binary (documents) installation
 * [ ] Self test - client vs server
 
