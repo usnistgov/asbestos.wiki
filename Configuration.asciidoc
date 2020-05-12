@@ -108,16 +108,16 @@ For conformance testing, the toolkit setup panel establishes the test Patients i
 4. Repeat the query.
 5. Build the cache entry.
 
-The cache entry holds the Patient resource and the fullUrl where it resides.  The cache (directory) is located at:
+The cache entry holds the Patient resource and the fullUrl where it resides.  The cache (directory) for the default channel is located at:
   
     asbestos/tomcat/Toolkits/ExternalCache/FhirTestLogs/default__default/cache/Patient/
 
 where default__default represents the default testSession and the default channel. Setup establishes this.
 
-It is possible to load the test Patients into the server being tested, usually called the "sut" channel. This is done by selecting the sut channel and then the Test_Patients test collection and then RunAll. This will create a cache at:
+It is possible to load the test Patients into the server being tested, usually called the "sut" channel. This is done by selecting the sut channel and then the Test_Patients test collection and then RunAll (from the conformance test panel displayed when you select the test collection). This will create a cache at:
 
     asbestos/tomcat/Toolkits/ExternalCache/FhirTestLogs/default__sut/cache/Patient/
 
 Which cache is used when running a conformance test? First it looks in the cache associated with the channel being tested. If you are testing the server configured in the sut channel then the sut cache is used.  If the channel you are testing does not have a cache then the default channel cache is used.
 
-Is it possible to have a third server act as the Patient server?  Yes. But this option is not available in the user interface at this time. It may be added when we have a need.
+Is it possible to have a third server act as the Patient server?  Yes, the server code has the capability. But this option is not available in the user interface at this time. It will be added when we have a need.
