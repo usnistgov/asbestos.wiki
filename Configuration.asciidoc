@@ -98,7 +98,9 @@ and message validation in FHIR Toolkit will fail. The minimum content of this di
 
 == Using a different server for Patients during Conformance testing
 
-For conformance testing, toolkit setup establishes the test Patients in the default testSession, default channel server (HAPI). The processing steps are, for each Patient:
+Note: this feature was added starting in version 2.0.0-alpha-1.
+
+For conformance testing, the toolkit setup panel establishes the test Patients in the default testSession, default channel server (HAPI). The processing steps are, for each Patient:
 
 1. Query the default server for the Patient by first name, last name, and date of birth.
 2. If found build a cache entry.
@@ -110,12 +112,12 @@ The cache entry holds the Patient resource and the fullUrl where it resides.  Th
   
     asbestos/tomcat/Toolkits/ExternalCache/FhirTestLogs/default__default/cache/Patient/
 
-where default__default represents the default testSession and the default channel.
+where default__default represents the default testSession and the default channel. Setup establishes this.
 
-It is possible to load the test Patients into the server being tested, usually called the "sut" channel. This is done by selecting the sut channel and the Test_Patients test collection and then RunAll. This will create a cache at:
+It is possible to load the test Patients into the server being tested, usually called the "sut" channel. This is done by selecting the sut channel and then the Test_Patients test collection and then RunAll. This will create a cache at:
 
     asbestos/tomcat/Toolkits/ExternalCache/FhirTestLogs/default__sut/cache/Patient/
 
 Which cache is used when running a conformance test? First it looks in the cache associated with the channel being tested. If you are testing the server configured in the sut channel then the sut cache is used.  If the channel you are testing does not have a cache then the default channel cache is used.
 
-Is it possible to have a third server act as the Patient server?  Yes. But this option is not available in the user interface. It may be added when we have a need.
+Is it possible to have a third server act as the Patient server?  Yes. But this option is not available in the user interface at this time. It may be added when we have a need.
