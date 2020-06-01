@@ -1,6 +1,6 @@
 # How does Resource static load work?
 
-Toolkit manages some frequently references resources in the default FHIR server (usually the local installation of HAPI). 
+Toolkit manages some frequently referenced resources in the default FHIR server (usually the local installation of HAPI). 
 From this comes two issues: why bother with static loading and how does it work?
 
 ## Why?
