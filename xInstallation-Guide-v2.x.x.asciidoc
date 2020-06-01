@@ -135,24 +135,6 @@ https://hapifhir.io/
 == The Default External Cache Location
 The default ExternalCache location for all Toolkits is `<installation-directory>/tomcat/Toolkits/ExternalCache`
 
-== HOW-TO
-=== [[Replace XDS Toolkit with another version]]
-=== TBD: [[Replace FHIR Toolkit with another version]]
-=== TBD: [[Replace HAPI FHIR with another version]]
-=== Changing the `ExternalCache` directory
-The External Cache directory is specified by the -DEXTERNAL_CACHE Java System Property in the `<installation-directory>/tomcat/Toolkits/FhirToolkit/bin/setenv.sh` (or `setenv.bat`). If an alternate External Cache location is desired, please update the `-DEXTERNAL_CACHE` Java System Property in the "setenv" batch file/script.
-=== Changing FHIR Toolkit host name
-The default host name used by the FhirToolkit is "localhost". This value is reflected in the FhirToolkit Capability Statement and also used by the backend API calls. If you wish to change the host name, please update the following:
-* Update the relevant part of the `fhirToolkitBase` property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/webapps/ROOT/serviceProperties.json`
-* Update the relevant part of the `fhirToolkitBase` property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
-=== Changing FHIR Toolkit port
-The default port used by the FhirToolkit web application is 9760. This value is reflected in the FhirToolkit Capability Statement and also used by the backend API calls. If you wish to change the port, stop the Tomcat instance and please update the following:
-* Update the relevant part of the fhirToolkitBase property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/webapps/ROOT/serviceProperties.json`
-* Update the relevant part of the fhirToolkitBase property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
-* Update the relevant part of the `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/server.xml`
-(Other Tomcat related ports such as 9705, 9709, 9743 are also configured in the same `server.xml` file.)
-
-Restart Tomcat.
 
 
 HL7(R), HEALTH LEVEL SEVEN(R), FHIR(R) and the FHIR Logo (R) are trademarks owned by Health Level Seven International, registered with the United States Patent and Trademark Office.

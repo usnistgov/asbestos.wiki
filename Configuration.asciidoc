@@ -96,6 +96,25 @@ and message validation in FHIR Toolkit will fail. The minimum content of this di
        default/
            codes.xml
 
+== HOW-TO
+=== [[Replace XDS Toolkit with another version]]
+=== TBD: [[Replace FHIR Toolkit with another version]]
+=== TBD: [[Replace HAPI FHIR with another version]]
+=== Changing the `ExternalCache` directory
+The External Cache directory is specified by the -DEXTERNAL_CACHE Java System Property in the `<installation-directory>/tomcat/Toolkits/FhirToolkit/bin/setenv.sh` (or `setenv.bat`). If an alternate External Cache location is desired, please update the `-DEXTERNAL_CACHE` Java System Property in the "setenv" batch file/script.
+=== Changing FHIR Toolkit host name
+The default host name used by the FhirToolkit is "localhost". This value is reflected in the FhirToolkit Capability Statement and also used by the backend API calls. If you wish to change the host name, please update the following:
+* Update the relevant part of the `fhirToolkitBase` property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/webapps/ROOT/serviceProperties.json`
+* Update the relevant part of the `fhirToolkitBase` property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
+=== Changing FHIR Toolkit port
+The default port used by the FhirToolkit web application is 9760. This value is reflected in the FhirToolkit Capability Statement and also used by the backend API calls. If you wish to change the port, stop the Tomcat instance and please update the following:
+* Update the relevant part of the fhirToolkitBase property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/webapps/ROOT/serviceProperties.json`
+* Update the relevant part of the fhirToolkitBase property in `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
+* Update the relevant part of the `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/server.xml`
+(Other Tomcat related ports such as 9705, 9709, 9743 are also configured in the same `server.xml` file.)
+
+Restart Tomcat.
+
 == Using a different server for Patients during Conformance testing
 
 Note: this feature was added starting in version 2.0.0-alpha-1.
@@ -109,7 +128,7 @@ For conformance testing, the toolkit setup panel establishes the test Patients i
 5. Build the cache entry.
 
 The cache entry holds the Patient resource and the fullUrl where it resides.  The cache (directory) for the default channel is located at:
-  
+
     asbestos/tomcat/Toolkits/ExternalCache/FhirTestLogs/default__default/cache/Patient/
 
 where default__default represents the default testSession and the default channel. Setup establishes this.
