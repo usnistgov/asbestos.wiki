@@ -38,6 +38,8 @@ client messages after passing through the proxy and as a support FHIR server whe
 
 ## Key Facilities
 
+### Channel
+
 The key facility in FHIR Toolkit is the Channel.  A channel is a path through the proxy.  As such it has
 the following features:
 
@@ -46,6 +48,10 @@ the following features:
 * A type: FHIR (type) forwards the exact message.  MHD (type) translates from MHD to XDS.
 * An environment.  This is a concept taken from XDS Toolkit that defines the valid codes. This is used only
 for MHD channels.
+
+### Inspector
+
+The Inspector is a graphical tool for inspecting the contents of tests and servers.
 
 ## FHIR TestScript
 
