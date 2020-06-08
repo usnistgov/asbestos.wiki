@@ -11,7 +11,7 @@
 * UI written in Vue
 * Packaged in Tomcat
 * Downloaded as ZIP file - Includes Tomcat and all services pre-installed
-* Developed on and deployed to Windows, Linux, Mac
+* Developed on and deploy-able to Windows, Linux, Mac
 
 == Major Services
 * Recording proxy
