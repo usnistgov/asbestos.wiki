@@ -38,30 +38,33 @@ While there is one Tomcat Home there are several Tomcat Bases (independent insta
 Java 8 should be installed and accessible through your system shell environment or command prompt. The system should also meet requirements to run Apache Tomcat Server Version 9.0.26. At least one of these environment variables is needed to run this program: `JAVA_HOME` or `JRE_HOME`. The following system ports should be available and free to use:
 
 === FHIR Toolkit Ports
-| Port | Used by|
-|------|-|
-|9705| Tomcat Shutdown port|
-|9709| AJP|
-|9743| TLS (reserved for future use)|
-|9760| HTTP|
+|===
+| Port | Used by
+|9705| Tomcat Shutdown port
+|9709| AJP
+|9743| TLS (reserved for future use)
+|9760| HTTP
+|===
 
 === XDS Toolkit Ports
-| Port | Used by|
-|------|-|
-| 5000-5015 | PIF Listener port range|
-| 7297 | Proxy Port|
-|9770 | HTTP |
-|9773 | TLS |
-|9775 | Tomcat Shutdown port|
-|9779 | AJP|
+|===
+| Port | Used by
+| 5000-5015 | PIF Listener port range
+| 7297 | Proxy Port
+|9770 | HTTP
+|9773 | TLS
+|9775 | Tomcat Shutdown port
+|9779 | AJP
+|===
 
 == Terms
-|Term | Description |
-|-----|-------------|
-|CATALINA_HOME | The Tomcat installation directory.|
-|CATALINA_BASE | The CATALINA_BASE environment variable specifies location of the root directory of the "active configuration" of Tomcat. See `tomcat/RUNNING.txt` for more details on CATALINA_BASE. Each type of Toolkit (FHIR, XDS) makes use of a dedicated CATALINA_BASE.|
-|FHIR Toolkit| NIST FHIR Toolkit is used for the IHE MHD profiles and FHIR testing.|
-|XDS Toolkit| NIST XDS Toolkit is used for the IHE XDS profiles. |
+|===
+|Term | Description
+|CATALINA_HOME | The Tomcat installation directory.
+|CATALINA_BASE | The CATALINA_BASE environment variable specifies location of the root directory of the "active configuration" of Tomcat. See `tomcat/RUNNING.txt` for more details on CATALINA_BASE. Each type of Toolkit (FHIR, XDS) makes use of a dedicated CATALINA_BASE.
+|FHIR Toolkit| NIST FHIR Toolkit is used for the IHE MHD profiles and FHIR testing.
+|XDS Toolkit| NIST XDS Toolkit is used for the IHE XDS profiles.
+|===
 
 == Contents
 The `asbestos_complete1.0.0.zip` file contains a Tomcat Application Server bundled with the following Java Web
@@ -120,8 +123,6 @@ real hostname.
 
 There are currently two sources for configuration information: the HOW-TO section below and
 https://github.com/usnistgov/asbestos/wiki/Configuration.  These will be combined in the future.
-
-=== Optional: Running Only the FHIR Toolkit (without HAPI FHIR or XDS Toolkit)
 
 == HL7 HAPI FHIR
 
