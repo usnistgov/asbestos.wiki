@@ -111,3 +111,17 @@
 ** Ease of installation
 ** Scriptable
 ** OS tools can peek inside when UI function not available
+
+== Workflows
+
+=== Client testing
+System Under Test initiates the message.
+
+image::Client_workflow.png[]
+
+=== Server testing
+System Under Test receives the message.
+
+image::Server_workflow.png[]
+
+
