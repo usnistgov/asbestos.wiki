@@ -24,6 +24,10 @@
 
 [Profiling](http://www.hl7.org/fhiR/profiling.html)
 
+[ValueSet](http://hl7.org/fhir/valueset.html)
+
+[CodeSystem](http://hl7.org/fhir/codesystem.html)
+
 ## Key Topics
 
 [Resource References](https://www.hl7.org/fhir/references.html)
