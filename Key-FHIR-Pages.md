@@ -60,9 +60,13 @@
 
 [Validation](http://hl7.org/fhir/R4/validation.html)
 
+[Terminologies](http://hl7.org/fhir/terminologies.html)
+
 ## HAPI
 
 [StructureDefinition](http://hapifhir.io/doc_validation.html)
+
+[Forum](https://groups.google.com/forum/#!forum/hapi-fhir)
 
 ## Other
 
