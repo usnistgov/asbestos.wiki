@@ -64,9 +64,14 @@
 
 ## HAPI
 
-[StructureDefinition](http://hapifhir.io/doc_validation.html)
+[Home](https://hapifhir.io/)
+
+[GitHub](https://github.com/jamesagnew/hapi-fhir)
 
 [Forum](https://groups.google.com/forum/#!forum/hapi-fhir)
+
+[StructureDefinition](http://hapifhir.io/doc_validation.html)
+
 
 ## Other
 
