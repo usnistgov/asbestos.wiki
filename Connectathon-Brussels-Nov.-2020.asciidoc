@@ -13,6 +13,10 @@ NOTE: HTTPS on FHIR is not supported. You must the HTTP Channel Base address in 
 === Launching XDS Toolkit UI
 https://cat-nist-tools.ihe-europe.net:8099/xdstools/
 
+==== Red/Green/Blue simulators
+The cat__regrep simulator is configured to accept Red/Green/Blue Patient ID Assigning Authority.
+	homeCommunityID OID	urn:oid:1.3.6.1.4.1.21367.2011.2.6.233
+	repositoryUniqueID OID	1.3.6.1.4.1.21367.2011.2.3.383
 
 == Overview
 
