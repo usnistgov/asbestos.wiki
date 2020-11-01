@@ -18,6 +18,10 @@ The cat__regrep simulator is configured to accept Red/Green/Blue Patient ID Assi
 	homeCommunityID OID	urn:oid:1.3.6.1.4.1.21367.2011.2.6.233
 	repositoryUniqueID OID	1.3.6.1.4.1.21367.2011.2.3.383
 
+== Useful Connectathon Toolkit Links
+Managing System Configurations at Connectathon
+https://github.com/usnistgov/iheos-toolkit2/wiki/Managing-System-Configurations-at-Connectathon
+
 == Overview
 
 The toolkit download is a zip file named asbestos.version.zip.  It contains a full installation of Tomcat pre-loaded with the FHIR Toolkit component and allows for additional components.  The components are:
