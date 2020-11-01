@@ -13,8 +13,6 @@ NOTE: HTTPS on FHIR is not supported. You must the HTTP Channel Base address in 
 === Launching XDS Toolkit UI
 https://cat-nist-tools.ihe-europe.net:8099/xdstools/
 
-=== Launching HAPI FHIR UI
-http://cat-nist-tools.ihe-europe.net:7080/fhir/
 
 == Overview
 
