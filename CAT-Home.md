@@ -4,19 +4,12 @@ Note: these links only work on the testing network.
 
 ## XDS Toolkit
 
-http://nist1:8080/xdstools
+https://cat-nist-tools.ihe-europe.net:8099/xdstools/
 
-or
-
-http://10.242.128.48:8080/xdstools
 
 ## FHIR Toolkit
 
-http://nist1:9760
-
-or
-
-http://10.242.128.48:9760
+https://cat-nist-tools.ihe-europe.net:9443/
 
 Documentation for some tests:  [[Connectathon-FAQ]]
 
