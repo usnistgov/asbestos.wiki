@@ -61,13 +61,22 @@ looks like:
 
 image:inspector.png[]
 
-To review the raw messages captured by the proxy use the header section:
+To review the event messages captured by the proxy use the header section:
 
-image:proxy_content.png[]]
+image:proxy_content.png[]
 
 which allows you to select the request or response message as viewed
 from the client system or from the server system. Remember, the Proxy is in the middle and it does some necessary
 header rewriting.
+
+==== Event Messages
+Event message display reads the +request_body.txt+ file, which is based on the https://hapifhir.io/hapi-fhir/docs/model/parsers.html#encoding-aka-serializing[HAPI FHIR Library pretty printing].
+
+===== Issues
+HAPI FHIR Library does not include the Contained resource if there are no references to it in the bundle, or the Contained resource id is invalid. See this https://github.com/hapifhir/hapi-fhir/issues/1186[link].
+
+==== Raw Messages
+Message display reads the +request_body.bin+ file, which is based on the raw proxy capture.
 
 More advanced views are available below that
 
