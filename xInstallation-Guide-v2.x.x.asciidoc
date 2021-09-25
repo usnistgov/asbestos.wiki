@@ -1,4 +1,7 @@
+The newer version of the Installation Guide v2.2.x can be found here: https://github.com/usnistgov/asbestos/wiki/Installation-Guide-v2.2.x
+
 :toc:
+
 
 == Overview
 
