@@ -105,7 +105,7 @@ Toolkit (in that order).
 
 |===
 |Script  |
-|`start.sh [jre1.8]` | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). If you are using Java 8, you must supply the additional parameter 'jre1.8' to start.sh. Java 9 and above do not require this parameter.
+|`start.sh [jre1.8]` | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). If you are using Java 8, you must supply the additional parameter `jre1.8` to `start.sh`. Java 9 and above do not require this parameter.
 |`stop.sh`  | to stop all components
 |===
 
@@ -114,7 +114,7 @@ Toolkit (in that order).
 |===
 |Batch file  | |
 |`start.bat [jre1.8]` | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). **Note:** `start.bat`
-must be typed along with the `.bat` file extension. If you are using Java 8, you must supply the additional parameter 'jre1.8' to start.bat. Java 9 and above do not require this parameter.|
+must be typed along with the `.bat` file extension. If you are using Java 8, you must supply the additional parameter `jre1.8` to start.bat. Java 9 and above do not require this parameter.|
 |`stop.bat`  | To stop all components |
 |===
 
