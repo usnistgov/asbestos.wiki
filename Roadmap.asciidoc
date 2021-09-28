@@ -27,7 +27,8 @@ New section below current self test on home page. These are all elements of tool
 === Editor/debugger
 * [x] Breakpoints
 * [x] Continue from break point
-* [ ] Edit / eval assertion coding (including FHIRPath)
+* [x] Eval assertion coding (including FHIRPath)
+* [ ] Edit assertion coding (including FHIRPath)
 * [ ] Edit full tests (add tests/operations/assertions)
 * [ ] Author new tests
 * [ ] Run/eval during edit session
@@ -36,12 +37,14 @@ New section below current self test on home page. These are all elements of tool
 * [ ] Write test authoring guide which includes our TestScript extensions
 
 === Test writing
-* [ ] Adapt current tests to new modular structure
-* [ ] Finish round 1 server tests for Comprehensive
-* [ ] Finish round 1 client tests for Comprehensive
-* [ ] Finish round 1 server tests for Minimal
-* [ ] Finish round 1 client tests for Minimal
-* [ ] Search tests (consumer/responder) - server tests
+* [x] Adapt current tests to new modular structure
+* [x] Finish round 1 server tests for Comprehensive
+* [x] Finish round 1 client tests for Comprehensive
+* [x] Finish round 1 server tests for Minimal
+* [x] Finish round 1 client tests for Minimal
+* [ ] Finish round 1 client tests for MHDv4 Minimal 
+* [x] Finish round 1 server tests for MHDv4 Minimal 
+* [x] Search tests (consumer/responder) - server tests
 * [ ] Search tests (consumer/responder) - client tests
 * [ ] Retrieve tests (consumer/responder) - server tests
 * [ ] Retrieve tests (consumer/responder) - client tests
@@ -78,10 +81,10 @@ New section below current self test on home page. These are all elements of tool
 
 === FHIR Standard
 * [ ] Track new versions
-* [ ] Should a version of tool be FHIR version specific or selectable?
+* [x] Should a version of tool be FHIR version specific or selectable?
 
 === Tech
-* [ ] Upgrade Java version from 8
+* [x] Upgrade Java version from 8
 * [ ] Vue 3
 * [ ] Typescript
 * [ ] Automated UI testing
