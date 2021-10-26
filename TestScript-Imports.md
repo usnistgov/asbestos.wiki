@@ -182,7 +182,7 @@ called with:
         "valueString": "patientResourceId"
     }
     
-There is no corresponding module header declaration.  The variable is passed to the module as is.
+There is no corresponding module header declaration.  The literal variable value string is passed to the module as is.
 
 ### TestReport
 
