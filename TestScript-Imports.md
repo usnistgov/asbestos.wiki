@@ -36,7 +36,7 @@ to have an id attribute which holds the id of the fixture.  Dynamic fixtures are
 is assigned using the targetId attribute of the operation.
 
 **Variable** - reference to part of a Fixture. Variables are used to extract content out of a Fixture header or body 
-for inclusion in an operation or assert. Variables can also hold fixed data (a constant).
+for inclusion in an operation or assert. Variables can also hold fixed data (a constant). If there exists a local variable defined in TestScript, an external variable or the variable that is passed into a module component with the same name overrides the local variable value.
 
 ## Targets of reuse
 
