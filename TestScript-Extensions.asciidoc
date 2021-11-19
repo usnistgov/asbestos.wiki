@@ -202,6 +202,16 @@ if any prior test reported a failure.
 
     </TestScript>
 
+== Expected Test Failures
+Negative tests send invalid data and the Test Action Operation is expected to fail. In this case, if there a Test with a single Action and an Operation with an imported component, the following extension can be used to treat the Test as passed. This is a blanket approach on the entire imported series of actions for now in that, the user must check to see if the actual error is expected on a particular action and not some other unexpected error has happened. In the future, a more precise way to target a certain failure should be considered.
+
+    <test>
+        <description value="PDB Validations."/>
+        <action>
+            <modifierExtension url="urn:asbestos:test:action:expectFailure"/>
+            <operation>
+    ...
+
 == Sub-Fixtures
 
 Fixtures are a useful tool for identifying the result resource from one operation and feeding it to another operation
