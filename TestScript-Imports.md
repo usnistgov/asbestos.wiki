@@ -190,6 +190,10 @@ called with:
     
 There is no corresponding module header declaration.  The literal variable value string is passed to the module as is.
 
+### Anonymous Variables
+When a module is called, the local variable map is searched for the variable name. If the internal TestScript variable map key does not exist, the parent TestScript variable map, if it exists, is used to search for the key. If this key is not found, the key is treated as a variable value can be evaluated for an expression against an anonymous fixture and the value is considered an output of an anonymous variable. Anonymous variables can be expressions like '1' or 'true'. This eliminates the requirement to code simple variables in the parent TestScript. However, the module component definition still requires the parameter mapping as required for the variable-in parameter mapping in the TestScript header. If the evaluated expression string is an empty string, then it is an error that the variable in question is an un-referenced variable error. Anonymous variables are traceable in the TestReport, if the Test is Passes, and shown in the "Called Module:" report section.
+
+
 ### TestReport
 
 Running a TestScript returns a TestReport. That is unchanged. The top level TestScript, the script as discussed
