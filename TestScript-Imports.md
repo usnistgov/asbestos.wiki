@@ -48,16 +48,22 @@ tests.
 
 ## Scripts and Components and Libraries
 
+The Component term refers to the internal TestScript extension URI. The term module is used interchangeably with component.
+
 To achieve reuse, TestScripts are divided into two types: scripts and components. Scripts are the 
 documented tests a test harness 
 can run against an SUT. They might be visible in a testing user interface. A script is a standalone test.
 
 Components are 
-used to build scripts. A components is never a standalone test. It contains test instructions that can be bundled into 
+used to build scripts. A component can be either a standalone TestScript or an import of TestScript Action(s). It contains test instructions that can be bundled into 
 a script. Components are stored in a Library.
 Libraries, as stored on the file system, are directories containing TestScript files (XML or JSON). A component
 is defined in a TestScript file. Scripts are authored with a combination of custom content and references to 
 components.
+
+For standalone test import, the parent TestScript must have a Test reserved for the import of another TestScript. The Test Action Operation is used for the import module call. The imported TestScript can have many Tests. The reason for a Test reservation is that it conveys the imported top-level TestScript TestReport status. In the UI, the display component is a recursive Test display, so when the Test is expanded, it shows in the Test details. 
+
+For a direct transfer of TestScript Action imports, importing a TestScript means that 1) Component or Module has only one Test, all of its actions are directly transferred to the parent TestScript Test. Many Modules can be imported within a parent TestScript Test Operation. When is pattern is used, there is a Test with a series of imported actions. 
 
 ## Referencing Components from a Script
 
