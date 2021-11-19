@@ -203,7 +203,7 @@ if any prior test reported a failure.
     </TestScript>
 
 == Expected Test Failures
-Negative tests send invalid data and the Test Action Operation is expected to fail. In this case, if there a Test with a single Action and an Operation with an imported component, the following extension can be used to treat the Test as passed. This is a blanket approach on the entire imported series of actions for now in that, the user must check to see if the actual error is expected on a particular action and not some other unexpected error has happened. In the future, a more precise way to target a certain failure should be considered.
+Negative tests send invalid data and the Test Action Operation is expected to fail. In this case, if there a Test with a single Action and an Operation with an imported component, the following extension can be used to treat the Test as passed. This is a blanket approach on the entire imported series of actions for now in that, the user must check to see if the actual error is expected on a particular action and not some other unexpected error has happened. In the future, a more precise way to target a certain failure should be considered. This extension is usually used for passive assertions or assertions against a static fixture, any unexpected errors should be caught by the persistence search operation on the document responder.
 
     <test>
         <description value="PDB Validations."/>
