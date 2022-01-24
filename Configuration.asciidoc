@@ -137,3 +137,8 @@ port, stop the Tomcat instance and:
 (Other Tomcat related ports such as 9705, 9709, 9743 are also configured in the same `server.xml` file.)
 * Restart Tomcat.
 
+=== Setup HTTPS and TLS
+Additional setup is required to make Asbestos Release run in HTTPS and TLS. What this means is only the web user interface and the Asbestos TestEngine backend servlets will be configured to use a TLS web server certificate. Asbestos Channels and Asbestos Tests still use regular HTTP (non-TLS) ports for conformance and interoperability testing purposes.
+
+See this page to https://github.com/usnistgov/iheos-toolkit2/wiki/Tomcat-SSL-configuration-for-HTTPS#configure-application-and-tomcat-for-an-https-connection[Configure XDS Toolkit for HTTPS]
+
