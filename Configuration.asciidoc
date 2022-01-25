@@ -197,14 +197,15 @@ If Apache Proxy is being used as a frontend web server proxy, some ports should 
      ProxyPassReverse /xdstools ajp://127.0.0.1:9779/xdstools
 ----
 
-=== Apache ssl.conf
+==== Apache ssl.conf
 ----
     SSLCertificateFile /opt/NA-2021/Asbestos/certs/ServerCertificate.crt
     
     #   Server Private Key:
     SSLCertificateKeyFile /opt/NA-2021/Asbestos/certs/priv.key 
+----
     
-=== Service Properties file
+==== Service Properties file
 
 ----
     # TLS XdsToolkit base path should not end with a slash
@@ -250,3 +251,23 @@ If Apache Proxy is being used as a frontend web server proxy, some ports should 
     # startup sessionId
     startUpSession=default
 ----
+
+==== serviceProperties.json
+Update +httpsFhirToolkitBase+ to the same value in +service.properties+
+----
+    "httpsFhirToolkitBase": "${httpsFhirToolkitBase}",
+    "fhirToolkitBase": "${fhirToolkitBase}",
+----
+
+==== When Vue links do not work as expected, check this Tomcat rewrite.config file
+----
+    RewriteRule ^/about(.*)$    /index.html [L]
+    RewriteRule ^/setup(.*)$    /index.html [L]
+    RewriteRule ^/mhdtesting(.*)$ /index.html [L]
+    RewriteRule ^/home(.*)$    /index.html [L]
+    RewriteRule ^/configurations(.*)$    /index.html [L]
+    RewriteRule ^/session(.*)$    /index.html [L]
+    RewriteRule ^/script(.*)$     /index.html [L]
+----
+
+
