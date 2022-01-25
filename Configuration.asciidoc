@@ -260,6 +260,19 @@ Update +httpsFhirToolkitBase+ to the same value in +service.properties+
     "fhirToolkitBase": "${fhirToolkitBase}",
 ----
 
+==== Admin SignIn features requires an update to Tomcat conf\tomcat-users.xml file:
+[source,xml]
+----
+    <!-- begin FhirToolkit Channel Configuration editor authorization -->
+    
+    
+    <role rolename="editRole"/>
+    
+    <user roles="editRole" password="easy" username="admin"/>
+    
+    <!-- end FhirToolkit -->
+----
+
 ==== When Vue links do not work as expected, check this Tomcat rewrite.config file
 ----
     RewriteRule ^/about(.*)$    /index.html [L]
