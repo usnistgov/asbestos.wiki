@@ -142,3 +142,111 @@ Additional setup is required to make Asbestos Release run in HTTPS and TLS. What
 
 See this page to https://github.com/usnistgov/iheos-toolkit2/wiki/Tomcat-SSL-configuration-for-HTTPS#configure-application-and-tomcat-for-an-https-connection[Configure XDS Toolkit for HTTPS]
 
+==== Create a Java Keystore with the web server certifcate.
+If PEM files need to be converted into a Java Keystore,
+
+Concatenate the files in this order as shown: 
+
+    cat ServerCertificate.crt Intermediate.crt Root.crt private.key > fullchain.pem
+
+Create an intermediate PKC12 to import into a new Java Keystore
+
+    openssl pkcs12 -export -in fullchain.pem -out fullchain.p12 -name example.com
+    keytool -importkeystore -srckeystore fullchain.p12 -srcstoretype pkcs12 -srcalias example.com -destkeystore identity.jks -deststoretype jks -deststorepass password -destalias domain.com
+
+Confirm keystore entry
+    
+    keytool -list -storepass password  -keystore  identity.jks
+    Keystore type: jks
+    Keystore provider: SUN
+
+    Your keystore contains 1 entry
+    
+    domain.com, Date, PrivateKeyEntry,
+    Certificate fingerprint (SHA1): ...
+
+Update FhirToolkit Tomcat server.xml
+
+[source,xml]
+----
+    <Connector port="9743" 
+        protocol="org.apache.coyote.http11.Http11NioProtocol" 
+        SSLProtocol="TLSv1.2" 
+        SSLVerifyClient="false" 
+        keystorePass="password" 
+        keystoreFile="fhirtoolkitui-certificate/identity.jks" 
+        sslProtocol="TLS" 
+        clientAuth="false" 
+        SSLEnabled="true" 
+        maxThreads="150"/>
+----
+
+If Apache Proxy is being used as a frontend web server proxy, some ports should be excluded due to request/response messaging problems:
+
+----
+    # HAPI FHIR
+     ProxyPass        /asbts-fhir ajp://127.0.0.1:7709/asbts-fhir
+     ProxyPassReverse /asbts-fhir ajp://127.0.0.1:7709/asbts-fhir
+
+    # NON-TLS Asbestos proxy
+    # ProxyPass        /asbestos http://127.0.0.1:9760/asbestos
+    # ProxyPassReverse /asbestos http://127.0.0.1:9760/asbestos
+
+    # NON-TLS simulators
+     ProxyPass        /xdstools ajp://127.0.0.1:9779/xdstools
+     ProxyPassReverse /xdstools ajp://127.0.0.1:9779/xdstools
+----
+
+=== Apache ssl.conf
+----
+    SSLCertificateFile /opt/NA-2021/Asbestos/certs/ServerCertificate.crt
+    
+    #   Server Private Key:
+    SSLCertificateKeyFile /opt/NA-2021/Asbestos/certs/priv.key 
+    
+=== Service Properties file
+
+----
+    # TLS XdsToolkit base path should not end with a slash
+    tlsXdsToolkitBase=http://localhost:9443/xdstools
+
+    # Base path should not end with a slash
+    xdsToolkitBase=http://localhost:8980/xdstools
+
+    # Base path should not end with a slash
+    fhirToolkitBase=http://real-domain.example.com:9760/asbestos
+    
+    # Only for the HTTPS UI. Base path should not end with a slash
+    httpsFhirToolkitBase=https://real-domain.example.com:9743/asbestos
+
+    # UI can be HTTP or HTTPS. If HTTPS, a self-signed certificate must be trusted or a real certificate must be used. Home page path should not end with a slash
+    fhirToolkitUIHomePage=https://real-domain.example.com:9743
+    
+    # Fhir Toolkit Version
+    fhirToolkitVersion=2.1.1
+    
+    # Base path should not end with a slash
+    hapiFhirBase=http://localhost:7080/asbts-fhir/fhir
+    
+    # Base path should not end with a slash
+    fhirValidationServer=http://localhost:7080/asbts-fhir/fhir
+
+    # Patient server base. This value should be updated when running the Connectathon.
+    # patientServerBase=http://localhost:8080/fhir/fhir
+    patientServerBase=https://gazelle.ihe.net/PatientManager/fhir
+    
+    # FUTURE USE -- Empty capability statement from the HL7 FHIR site
+    emptyCapabilityStatementFile=capabilitystatement/empty-capabilitystatement-base2.xml
+    
+    # MHD capability statement file
+    mhdCapabilityStatementFile=capabilitystatement/capabilitystatement-fhirToolkitDocRecipientDocResponder.xml
+    
+    # MHD limited channel capability statement file
+    limitedChannelCapabilityStatementFile=capabilitystatement/limitedChannelCapabilityStatement.xml
+
+    # MHD comprehensive channel capability statement file
+    xdsChannelCapabilityStatementFile=capabilitystatement/xdsChannelCapabilityStatement.xml
+    
+    # startup sessionId
+    startUpSession=default
+----
