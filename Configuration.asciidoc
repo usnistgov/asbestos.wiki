@@ -199,6 +199,7 @@ If Apache Proxy is being used as a frontend web server proxy, some ports should 
 
 ==== Apache ssl.conf
 ----
+    #   Point SSLCertificateFile at a PEM encoded certificate. 
     SSLCertificateFile /opt/NA-2021/Asbestos/certs/ServerCertificate.crt
     
     #   Server Private Key:
