@@ -178,8 +178,7 @@ they are handled as ordered parameters. First fixture-in in the call aligns with
 
 ### Untranslated variables
 
-Sometimes variables must be passed without renaming. An example is passing a static fixture which is coded with a
-variable in its contents to a module which will POST it.  The name of the variable is coded in two places, the script
+When a module is to-be called, it may declare an input static fixture which contains variable references, and sometimes these variables must be passed without renaming so as to the control over the variable interpolation is handed to the referenced module component. An example is passing a static fixture which is coded with a variable in its contents to a module which will POST it.  The name of the variable is coded in two places, the script
 and the source  for the static fixture and this name alignment must be maintained. In this case the module should be
 called with:
 
