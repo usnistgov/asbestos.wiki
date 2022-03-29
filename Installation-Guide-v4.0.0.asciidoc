@@ -43,7 +43,7 @@ At least Java 8 should be installed and accessible through your system shell env
 | Port | Used by
 |9705| Tomcat Shutdown port
 |9709| AJP
-|9743| TLS (reserved for future use)
+|9743| TLS https://github.com/usnistgov/asbestos/wiki/Configuration#setup-https-and-tls[*]
 |9760| HTTP
 |===
 
@@ -53,7 +53,7 @@ At least Java 8 should be installed and accessible through your system shell env
 | 5000-5035 | PIF Listener port range
 | 8297 | Proxy Port
 |9770 | HTTP
-|9773 | TLS
+|9773 | TLS https://github.com/usnistgov/asbestos/wiki/Configuration#setup-https-and-tls[*]
 |9775 | Tomcat Shutdown port
 |9779 | AJP
 |===
@@ -63,8 +63,10 @@ At least Java 8 should be installed and accessible through your system shell env
 | Port | Used by
 |7705| Tomcat Shutdown port
 |7080| HTTP
-|7081| TLS
+|7081| TLS https://github.com/usnistgov/asbestos/wiki/Configuration#setup-https-and-tls[*]
 |===
+
+`*` TLS requires additional setup, please see https://github.com/usnistgov/asbestos/wiki/Configuration.
 
 == Terms
 |===
@@ -115,7 +117,7 @@ Toolkit (in that order).
 |===
 |Batch file  | |
 |`start.bat [jre1.8]` | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). **Note:** `start.bat`
-must be typed along with the `.bat` file extension. If you are using Java 8, you must supply the additional parameter `jre1.8` to start.bat. Java 9 or above does not require the additional start script parameter.|
+must be typed along with the `.bat` file extension. If you are using Java 8, you must supply the additional parameter `jre1.8` to start.bat. If the `jre1.8` parameter was not supplied when needed, you may need to close the Command Prompt window and open re-open a new Command Prompt before running `start.bat jre1.8`. Java 9 or above does not require the additional start script parameter.|
 |`stop.bat`  | To stop all components |
 |===
 
