@@ -1,7 +1,7 @@
 :toc:
 
 == Overview
-
+=== asbestos.zip
 The toolkit download is a zip file named asbestos.version.zip.  It contains a full installation of Tomcat
 pre-loaded with the toolkit components.  The components are
 
@@ -12,7 +12,6 @@ pre-loaded with the toolkit components.  The components are
 While there is one Tomcat Home there are several Tomcat Bases (independent instances of Tomcat). The overall contents look like:
 
     asbestos/
-       docker/                    This directory contains service properties to be used by system administrators only
        tomcat/
           bin/
               start.sh            Starts entire tool
@@ -35,6 +34,12 @@ While there is one Tomcat Home there are several Tomcat Bases (independent insta
                   webapps/
                        xdstools/  XDS Toolkit
 
+=== docker.zip
+       docker/                    This directory contains service properties to be used by system administrators only
+              Dockerfile
+              service.properties
+              serviceProperties.json
+              start.sh
 
 == System Requirements
 At least Java 8 should be installed and accessible through your system shell environment or command prompt. The system should also meet requirements to run Apache Tomcat Server Version 9.0.26. At least one of these environment variables is needed to run this program: `JAVA_HOME` or `JRE_HOME`. The following system ports should be available and free to use:
