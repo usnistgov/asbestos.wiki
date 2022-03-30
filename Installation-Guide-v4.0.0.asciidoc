@@ -1,5 +1,18 @@
 :toc:
 
+
+== Release Distribution Contents
+The `asbestos.zip` file contains a Tomcat Application Server bundled with the following Java Web
+Applications:
+* FHIR Toolkit v2.2.y (uses HL7 FHIR v4 Resources)
+* XDS Toolkit v7.7.+
+* HAPI FHIR v5.4.0 
+
+Of these elements, XDS Toolkit is optional.  It is only required if the IHE MHD (XDSonFHIR) options are used for testing. In the future its
+installation will be optional.
+
+The `docker.zip` file is a supplement to the release distribution, it contains a Dockerfile and specialized configuration parameters. At the moment only system administrators are expected to make use of the contents. 
+
 == Overview
 === asbestos.zip
 The toolkit download is a zip file named asbestos.version.zip.  It contains a full installation of Tomcat
@@ -83,18 +96,8 @@ At least Java 8 should be installed and accessible through your system shell env
 |XDS Toolkit| NIST XDS Toolkit is used for the IHE XDS profiles.
 |===
 
-== Contents
-The `asbestos.zip` file contains a Tomcat Application Server bundled with the following Java Web
-Applications:
-* FHIR Toolkit v2.2.y (uses HL7 FHIR v4 Resources)
-* XDS Toolkit v7.7.+
-* HAPI FHIR v5.4.0 
-
-Of these elements, XDS Toolkit is optional.  It is only required if the IHE MHD (XDSonFHIR) options are used for testing. In the future its
-installation will be optional.
-
 == Installation
-Unzip the contents to a directory of your choice. The full path of the directory to which the ZIP file was
+Unzip the `asbestos.zip` contents to a directory of your choice. The full path of the directory to which the ZIP file was
 extracted will be referred to as `<installation-directory>`.
 In the references below, you will have to replace <installation-directory> with the directory location of the
 folder where the ZIP file was extracted.
