@@ -109,7 +109,7 @@ Toolkit (in that order).
 
 |===
 |Script  | Java Runtime | Description
-|`start.sh [jre1.8]` | Java 8 Only | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). If you are using Java 8, you must supply the additional parameter `jre1.8` to `start.sh`. Java 9 or above does not require the additional start script parameter.
+|`start.sh jre1.8` | Java 8 Only | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). If you are using Java 8, you must supply the additional parameter `jre1.8` to `start.sh`. Java 9 or above does not require the additional start script parameter.
 |`start.sh` | Java 9 or above | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). Java 9 or above does not require the additional start script parameter.
 |`stop.sh`  || to stop all components
 |===
