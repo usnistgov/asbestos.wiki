@@ -12,6 +12,7 @@ pre-loaded with the toolkit components.  The components are
 While there is one Tomcat Home there are several Tomcat Bases (independent instances of Tomcat). The overall contents look like:
 
     asbestos/
+       docker/                    This directory contains service properties to be used by system administrators only
        tomcat/
           bin/
               start.sh            Starts entire tool
