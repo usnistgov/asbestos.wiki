@@ -116,8 +116,8 @@ Toolkit (in that order).
 
 |===
 |Script  | Java Runtime | Description
-|`start.sh jre1.8` | Java 8 Only | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). If you are using Java 8, you must supply the additional parameter `jre1.8` to `start.sh`. Java 9 or above does not require the additional start script parameter.
-|`start.sh` | Java 9 or above | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). Java 9 or above does not require the additional start script parameter.
+|`start.sh jre1.8` | Java 8 Only | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). If you are using Java 8, you must supply the additional parameter `jre1.8` to `start.sh`. 
+|`start.sh` | Java 9 or above | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). 
 |`stop.sh`  || to stop all components
 |===
 
@@ -126,9 +126,9 @@ Toolkit (in that order).
 |===
 |Batch file  | Java Runtime| Description
 |`start.bat jre1.8` | Java 8 Only | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). **Note:** `start.bat`
-must be typed along with the `.bat` file extension. If you are using Java 8, you must supply the additional parameter `jre1.8` to start.bat. If the `jre1.8` parameter was not supplied when needed, you may need to close the Command Prompt window and open re-open a new Command Prompt before running `start.bat jre1.8`. 
+must be typed along with the `.bat` file extension. If you are using Java 8, you must supply the additional parameter `jre1.8` to start.bat. If the `jre1.8` parameter was not supplied when needed, you may need to close the existing Command Prompt window and open a new Command Prompt window before running `start.bat jre1.8` again. 
 |`start.bat` | Java 9 or above | To start the HapiFhir, XDSToolkit base, and the FhirToolkit base (in that order). **Note:** `start.bat`
-must be typed along with the `.bat` file extension. Java 9 or above does not require the additional start script parameter.
+must be typed along with the `.bat` file extension. 
 |`stop.bat`  || To stop all components 
 |===
 
