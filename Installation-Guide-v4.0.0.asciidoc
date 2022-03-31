@@ -2,25 +2,22 @@
 
 
 == Release Distribution Contents
+
 The `asbestos.zip` file contains a Tomcat Application Server bundled with the following Java Web
 Applications:
-* FHIR Toolkit v2.2.y (uses HL7 FHIR v4 Resources)
-* XDS Toolkit v7.7.+
-* HAPI FHIR v5.4.0 
+
+* FHIR Toolkit (based on HL7 FHIR v4 Resources, Asbestos proxy channels, Asbestos FHIR TestEngine, and Web UI)
+* XDS Toolkit v7.7.2 (needed for testing MHD XDSonFHIR option)
+* HAPI FHIR JPA Server v5.4.0
 
 Of these elements, XDS Toolkit is optional.  It is only required if the IHE MHD (XDSonFHIR) options are used for testing. In the future its
 installation will be optional.
 
-The `docker.zip` file is a supplement to the release distribution, it contains a Dockerfile and specialized configuration parameters. At the moment only system administrators are expected to make use of the contents. 
+The `docker.zip` file is a supplement to the release distribution, it contains a Dockerfile and specialized configuration parameters. At the moment only system administrators are expected use the `docker.zip` file. Basic installation of Asbestos does not require setting up of `docker.zip`.
 
 == Overview
 === asbestos.zip
-The toolkit download is a zip file named asbestos.version.zip.  It contains a full installation of Tomcat
-pre-loaded with the toolkit components.  The components are
-
-* FHIR Toolkit (proxy, test engine, and UI)
-* XDS Toolkit (needed for testing MHD XDSonFHIR option)
-* HAPI FHIR JPA Server v5.4.0
+The `asbestos.zip` file contains a full installation of Tomcat pre-loaded with the toolkit components.  
 
 While there is one Tomcat Home there are several Tomcat Bases (independent instances of Tomcat). The overall contents look like:
 
@@ -62,7 +59,7 @@ At least Java 8 should be installed and accessible through your system shell env
 | Port | Used by
 |9705| Tomcat Shutdown port
 |9709| AJP
-|9743| TLS https://github.com/usnistgov/asbestos/wiki/Configuration#setup-https-and-tls[*]
+|9743| TLS* https://github.com/usnistgov/asbestos/wiki/Configuration#setup-https-and-tls[**] 
 |9760| HTTP
 |===
 
@@ -86,6 +83,8 @@ At least Java 8 should be installed and accessible through your system shell env
 |===
 
 `*` TLS requires additional setup, please see https://github.com/usnistgov/asbestos/wiki/Configuration.
+
+`**` Asbestos TestScript Debugger feature requires TLS configuration.
 
 == Terms
 |===
@@ -137,7 +136,7 @@ must be typed along with the `.bat` file extension. Java 9 or above does not req
 To launch the UI for FHIR Toolkit, open a Web browser to http://localhost:9760/
 
 ==== Setup
-Once FHIR Toolkit is open, navigate to the Setup page and run the necessary tests according to the instructions on the Setup page.
+Once FHIR Toolkit is open, navigate to the Setup page and run the necessary tests according to the instructions on the Setup page. NOTE: It is necessary to run Test Patients against the `default` Test Session's  `default` channel prior to running any of the MHD tests.
 
 == Advanced installation options
 
@@ -151,6 +150,8 @@ There are currently two sources for configuration information: the HOW-TO sectio
 https://github.com/usnistgov/asbestos/wiki/Configuration.  These will be combined in the future.
 
 == HL7 HAPI FHIR
+HAPI FHIR is used for encoding and decoding FHIR v4 Resources.
+Test patients are stored on the JPA server.
 
 https://hapifhir.io/
 
