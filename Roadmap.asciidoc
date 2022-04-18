@@ -34,7 +34,7 @@ New section below current self test on home page. These are all elements of tool
 * [ ] Run/eval during edit session
 * [ ] Save edit session
 * [ ] LINT for TestScript
-* [ ] Write test authoring guide which includes our TestScript extensions
+* [ ] Write test authoring guide, or a FHIR implementation guide, which includes our TestScript extensions
 
 === Test writing
 * [x] Adapt current tests to new modular structure
