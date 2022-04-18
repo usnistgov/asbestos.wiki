@@ -42,13 +42,13 @@ New section below current self test on home page. These are all elements of tool
 * [x] Finish round 1 client tests for Comprehensive
 * [x] Finish round 1 server tests for Minimal
 * [x] Finish round 1 client tests for Minimal
-* [ ] Finish round 1 client tests for MHDv4 Minimal 
+* [x] Finish round 1 client tests for MHDv4 Minimal 
 * [x] Finish round 1 server tests for MHDv4 Minimal 
 * [x] Search tests (consumer/responder) - server tests
 * [ ] Search tests (consumer/responder) - client tests
 * [ ] Retrieve tests (consumer/responder) - server tests
 * [ ] Retrieve tests (consumer/responder) - client tests
-* [ ] All assertions reference profile/standard with on-screen documentation
+* [x] All MHDv4 assertions reference profile/standard with on-screen documentation
 
 === TestScript extensions
 * [x] Module call (TestScript calling TestScript) - test logic reuse
@@ -61,7 +61,7 @@ New section below current self test on home page. These are all elements of tool
 * [ ] Fill in missing translations
 
 === Security environment
-* [ ] TLS
+* [x] TLS
 * [ ] OAuth
 
 === MHDS
