@@ -6,8 +6,7 @@ This Roadmap is incomplete and always will be.  It lists features we have given 
 New features will be added over time.
 
 === Inspector
-* [*] Base::
-Basic functionality
+* [*] Basic functionality
 * [ ] Applied to static fixtures
 * [*] Fixture and variable display in each action
 * [ ] Label references valid/broken on screen
