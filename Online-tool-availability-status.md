@@ -1,4 +1,4 @@
-At the moment, the online tool status is offline.
+As of Friday, June 10, 2022 the online tool status is offline.
 
 The online tool is not hosted by NIST and the tool access may not be available at all times due to external host policies or downtime. 
 
