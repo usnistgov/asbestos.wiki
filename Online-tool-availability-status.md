@@ -1,0 +1,3 @@
+The online tool is not hosted by NIST and the tool access may not be available at all times due to external host policies or downtime. 
+
+The NIST FHIR Toolkit can be downloaded to run locally. A toolkit release can be downloaded from https://github.com/usnistgov/asbestos/releases/ and the installation documentation can be found in the following link https://github.com/usnistgov/asbestos/wiki/Installation-Guide.
