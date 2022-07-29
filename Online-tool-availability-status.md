@@ -1,3 +1,5 @@
+NIST XDS Toolkit and NIST FHIR Toolkit are going to be made available late August 2022, through https://tools.iheusa.org.
+
 As of Friday, June 10, 2022 the online tool status is offline.
 
 The online tool is not hosted by NIST and the tool access may not be available at all times due to external host policies or downtime. 
