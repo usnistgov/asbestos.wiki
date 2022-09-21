@@ -61,7 +61,7 @@ New section below current self test on home page. These are all elements of tool
 
 === Security environment
 * [x] TLS
-* [ ] OAuth
+* [ ] OAuth (IHE Internet User Authorization (IUA))
 
 === MHDS
 
@@ -72,7 +72,7 @@ New section below current self test on home page. These are all elements of tool
 * [ ] Define functionality
 
 === Test Engine
-* [ ] Extend minimalId to compare values
+* [ ] Extend minimalId to compare values (base feature only compares the existence of elements but ignores values)
 * [ ] Add validation against profile/StructureDefinition
 
 === Beyond MHD
@@ -80,7 +80,7 @@ New section below current self test on home page. These are all elements of tool
 
 === FHIR Standard
 * [ ] Track new versions
-* [x] Should a version of tool be FHIR version specific or selectable?
+* [x] Should a version of tool be MHD version specific or selectable?
 
 === Tech
 * [x] Upgrade Java version from 8
