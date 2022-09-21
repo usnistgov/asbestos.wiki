@@ -74,5 +74,4 @@ Which cache gets used when running a conformance test? There is a pre-defined se
 * Cache for the selected Channel
 * Cache for the default Channel
 
-Is it possible to have a third server act as the Patient server?  Yes, the server code has the capability
-but this option is not available in the user interface at this time. It will be added when we have a need.
+Is it possible to have a third server act as the Patient server?  Yes, use the `patientServerBase` property in https://github.com/usnistgov/asbestos/wiki/Configuration#service-properties-file[service.properties]. 
