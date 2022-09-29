@@ -8,32 +8,6 @@ Goal is
 
 Hostname is nist1
 
-## Asbestos Service Properties (server)
-/opt/asbestos/tomcat/Toolkits/FhirToolkit/conf/service.properties
-
-    xdsToolkitBase=http://nist1:8080/xdstools
-    fhirToolkitBase=http://nist1:9760/asbestos
-    hapiFhirBase=http://nist1:7080/fhir/fhir
-
-## Asbestos Service Properties (client)
-/opt/asbestos/tomcat/Toolkits/FhirToolkit/webapps/ROOT/serviceProperties.json
-
-    "fhirToolkitBase": "http://nist1:9760/asbestos",
-    
-## HAPI Properties
-/opt/hapi/webapps/fhir/WEB-INF/classes/hapi.properties
-
-    server_address=http://nist1:7080/fhir/fhir/
-    server.base=/fhir/fhir
-
-## XDS Toolkit Properties
-/opt/xds/webapps/xdstools/WEB-INF/classes/toolkit.properties
-
-    External_Cache=/opt/asbestos/tomcat/Toolkits/ExternalCache
-    Toolkit_Port=8080
-
-This is a shared ExternalCache with XDS Toolkit.
-
 See also https://github.com/usnistgov/iheos-toolkit2/wiki/Configuring-Toolkit-for-Connectathon
 
 ## Secondary ports
@@ -43,25 +17,6 @@ See also https://github.com/usnistgov/iheos-toolkit2/wiki/Configuring-Toolkit-fo
 
 ## Custom scripts
 
-### ~bill/bin/sysup
-Start all services
-
-    #!/bin/bash
-
-    cd /opt/xds/bin;   ./startup.sh
-    cd /opt/hapi/bin;  ./startup.sh
-    echo "waiting for xdstools to start before continuing..."
-    sleep 15
-    cd /opt/asbestos/tomcat/bin;  ./start.sh
-
-### ~bill/bin/sysdown
-Shutdown all services
-
-    #!/bin/bash
-
-    cd /opt/xds/bin;   ./shutdown.sh
-    cd /opt/hapi/bin;  ./shutdown.sh
-    cd /opt/asbestos/tomcat/bin;  ./stop.sh
 
 ### ~bill/bin/ports
 Display open ports
