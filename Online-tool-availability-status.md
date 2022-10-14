@@ -1,3 +1,11 @@
+Friday, October 14, 2022
+
+https://tools.iheusa.org is not available. Contact Steve Moore.
+
+August 2022
+
+NIST XDS Toolkit and NIST FHIR Toolkit was available late August 2022, through https://tools.iheusa.org. This was the pre-connecathon (Pre-Cat) testing environment.
+
 NIST XDS Toolkit and NIST FHIR Toolkit are going to be made available late August 2022, through https://tools.iheusa.org.
 
 Monday, August 29, 2022
