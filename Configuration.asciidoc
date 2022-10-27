@@ -7,13 +7,12 @@ delivered configuration will work.
 == Configuration Files
 
 |===
-|File| Description
-|serviceProperties.json| Mainly used by the FHIR Toolkit Web Interface to communicate with the FHIR Toolkit backend API
-|service.properties| FHIR Toolkit service properties. All of the FHIR Toolkit backend process
-API related URLs (XDS Toolkit, HAPI FHIR) are configured in the
-following file: `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
-|toolkit.properties| XDS Toolkit properties
-|application.yaml | HAPI FHIR 5.4.0 configuration properties
+|File| Location |Description
+|application.yaml | `<installation-directory>/tomcat/HapiFhir/base/webapps/ROOT/WEB-INF/classes/application.yaml` |HAPI FHIR 5.4.0 configuration properties
+|service.properties| `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties` |FHIR Toolkit service properties. Contains all of the FHIR Toolkit backend process
+|serviceProperties.json| `<installation-directory>/tomcat/Toolkits/FhirToolkit/webapps/ROOT/serviceProperties.json` |Mainly used by the FHIR Toolkit Web Interface to communicate with the FHIR Toolkit backend API
+API related URLs (XDS Toolkit, HAPI FHIR)
+|toolkit.properties| `<installation-directory>/tomcat/Toolkits/XdsToolkit/conf/toolkit.properties` |XDS Toolkit properties
 |===
 
 == Service Properties file
