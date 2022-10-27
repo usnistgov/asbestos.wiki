@@ -13,7 +13,7 @@ delivered configuration will work.
 API related URLs (XDS Toolkit, HAPI FHIR) are configured in the
 following file: `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/service.properties`
 |toolkit.properties| XDS Toolkit properties
-|hapi.properties | HAPI FHIR configuration properties
+|application.yaml | HAPI FHIR 5.4.0 configuration properties
 |===
 
 == Service Properties file
@@ -21,30 +21,43 @@ following file: `<installation-directory>/tomcat/Toolkits/FhirToolkit/conf/servi
 This file is located at **tomcat/Toolkits/FhirToolkit/conf/service.properties**. This file may need to be edited to reflect
 your local installation. It governs the configuration of the main Asbestos (test engine, proxy) servlet.
 
+
     # TLS XdsToolkit base path should not end with a slash
-    tlsXdsToolkitBase=https://localhost:8443/xdstools
+    tlsXdsToolkitBase=https://localhost:9773/xdstools
 
     # Base path should not end with a slash
-    xdsToolkitBase=http://localhost:8080/xdstools
+    xdsToolkitBase=http://localhost:9770/xdstools
 
     # Base path should not end with a slash
-    # The port number must match the bundled-tomcat application base's conf\server.xml Connector port
     fhirToolkitBase=http://localhost:9760/asbestos
 
     # Base path should not end with a slash
-    hapiFhirBase=http://localhost:8080/fhir/fhir
+    httpsFhirToolkitBase=https://fhirtoolkit.test:9743/asbestos
 
-    # Patient server base. This value should be updated when running the Connectathon.
-    patientServerBase=http://localhost:8080/fhir/fhir
+    # UI can be HTTP or HTTPS. If HTTPS, a self-signed certificate must be trusted or a real certificate must be used. Home page path should not end with a slash
+    fhirToolkitUIHomePage=http://localhost:9760
 
-    # Log Capability Statement (metadata) request
-    logCsMetadataRequest=false
+    # Fhir Toolkit Version
+    fhirToolkitVersion=4.1.2
 
-    # FUTURE USE -- Empty capability statement from the HL7 FHIR site
-    emptyCapabilityStatementFile=capabilitystatement/empty-capabilitystatement-base2.xml
+    # Base path should not end with a slash
+    hapiFhirBase=http://localhost:7080/fhir
 
-    # MHD capability statement file
-    mhdCapabilityStatementFile=capabilitystatement/capabilitystatement-fhirToolkitDocRecipientDocResponder.xml
+    # Base path should not end with a slash
+    fhirValidationServer=http://localhost:7080/fhir
+
+    # Test Patient server base. This value should be updated when running at Connectathon.
+    # Test Patient used by conformance tests need to exist on the patient server base,
+    # The channel that uses this patient server base needs its cache needs to built by
+    # running specific tests from the Test_Patients test collection
+    # patientServerBase=http://tools.iheusa.org/FHIR_RW/fhir
+
+    # MHD channel capability statement file
+    mhdChannelCapabilityStatementFile=capabilitystatement/mhdCapabilityStatement.xml
+
+    # startup sessionId
+    startUpSession=default
+
 
 The following properties may be adjusted for your installation:
 
