@@ -20,6 +20,6 @@ in DocumentManifest and DocumentReference resources.
 
 **eventPart** - Get event part from channel event history
 
-**getFixtureString** - Load fixture operation
+**ftkLoadFixture** - Load fixture operation
 
 The reference should be to a StructureDefinition and not a wiki page.  This will be corrected in the future.
