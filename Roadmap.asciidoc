@@ -3,7 +3,7 @@
 == Roadmap
 
 This Roadmap is incomplete and always will be.  It lists features we have given thought to and realize are needed.
-New features will be added over time.
+New features will be added over time. Features in progress are marked in bold.
 
 === Inspector
 * [*] Basic functionality
@@ -13,8 +13,8 @@ New features will be added over time.
 
 === Structure definition
 * [*] Standard StructureDefinitions runnable in Inspector
-* [ ] Installed definitions
-* [ ] Run as part of test script (profile hook)
+* [ ] Installed definitions - *In Progress*
+* [ ] Run as part of test script (profile hook) - *In Progress*
 
 === Selftest
 New section below current self test on home page. These are all elements of tool installation.
@@ -33,7 +33,7 @@ New section below current self test on home page. These are all elements of tool
 * [ ] Run/eval during edit session
 * [ ] Save edit session
 * [ ] LINT for TestScript
-* [ ] Write test authoring guide, or a FHIR implementation guide, which includes our TestScript extensions
+* [ ] Write test authoring guide, or a FHIR implementation guide, which includes our TestScript extensions (related to FHIR Tookit TestScript Implementation Guide in the FHIR Standard section below.)
 
 === Test writing
 * [x] Adapt current tests to new modular structure
@@ -73,14 +73,16 @@ New section below current self test on home page. These are all elements of tool
 
 === Test Engine
 * [ ] Extend minimalId to compare values (base feature only compares the existence of elements but ignores values)
-* [ ] Add validation against profile/StructureDefinition
+* [ ] Add validation against profile/StructureDefinition - *In Progress*
+* [x] IG version selection is a property of FHIR Toolkit channel configuration (provides profile-based IG interface and reuse of metadata across IG versions through XML fixture placeholders)
 
 === Beyond MHD
 * [ ] Open for discussion
+* [ ] IHE IMR Profile
 
 === FHIR Standard
 * [ ] Track new versions
-* [x] Should a version of tool be MHD version specific or selectable?
+* [ ] FHIR Tookit TestScript Implementation Guide https://github.com/IHE/Test.Asbestos
 
 === Tech
 * [x] Upgrade Java version from 8
