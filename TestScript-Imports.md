@@ -178,8 +178,7 @@ they are handled as ordered parameters. First fixture-in in the call aligns with
 
 ### Untranslated variables
 
-When a module is to-be called, it may declare an input static fixture which contains variable references, and sometimes these variables must be passed without renaming so as to the control over the variable interpolation is handed to the referenced module component. An example is passing a static fixture which is coded with a variable in its contents to a module which will POST it.  The name of the variable is coded in two places, the script
-and the source  for the static fixture and this name alignment must be maintained. In this case the module should be
+When a module is to-be called, the calling script may pass an input fixture, which contains variable references. The variable references in the input fixture rely on variable-in-no-translation extension. The variable is interpolated and replaced in the fixture. The no-translation variable has no purpose by it self in the module.  An example is passing a static fixture which is coded with a variable in its contents to a module which will POST it.  The name of the variable is coded in two places, the caller script and the source of the static fixture being passed to the module. This name alignment must be maintained. In this case the module should be
 called with:
 
     {
@@ -187,7 +186,7 @@ called with:
         "valueString": "patientResourceId"
     }
     
-There is no corresponding module header declaration.  The literal variable value string is passed to the module as is.
+There is no corresponding module header declaration. A complete example can be found in `asbestos-war/src/test/resources/delegation/libraryTest/TestScript.xml`
 
 ### Anonymous Variables
 When a module is called, the local variable map is searched for the variable name. If the internal TestScript variable map key does not exist, the parent TestScript variable map, if it exists, is used to search for the key. If this key is not found, the key is treated as a variable value can be evaluated for an expression against an anonymous fixture and the value is considered an output of an anonymous variable. Anonymous variables can be expressions like '1' or 'true'. This eliminates the requirement to code simple variables in the parent TestScript. However, the module component definition still requires the parameter mapping as required for the variable-in parameter mapping in the TestScript header. If the evaluated expression string is an empty string, then it is an error that the variable in question is an un-referenced variable error. Anonymous variables are traceable in the TestReport, if the Test is Passes, and shown in the "Called Module:" report section.
