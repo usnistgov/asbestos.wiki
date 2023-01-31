@@ -25,7 +25,7 @@ It is interpreted as
         then skip rest of section but do not trigger script failure
 
 The conditional extension allows for an assertion to fail and terminate the execution of the surrounding setup
-or test section without resulting in script failure. If used in setup, the test sections still run.
+or test section without resulting in script failure. The assertion `warningOnly` attribute must be `false` in order to terminate rest of test section. A warning in the log file is generate if conditional extension is used with `warningOnly` set to true. In this case execution still proceeds even if conditional assertion failed. If used in setup, the test sections still run.
 So instead of terminate on assertion
 failure it offers skip rest of section on assertion failure.
 
