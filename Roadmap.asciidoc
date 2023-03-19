@@ -13,15 +13,15 @@ New features will be added over time. Features in progress are marked in bold.
 
 === Structure definition
 * [*] Standard StructureDefinitions runnable in Inspector
-* [ ] Installed definitions - *In Progress*
-* [ ] Run as part of test script (profile hook) - *In Progress*
+* [*] Installed definitions - FHIR IG packages are now part of FHIR Toolkit channel definition since FTK 4.2.0
+* [*] Run as part of test script (profile hook) - FTK 4.2.0
 
 === Selftest
 New section below current self test on home page. These are all elements of tool installation.
 
 * [ ] Patient installation (currently on Test Collection list only)
 * [ ] Reference Binary (documents) installation
-* [ ] Self test - client vs server
+* [*] Self test - client vs server - uses MHD v3.x test collection
 
 === Editor/debugger
 * [x] Breakpoints
@@ -43,11 +43,13 @@ New section below current self test on home page. These are all elements of tool
 * [x] Finish round 1 client tests for Minimal
 * [x] Finish round 1 client tests for MHDv4 Minimal 
 * [x] Finish round 1 server tests for MHDv4 Minimal 
+* [ ] Update existing tests for based on relevant IHE MHD IG 4.2.0 changes - *In progress*
 * [x] Search tests (consumer/responder) - server tests
 * [ ] Search tests (consumer/responder) - client tests
 * [ ] Retrieve tests (consumer/responder) - server tests
 * [ ] Retrieve tests (consumer/responder) - client tests
 * [x] All MHDv4 assertions reference profile/standard with on-screen documentation
+* [x] UserSuppliedTestFixture - Submit any FHIR bundle and validation through Inspector FHIR IG Package menu - FTK 4.2.0
 
 === TestScript extensions
 * [x] Module call (TestScript calling TestScript) - test logic reuse
@@ -69,16 +71,16 @@ New section below current self test on home page. These are all elements of tool
 * [ ] Evaluate IHE profile listed in MHDS for inclusion in toolkit
 
 === API
-* [ ] Define functionality
+* [ ] Define functionality through JavaDoc or Maven site generator plugin
 
 === Test Engine
 * [ ] Extend minimalId to compare values (base feature only compares the existence of elements but ignores values)
-* [ ] Add validation against profile/StructureDefinition - *In Progress*
+* [*] Add validation against FHIR IG profile/StructureDefinition FTK 4.2.0
 * [x] IG version selection is a property of FHIR Toolkit channel configuration (provides profile-based IG interface and reuse of metadata across IG versions through XML fixture placeholders)
 
 === Beyond MHD
 * [ ] Open for discussion
-* [ ] IHE IMR Profile
+* [ ] IHE IMR Profile: FHIR channel, test collection, FHIR IG gzip package reference for validation puropose
 
 === FHIR Standard
 * [ ] Track new versions
