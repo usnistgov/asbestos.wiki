@@ -5,7 +5,7 @@ public frequent binary versions. Our focus is on building tests for IHE profiles
 MHD, is currently under development. This tool has two parts -  a testing infrastructure and collections of 
 tests for a target profile.
 
-This toolkit runs on Linux, Mac, and Windows platforms and requires Java 8. We develop and test on all 
+This toolkit runs on Linux, Mac, and Windows platforms and requires Java 8 to develop but supports Java 8+ runtime. We develop and test on all 
 three platforms. The server portion is written in Java and the client portion is written for the browser
 using Javascript and the Vue framework.  NIST FHIR Toolkit download is a single zip file 
 containing a complete Tomcat installation. All elements of the toolkit are pre-installed in this Tomcat.
