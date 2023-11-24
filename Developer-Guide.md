@@ -69,27 +69,27 @@ The mapping of the IG version to the actual TestScription validation is defined 
 To use an external validation server, you would have to pass channelBasedIgValidation as the last argument to MHDPDBSuccess  TestScript module or component call instead of the internal-variable. The default is to use the validation channel as defined in TestCollection.properties, in this case, the property is defined as FhirValidationChannelId: default__default. (In other words, the FHIR base of the "default" session and "default" FHIR channel name). A new FHIR type channel with the appropriate base address for external validation can be created and addressed in the TestCollection property file. This will go through the [ValidateFhirResourceRequest](https://github.com/usnistgov/asbestos/blob/523a163f5941091f503f450a1ed6bb77d530eb3a/asbestos-rest-services/src/main/java/gov/nist/asbestos/services/restRequests/ValidateFhirResourceRequest.java) Java class. 
 
 ### TestScript Debugger
-Additionally, the NIST FHIR Toolkit introduced a TestScript Debugger feature to help run TestScript actions step-by-step to be able to view each step action and evaluate expressions against request and/or response in a separate pop-up style evaluation window. In other words, the feature provides an opportunity to set breakpoints, pause the TestScript execution, and run user provided FHIRPath expressions on the FHIR resources at hand. This is especially useful in debugging complex TestScript assertions written in HL7 FHIRPath language. The TestScript debugger requires a TLS connection between the FHIR Toolkit and the developer’s Web browser so additional security configuration is required on the developer machine.
+The NIST FHIR Toolkit introduced a TestScript Debugger feature to help run TestScript actions step-by-step to be able to view each step action and evaluate expressions against request and/or response in a separate pop-up style evaluation window. In other words, the feature provides an opportunity to set breakpoints, pause the TestScript execution, and run user provided FHIRPath expressions on the FHIR resources at hand. This is especially useful in debugging complex TestScript assertions written in HL7 FHIRPath language. The TestScript debugger requires a TLS connection between the FHIR Toolkit and the developer’s Web browser so additional security configuration is required on the developer machine.
 
 TestScript breakpoint and Debug button:
 
-![image](https://github.com/usnistgov/asbestos/assets/2388275/95642521-a260-43e0-83b7-d0804b2c6bb9)
+[<img src="https://github.com/usnistgov/asbestos/assets/2388275/95642521-a260-43e0-83b7-d0804b2c6bb9" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/95642521-a260-43e0-83b7-d0804b2c6bb9)
 
 Running TestScript under the debugger:
 
-![image](https://github.com/usnistgov/asbestos/assets/2388275/d062a860-ac7c-47bf-a651-e205fea9de63)
+[<img src="https://github.com/usnistgov/asbestos/assets/2388275/d062a860-ac7c-47bf-a651-e205fea9de63" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/d062a860-ac7c-47bf-a651-e205fea9de63)
 
 Eval button:
 
-![image](https://github.com/usnistgov/asbestos/assets/2388275/f060cf43-c8f7-49ad-bdff-85be90e21c61)
+[<img src="https://github.com/usnistgov/asbestos/assets/2388275/f060cf43-c8f7-49ad-bdff-85be90e21c61" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/f060cf43-c8f7-49ad-bdff-85be90e21c61)
 
 Opening the Eval pop-up window:
 
-![image](https://github.com/usnistgov/asbestos/assets/2388275/1c248870-8e5d-49f0-a929-7406ff0cae87)
+[<img src="https://github.com/usnistgov/asbestos/assets/2388275/1c248870-8e5d-49f0-a929-7406ff0cae87" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/1c248870-8e5d-49f0-a929-7406ff0cae87)
 
 Assertion FHIRPath Expression Editor:
 
-![image](https://github.com/usnistgov/asbestos/assets/2388275/2f163f28-a0d9-455a-a0f5-1f6161123f99)
+[<img src="https://github.com/usnistgov/asbestos/assets/2388275/2f163f28-a0d9-455a-a0f5-1f6161123f99" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/2f163f28-a0d9-455a-a0f5-1f6161123f99)
 
 
 ### Online copy of the FHIR Toolkit
