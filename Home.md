@@ -8,3 +8,4 @@ Welcome to the asbestos wiki!
 [Roadmap](https://github.com/usnistgov/asbestos/wiki/Roadmap)<br />
 [Test Definition Structure](https://github.com/usnistgov/asbestos/wiki/Test-Definition-Structure)<br />
 [TestScript Extensions](https://github.com/usnistgov/asbestos/wiki/TestScript-Extensions)<br />
+[Developer Guide](https://github.com/usnistgov/asbestos/wiki/Developer-Guide)<br />
