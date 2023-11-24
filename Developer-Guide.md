@@ -23,7 +23,7 @@ Opening the Eval pop-up window:
 
 ![image](https://github.com/usnistgov/asbestos/assets/2388275/1c248870-8e5d-49f0-a929-7406ff0cae87)
 
-FHIRPath Expression Editor:
+Assertion FHIRPath Expression Editor:
 
 ![image](https://github.com/usnistgov/asbestos/assets/2388275/2f163f28-a0d9-455a-a0f5-1f6161123f99)
 
