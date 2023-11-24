@@ -87,7 +87,7 @@ New section below current self test on home page. These are all elements of tool
 * [ ] FHIR Tookit TestScript Implementation Guide https://github.com/IHE/Test.Asbestos
 
 === Tech
-* [x] Upgrade Java version from 8
+* [x] Upgrade Java runtime version from 8
 * [ ] Vue 3
 * [ ] Typescript
 * [ ] Automated UI testing
