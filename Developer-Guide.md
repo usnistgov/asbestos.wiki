@@ -5,9 +5,11 @@ A general introduction is found in this [link](https://github.com/usnistgov/asbe
 
 NIST HL7 FHIR Toolkit offers a test engine that can execute HL7 FHIR TestScripts, validates FHIR resources based on a FHIR implementation guide (IG) package, and provides a platform for conformance and interoperability testing of system under test (SUT) through a collection of tests and assertions. At the time of FHIR Toolkit development, the FHIR TestScript resource was not adequate for developing a testing tool where reuse of common TestScript parts across many test collections was critical in maintaining the tests. To make this possible, resource extensions were developed. Extensions are covered in detail [here](https://github.com/usnistgov/asbestos/wiki/TestScript-Extensions). In most cases, when you see TestScript below, it refers to TestScript with extensions as developed by NIST. 
 
-Screenshot of the FHIR Toolkit Web application home page:
+Screenshot of the FHIR Toolkit Web application home page [![Larger image](https://github.com/usnistgov/asbestos/assets/2388275/8b3d8215-74b0-4081-9008-b7ff5cef29e3)](https://github.com/usnistgov/asbestos/assets/2388275/4e165dde-18d2-4a5b-8308-c674b0393b29)
 
-[<img src="https://github.com/usnistgov/asbestos/assets/2388275/4e165dde-18d2-4a5b-8308-c674b0393b29" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/4e165dde-18d2-4a5b-8308-c674b0393b29)
+![image](https://github.com/usnistgov/asbestos/assets/2388275/cdffb68d-2b2f-4db5-a03e-f88700d78b82)
+
+
 
 ### User interface components
 
