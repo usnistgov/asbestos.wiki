@@ -12,11 +12,11 @@ The main NIST FHIR Toolkit user interface components you should be aware of are 
 Test Session - an area to work in giving isolation from other users. Similar to a Test Session in NIST XDS Toolkit. A test session in FHIR Toolkit includes channel configurations.
 
 #### Channel 
-a channel through the Proxy. FHIR Toolkit is a proxy to the SUT FHIR Base address. All traffic is routed through the Proxy which provides logs of the messages and translation. There are two kinds of channels: FHIR - data passed without modification and MHD - translation is done between MHD and XDS formats. New channel types can be added in the Java source code as an implementation of the [IBaseChannel](https://github.com/usnistgov/asbestos/blob/523a163f5941091f503f450a1ed6bb77d530eb3a/asbestos-proxy-support/src/main/java/gov/nist/asbestos/client/channel/IBaseChannel.java) Java interface.
+A channel through the Proxy. FHIR Toolkit is a proxy to the SUT FHIR Base address. All traffic is routed through the Proxy which provides logs of the messages and translation. There are two kinds of channels: FHIR - data passed without modification and MHD - translation is done between MHD and XDS formats. New channel types can be added in the Java source code as an implementation of the [IBaseChannel](https://github.com/usnistgov/asbestos/blob/523a163f5941091f503f450a1ed6bb77d530eb3a/asbestos-proxy-support/src/main/java/gov/nist/asbestos/client/channel/IBaseChannel.java) Java interface.
 For display purposes and by toolkit naming convention, a channel Id is prefixed with a test session if it originates from an Included test session. Channel name part without the test session prefix is displayed for channels local the current test session. For every channel interaction such as a HTTP GET or a HTTP POST, an event is created to be viewed in the channel log.
 
 #### Events
-list the events for a chosen Channel. Each message through the Proxy generates an event. Full details of an event can be displayed by selecting it.
+List the events for a chosen Channel. Each message through the Proxy generates an event. Full details of an event can be displayed by selecting it.
 
 ![image](https://github.com/usnistgov/asbestos/assets/2388275/3e2e8805-25cc-4dbb-950c-e90d6b39b88e)
 
@@ -30,7 +30,6 @@ Channel configuration as displayed in the FHIR Toolkit channel editor:
 Channel configuration properties text file:
 
 ![image](https://github.com/usnistgov/asbestos/assets/2388275/7ced12ec-9e1d-4aa7-99ef-ecbf06c4d5ce)
-
 
 Please note, if the channel configuration FHIR IG Version Support property value is missing, all test collections are displayed by default and the channel FHIR IG validation automatically defaults to the first entry. For example, validation will be performed using MHD v3.x IG package. If a newer IG test collection or an unrelated test collection is run on MHD v3.x IG version configured channel, then it will display test failures since it validates using the default IG package. It is important to configure the channel and the TestCollection.properties file with the appropriate value. Edit FHIR Toolkit channel configuration, as shown in the screenshot above, and select the proper FHIR IG version, and this will only display test collections which target the same FHIR IG. For testing purposes, new channels for the same FHIR base address can be created with different names (you may use the Copy icon in the Edit channel configuration page) and set the IG version, this way it will not disturb the existing channel configuration and allows testing of other test collections (perhaps a newer version of IG test collection). A screenshot of TestCollection.properties is shown below.
 
@@ -51,7 +50,7 @@ TestScript assertion (standard TestScript feature):
 ![image](https://github.com/usnistgov/asbestos/assets/2388275/6a6c9754-a756-45e4-90f0-f3a32a4409f5)
 
 ### Ad-hoc TestScript Fixtures
-A new FHIR Toolkit feature has been created to help test ad-hoc TestScript Fixtures, called UserSuppliedTestFixture, this is a special type of TestCollection which allows the user to submit HTTP POST requests of an ad-hoc FHIR resource bundle in a user editable text box and use the Inspector tool to perform IG package validation. (See below screenshot.) Since this is the first version the feature, IG validation requires you to manually click through links to open the submitted request and received response in the Inspector tool. 
+A new FHIR Toolkit feature has been created to help test ad-hoc TestScript Fixtures, called UserSuppliedTestFixture, this is a special type of TestCollection which allows the user to submit HTTP POST requests of an ad-hoc FHIR resource bundle in a user editable text box and use the Inspector tool to perform IG package validation. (See below screenshot.) Since this is the first version the feature, IG validation requires you to manually click through links to open the submitted request and received response in the Inspector tool. The idea is to use this tool to test the response of a SUT with an editable-resource fixture and incorporate those working updates to the test fixture to be referenced by TestScript.
 
 UserSuppliedTestFixture tool:
 
@@ -69,17 +68,29 @@ The mapping of the IG version to the actual TestScription validation is defined 
 To use an external validation server, you would have to pass channelBasedIgValidation as the last argument to MHDPDBSuccess  TestScript module or component call instead of the internal-variable. The default is to use the validation channel as defined in TestCollection.properties, in this case, the property is defined as FhirValidationChannelId: default__default. (In other words, the FHIR base of the "default" session and "default" FHIR channel name). A new FHIR type channel with the appropriate base address for external validation can be created and addressed in the TestCollection property file. This will go through the [ValidateFhirResourceRequest](https://github.com/usnistgov/asbestos/blob/523a163f5941091f503f450a1ed6bb77d530eb3a/asbestos-rest-services/src/main/java/gov/nist/asbestos/services/restRequests/ValidateFhirResourceRequest.java) Java class. 
 
 ### TestScript Debugger
-The NIST FHIR Toolkit introduced a TestScript Debugger feature to help run TestScript actions step-by-step to be able to view each step action and evaluate expressions against request and/or response in a separate pop-up style evaluation window. In other words, the feature provides an opportunity to set breakpoints, pause the TestScript execution, and run user provided FHIRPath expressions on the FHIR resources at hand. This is especially useful in debugging complex TestScript assertions written in HL7 FHIRPath language. The TestScript debugger requires a TLS connection between the FHIR Toolkit and the developer’s Web browser so additional security configuration is required on the developer machine.
+NIST FHIR Toolkit introduced a TestScript Debugger feature to help run TestScript actions step-by-step to be able to view each step action and evaluate expressions against request and/or response in a separate pop-up style evaluation window. In other words, the feature provides an opportunity to set breakpoints, pause the TestScript execution, and run user provided FHIRPath expressions on the FHIR resources at hand. This is especially useful in debugging complex TestScript assertions written in HL7 FHIRPath language. The TestScript debugger requires a TLS connection between the FHIR Toolkit and the developer’s Web browser so additional security configuration is required on the developer machine.
 
-TestScript breakpoint and Debug button:
+Adding TestScript breakpoints on the left column enables the Debugging feature button:
 
 [<img src="https://github.com/usnistgov/asbestos/assets/2388275/95642521-a260-43e0-83b7-d0804b2c6bb9" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/95642521-a260-43e0-83b7-d0804b2c6bb9)
 
-Running TestScript under the debugger:
+Debugging the TestScript enables debugger controls (Resume, Step-over, Skip all breakpoints, Stop), runs TestScript until a breakpoint is hit, and pauses execution before the breakpoint is resumed:
 
 [<img src="https://github.com/usnistgov/asbestos/assets/2388275/d062a860-ac7c-47bf-a651-e205fea9de63" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/d062a860-ac7c-47bf-a651-e205fea9de63)
 
-Eval button:
+#### Resume
+Resumes execution until next breakpoint is hit
+
+#### Step-over
+Steps over next debuggable-item in TestScript
+
+#### Skip all breakpoints
+Skips any remaining breakpoints and finishes run
+
+#### Stop
+Stops execution and exits debugger in the current state
+
+Eval button is displayed for assertions:
 
 [<img src="https://github.com/usnistgov/asbestos/assets/2388275/f060cf43-c8f7-49ad-bdff-85be90e21c61" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/f060cf43-c8f7-49ad-bdff-85be90e21c61)
 
