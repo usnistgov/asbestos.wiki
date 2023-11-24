@@ -1,5 +1,8 @@
 ## FHIR Toolkit Test Platform
 
+### Introduction
+A general introduction is found in this [link](https://github.com/usnistgov/asbestos/wiki/Introduction) and the toolkit configuration information is available [here](https://github.com/usnistgov/asbestos/wiki/Configuration).
+
 NIST HL7 FHIR Toolkit offers a test engine that can execute HL7 FHIR TestScripts, validates FHIR resources based on a FHIR implementation guide (IG) package, and provides a platform for conformance and interoperability testing of system under test (SUT) through a collection of tests and assertions. At the time of FHIR Toolkit development, the FHIR TestScript resource was not adequate for developing a testing tool where reuse of common TestScript parts across many test collections was critical in maintaining the tests. To make this possible, resource extensions were developed. Extensions are covered in detail [here](https://github.com/usnistgov/asbestos/wiki/TestScript-Extensions). In most cases, when you see TestScript below, it refers to TestScript with extensions as developed by NIST. 
 
 Screenshot of the FHIR Toolkit Web application home page:
@@ -48,6 +51,13 @@ In this example, the Asbestos Assertion ID RM4_1 links to the [TestScript](https
 TestScript assertion (standard TestScript feature):
 
 ![image](https://github.com/usnistgov/asbestos/assets/2388275/6a6c9754-a756-45e4-90f0-f3a32a4409f5)
+
+### Test Definition 
+[Test Definition Structure](https://github.com/usnistgov/asbestos/wiki/Test-Definition-Structure)
+
+[Test Definition source code location](https://github.com/usnistgov/asbestos/wiki/Finding-details-in-the-sources)
+
+
 
 ### Ad-hoc TestScript Fixtures
 A new FHIR Toolkit feature has been created to help test ad-hoc TestScript Fixtures, called UserSuppliedTestFixture, this is a special type of TestCollection which allows the user to submit HTTP POST requests of an ad-hoc FHIR resource bundle in a user editable text box and use the Inspector tool to perform IG package validation. (See below screenshot.) Since this is the first version the feature, IG validation requires you to manually click through links to open the submitted request and received response in the Inspector tool. The idea is to use this tool to test the response of a SUT with an editable-resource fixture and incorporate those working updates to the test fixture to be referenced by TestScript.
