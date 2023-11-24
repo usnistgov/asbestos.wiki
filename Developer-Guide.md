@@ -112,6 +112,9 @@ Assertion FHIRPath Expression Editor:
 
 [<img src="https://github.com/usnistgov/asbestos/assets/2388275/2f163f28-a0d9-455a-a0f5-1f6161123f99" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/2f163f28-a0d9-455a-a0f5-1f6161123f99)
 
+### Example Test Collection page view
+[<img src="https://github.com/usnistgov/asbestos/assets/2388275/9c33e744-bdcb-4e4e-ae7d-152b4fbae829" width="50%" height="50%"/>](https://github.com/usnistgov/asbestos/assets/2388275/9c33e744-bdcb-4e4e-ae7d-152b4fbae829)
+
 
 ### Online copy of the FHIR Toolkit
 A copy of the NIST FHIR Toolkit Web application is hosted by IHE USA [FHIR Toolkit (iheusa.org)](https://tools.iheusa.org/script/collection/MHDv410_DocumentRecipient_minimal/test/1_Prerequisite_Single_Document_with_Binary/1_Prerequisite_Single_Document_with_Binary). (This website availability is controlled by an external host, outside of NIST, and is not guaranteed to be always accessible.)
