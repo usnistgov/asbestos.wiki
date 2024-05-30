@@ -19,7 +19,7 @@ The `docker.zip` file is a supplement to the release distribution, it contains a
 === asbestos.zip
 The `asbestos.zip` file contains a full installation of Tomcat pre-loaded with the toolkit components.  
 
-While there is one Tomcat Home there are several Tomcat Bases (independent instances of Tomcat). The overall contents look like:
+While there is one Tomcat Home there are several Tomcat Bases (independent runtime configuration of Tomcat instances). The overall contents look like:
 
     asbestos/
        tomcat/
