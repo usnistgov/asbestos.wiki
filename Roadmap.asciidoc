@@ -6,10 +6,11 @@ This Roadmap is incomplete and always will be.  It lists features we have given 
 New features will be added over time. Features in progress are marked in bold.
 
 === Inspector
-* [*] Basic functionality
 * [ ] Applied to static fixtures
-* [*] Fixture and variable display in each action
 * [ ] Label references valid/broken on screen
+* [*] Basic functionality
+* [*] Fixture and variable display in each action
+
 
 === Structure definition
 * [*] Standard StructureDefinitions runnable in Inspector
@@ -24,9 +25,6 @@ New section below current self test on home page. These are all elements of tool
 * [*] Self test - client vs server - uses MHD v3.x test collection
 
 === Editor/debugger
-* [x] Breakpoints
-* [x] Continue from break point
-* [x] Eval assertion coding (including FHIRPath)
 * [ ] Edit assertion coding (including FHIRPath)
 * [ ] Edit full tests (add tests/operations/assertions)
 * [ ] Author new tests
@@ -34,8 +32,16 @@ New section below current self test on home page. These are all elements of tool
 * [ ] Save edit session
 * [ ] LINT for TestScript
 * [ ] Write test authoring guide, or a FHIR implementation guide, which includes our TestScript extensions (related to FHIR Tookit TestScript Implementation Guide in the FHIR Standard section below.)
+* [x] Breakpoints
+* [x] Continue from break point
+* [x] Eval assertion coding (including FHIRPath)
+
 
 === Test writing
+* [ ] Update existing tests for based on relevant IHE MHD IG 4.2.0 changes - *In progress*
+* [ ] Search tests (consumer/responder) - client tests
+* [ ] Retrieve tests (consumer/responder) - server tests
+* [ ] Retrieve tests (consumer/responder) - client tests
 * [x] Adapt current tests to new modular structure
 * [x] Finish round 1 server tests for Comprehensive
 * [x] Finish round 1 client tests for Comprehensive
@@ -43,11 +49,7 @@ New section below current self test on home page. These are all elements of tool
 * [x] Finish round 1 client tests for Minimal
 * [x] Finish round 1 client tests for MHDv4 Minimal 
 * [x] Finish round 1 server tests for MHDv4 Minimal 
-* [ ] Update existing tests for based on relevant IHE MHD IG 4.2.0 changes - *In progress*
 * [x] Search tests (consumer/responder) - server tests
-* [ ] Search tests (consumer/responder) - client tests
-* [ ] Retrieve tests (consumer/responder) - server tests
-* [ ] Retrieve tests (consumer/responder) - client tests
 * [x] All MHDv4 assertions reference profile/standard with on-screen documentation
 * [x] UserSuppliedTestFixture - Submit any FHIR bundle and validation through Inspector FHIR IG Package menu - FTK 4.2.0
 
@@ -87,7 +89,7 @@ New section below current self test on home page. These are all elements of tool
 * [ ] FHIR Tookit TestScript Implementation Guide https://github.com/IHE/Test.Asbestos
 
 === Tech
-* [x] Upgrade Java runtime version from 8
-* [ ] Vue 3
+* [ ] Vue 3 (Vue 2 has reached EOL)
 * [ ] Typescript
 * [ ] Automated UI testing
+* [x] Upgrade Java runtime version from 8 - Release 4.3.0
