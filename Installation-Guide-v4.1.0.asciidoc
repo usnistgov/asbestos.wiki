@@ -7,7 +7,7 @@ The `asbestos.zip` file contains a Tomcat Application Server bundled with the fo
 Applications:
 
 * FHIR Toolkit (based on HL7 FHIR v4 Resources, Asbestos proxy channels, Asbestos FHIR TestEngine, and Web UI)
-* XDS Toolkit v7.8.0 (needed for testing MHD XDSonFHIR option)
+* XDS Toolkit v7.8.0-v7.11.0 (needed for testing MHD XDSonFHIR option)
 * HAPI FHIR JPA Server v5.4.0
 
 Of these elements, XDS Toolkit is optional.  It is only required if the IHE MHD (XDSonFHIR) options are used for testing. In the future its
